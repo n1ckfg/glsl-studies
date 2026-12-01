@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fluorescent dye</title>
+  <style>
+    html,
+    body {
+      margin: 0;
+      height: 100%;
+      overflow: hidden;
+      background: #000;
+    }
+
+    canvas {
+      position: fixed;
+      inset: 0;
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    #error {
+      position: fixed;
+      inset: 0;
+      margin: 0;
+      padding: 1rem;
+      overflow: auto;
+      color: #f88;
+      background: #000;
+      font: 14px/1.4 monospace;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+  <pre id="error" hidden></pre>
+
+  <script id="vertex-shader" type="x-shader/x-vertex">
+#version 300 es
+void main() {
+    // Full-screen triangle from the vertex index; no buffers needed.
+    vec2 p = vec2((gl_VertexID << 1) & 2, gl_VertexID & 2);
+    gl_Position = vec4(p * 2.0 - 1.0, 0.0, 1.0);
+}
+  </script>
+
+  <script id="fragment-shader" type="x-shader/x-fragment">
+#version 300 es
+precision highp float;
+precision highp int;
+
+// ---- volumes/lib/00_common.glsl ----
+// Credits: https://github.com/gokayfem/glsl-studies/blob/main/credit.md#shader-volumes-lib-00-common
+// Volume scene coordinates: floor y=-1, medium bounded by an ellipsoid.
+// Light direction points from the sample toward the source.
+uniform float uTime;
+uniform vec2 uResolution;
+uniform int uReference, uDebug;
+vec3 domainExtent();
+struct Lamp {
+    vec3 dir;
+    float reach;
+    vec3 irradiance;
+};
+Lamp distant(vec3 direction, vec3 power) {
+    return Lamp(normalize(direction), 8., power);
+}
+float segmentTransmission(float extinctionCoefficient, float distance) {
+    return exp(-extinctionCoefficient * distance);
+}
+float phaseHG(float mu, float g) {
+    float d = 1. + g * g - 2. * g * clamp(mu, -1., 1.);
+    return (1. - g * g) / (12.5663706 * d * sqrt(d));
+}
+float lattice(vec3 cell) {
+    uvec3 c = uvec3(ivec3(cell));
+    uint h = c.x * 1597334677u + c.y * 3812015801u + c.z * 2798796415u;
+    h = (h ^ (h >> 16u)) * 2246822519u;
+    return float((h ^ (h >> 13u)) >> 8u) / 16777216.;
+}
+float grain(vec3 p) {
+    vec3 i = floor(p), f = fract(p);
+    f = f * f * (3. - 2. * f);
+    vec4 a = vec4(lattice(i), lattice(i + vec3(0, 1, 0)), lattice(i + vec3(0, 0, 1)),
+                  lattice(i + vec3(0, 1, 1)));
+    i.x += 1.;
+    vec4 b = vec4(lattice(i), lattice(i + vec3(0, 1, 0)), lattice(i + vec3(0, 0, 1)),
+                  lattice(i + vec3(0, 1, 1)));
+    vec4 v = mix(a, b, f.x);
+    return mix(mix(v.x, v.y, f.y), mix(v.z, v.w, f.y), f.z);
+}
+float billow(vec3 p) {
+    return .56 * grain(p) + .29 * grain(p * 2.07 + 3.1) + .15 * grain(p * 4.19 - 2.8);
+}
+vec2 volumeSpan(vec3 o, vec3 d) {
+    vec3 extent = domainExtent();
+    vec3 a = o / extent, b = d / extent;
+    float v = dot(a, b), q = dot(b, b);
+    float h = v * v - q * (dot(a, a) - 1.);
+    if (h <= 0.)
+        return vec2(1., 0.);
+    return (-v + vec2(-1., 1.) * sqrt(h)) / q;
+}
+float envelope(vec3 p) {
+    return 1. - smoothstep(.77, 1., length(p / domainExtent()));
+}
+
+// Coefficients per unit length for the component-resolved studies.
+struct Medium {
+    vec3 extinction;
+    vec3 scattering;
+    vec3 emission;
+    float g;
+};
+// Integral of exp(-sigma*x) over a constant segment, including the vacuum limit.
+vec3 segmentWeight(vec3 sigma, float ds) {
+    vec3 x = sigma * ds;
+    vec3 exact = (1. - exp(-x)) / max(sigma, vec3(1.e-20));
+    return mix(exact, ds * (1. - .5 * x + x * x / 6.), lessThan(x, vec3(.002)));
+}
+
+float gaussianProfile(float offset) {
+    return exp(-offset * offset);
+}
+
+// ---- volumes/examples/experiment_common.glsl ----
+// Credits: https://github.com/gokayfem/glsl-studies/blob/main/credit.md#shader-volumes-examples-experiment-common
+// Series III: orthographic sections use scene units; angular views use radians.
+vec3 domainExtent() {
+    return vec3(1.);
+}
+const float pi = 3.14159265359;
+float sq(float x) {
+    return x * x;
+}
+float bell(float x, float width) {
+    return exp(-sq(x / width));
+}
+float sphereMask(vec2 uv, float radius) {
+    return 1. - smoothstep(radius - .003, radius + .003, length(uv));
+}
+vec3 nightSky(vec2 uv) {
+    vec2 cell = uv * 105.;
+    float seed = lattice(vec3(floor(cell), 3.));
+    vec2 offset = vec2(fract(seed * 51.), fract(seed * 341.)) * .6 + .2;
+    float star =
+        exp(-55. * dot(fract(cell) - offset, fract(cell) - offset)) * smoothstep(.945, 1., seed);
+    return vec3(.002, .004, .011) + star * vec3(.9, .94, 1.);
+}
+vec3 daylight(vec2 uv) {
+    float haze = exp(-3. * max(uv.y + .38, 0.));
+    float mist = billow(vec3(2.8 * uv + vec2(.013 * uTime, 0.), 2.));
+    return mix(vec3(.070, .16, .33), vec3(.48, .50, .52), haze) * (.82 + .32 * mist);
+}
+vec3 wavelengthMicrons() {
+    return vec3(.65, .55, .45);
+}
+float scatteringAngle(vec2 slope) {
+    return atan(length(slope));
+}
+vec3 interfaceTransmission(vec3 cosI, vec3 cosT, vec3 index) {
+    vec3 rs = (cosI - index * cosT) / max(cosI + index * cosT, vec3(1.e-8));
+    vec3 rp = (index * cosI - cosT) / max(index * cosI + cosT, vec3(1.e-8));
+    return 1. - .5 * (rs * rs + rp * rp);
+}
+// Prism deviation distribution: uniform incident flux sampled in impact parameter.
+vec3 iceRefraction(float angle, float blur) {
+    vec3 index = vec3(1.307, 1.311, 1.317), sum = vec3(0.);
+    for (int j = 0; j < 256; j++) {
+        float incidence = asin((float(j) + .5) / 256.);
+        vec3 exitSine = index * sin(pi / 3. - asin(sin(incidence) / index));
+        vec3 deviation = incidence + asin(clamp(exitSine, -1., 1.)) - pi / 3.;
+        vec3 weight = exp(-pow(abs((angle - deviation) / blur), vec3(2.)));
+        vec3 entry = asin(sin(incidence) / index), exitAngle = pi / 3. - entry;
+        vec3 cosOut = sqrt(max(vec3(0.), 1. - exitSine * exitSine));
+        vec3 transmission = interfaceTransmission(vec3(cos(incidence)), cos(entry), index) *
+                            interfaceTransmission(cos(exitAngle), cosOut, 1. / index);
+        sum += weight * transmission * (1. - step(vec3(1.), exitSine));
+    }
+    return sum / (256. * blur);
+}
+
+// Equal-weight disk quadrature matching the radial second moment of a uniform disk.
+vec2 diskOffset(int sampleIndex, float radius) {
+    if (sampleIndex == 0)
+        return vec2(0.);
+    float phi = .5 * pi * float(sampleIndex - 1);
+    return sqrt(5. / 8.) * radius * vec2(cos(phi), sin(phi));
+}
+float diskSampleAngle(vec2 slope, int sampleIndex, float radius) {
+    vec3 view = normalize(vec3(slope, 1.)),
+         source = normalize(vec3(diskOffset(sampleIndex, radius), 1.));
+    return atan(length(cross(view, source)), dot(view, source));
+}
+
+// ---- volumes/lib/25_fluorescent_dye.glsl ----
+// Credits: https://github.com/gokayfem/glsl-studies/blob/main/credit.md#shader-volumes-lib-25-fluorescent-dye
+// Fluorescent dye
+// Distance inside the ellipsoid behind the sample along the incoming pump.
+float illuminatedPath(vec3 q, vec3 scaledDirection) {
+    float a = dot(scaledDirection, scaledDirection), b = dot(q, scaledDirection);
+    float h = b * b + a * (1. - dot(q, q));
+    if (h <= 0.)
+        return 0.;
+    float root = sqrt(h);
+    return clamp((b + root) / a, 0., 2. * root / a);
+}
+vec3 experiment(vec2 uv) {
+    float excitation = .5 + .5 * cos(.67 * uTime);
+    float tilt = .16 * sin(.49 * uTime);
+
+    vec3 axis = normalize(vec3(1., tilt, 0.)), axes = vec3(.75, .73, .54);
+    vec3 scaled = axis / axes;
+    float beam = bell((uv.y - tilt * uv.x) * axis.x, .070);
+    float chord = sqrt(max(0., 1. - dot(uv / axes.xy, uv / axes.xy))) * axes.z;
+    int steps = uReference != 0 ? 64 : 32;
+    float ds = 2. * chord / float(steps), T = 1.;
+    vec3 emitted = vec3(0.);
+    for (int j = 0; j < steps; j++) {
+        vec3 q = vec3(uv, chord - (float(j) + .5) * ds) / axes;
+        float entry = illuminatedPath(q, scaled);
+        float pump = excitation * beam * exp(-2.8 * entry);
+        emitted += T * segmentWeight(vec3(.52), ds) * vec3(.12, 2.6, .48) * 2.8 * pump;
+        T *= exp(-.52 * ds);
+    }
+    // Transmitted pump at z=0, including the path beyond the exit wall.
+    vec3 central = vec3(uv, 0.) / axes;
+    float path = illuminatedPath(central, scaled);
+    vec3 transmitted = excitation * beam * vec3(.025, .10, 1.65) * exp(-2.8 * path);
+    return vec3(.006, .009, .024) + vec3(.025, .05, .10) * (1. - T) + emitted + transmitted;
+}
+
+// ---- volumes/examples/experiment_render.glsl ----
+// Credits: https://github.com/gokayfem/glsl-studies/blob/main/credit.md#shader-volumes-examples-experiment-render
+// Scene output is linear radiance. Apply the same exposure curve across studies.
+out vec4 fragColor;
+void main() {
+    vec2 uv = (2. * gl_FragCoord.xy - uResolution) / uResolution.y;
+    vec3 L = max(experiment(uv), vec3(0.));
+    fragColor = vec4(pow(L / (1. + L), vec3(1. / 2.2)), 1.);
+}
+  </script>
+
+  <script>
+    (() => {
+      'use strict';
+
+      // 1 keeps animation smooth on high-DPI displays; raise it for sharper stills.
+      const MAX_PIXEL_RATIO = 1;
+
+      const canvas = document.getElementById('canvas');
+      const errorBox = document.getElementById('error');
+
+      function fail(message) {
+        errorBox.textContent = message;
+        errorBox.hidden = false;
+        throw new Error(message);
+      }
+
+      const gl = canvas.getContext('webgl2', { alpha: false, antialias: false });
+      if (!gl) fail('This page requires WebGL2.');
+
+      // "#version" must be the first characters of the source, hence trim().
+      function compile(type, id) {
+        const shader = gl.createShader(type);
+        gl.shaderSource(shader, document.getElementById(id).textContent.trim() + '\n');
+        gl.compileShader(shader);
+        if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS) && !gl.isContextLost()) {
+          fail(id + ':\n' + gl.getShaderInfoLog(shader));
+        }
+        return shader;
+      }
+
+      let uniforms;
+
+      function init() {
+        const program = gl.createProgram();
+        gl.attachShader(program, compile(gl.VERTEX_SHADER, 'vertex-shader'));
+        gl.attachShader(program, compile(gl.FRAGMENT_SHADER, 'fragment-shader'));
+        gl.linkProgram(program);
+        if (!gl.getProgramParameter(program, gl.LINK_STATUS) && !gl.isContextLost()) {
+          fail('link:\n' + gl.getProgramInfoLog(program));
+        }
+        gl.useProgram(program);
+        gl.bindVertexArray(gl.createVertexArray());
+
+        uniforms = {
+          resolution: gl.getUniformLocation(program, 'uResolution'),
+          time: gl.getUniformLocation(program, 'uTime')
+        };
+      }
+
+      function resize() {
+        const ratio = Math.min(window.devicePixelRatio || 1, MAX_PIXEL_RATIO);
+        const width = Math.max(1, Math.round(canvas.clientWidth * ratio));
+        const height = Math.max(1, Math.round(canvas.clientHeight * ratio));
+        if (canvas.width !== width || canvas.height !== height) {
+          canvas.width = width;
+          canvas.height = height;
+        }
+        gl.viewport(0, 0, canvas.width, canvas.height);
+      }
+
+      function frame(now) {
+        const time = now / 1000;
+        resize();
+        gl.uniform2f(uniforms.resolution, canvas.width, canvas.height);
+        gl.uniform1f(uniforms.time, time);
+        gl.drawArrays(gl.TRIANGLES, 0, 3);
+        request = requestAnimationFrame(frame);
+      }
+
+      let request = 0;
+
+      canvas.addEventListener('webglcontextlost', (event) => {
+        event.preventDefault();
+        cancelAnimationFrame(request);
+      });
+      canvas.addEventListener('webglcontextrestored', () => {
+        init();
+        request = requestAnimationFrame(frame);
+      });
+
+      init();
+      request = requestAnimationFrame(frame);
+    })();
+  </script>
+</body>
+</html>
