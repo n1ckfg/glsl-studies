@@ -1,0 +1,1710 @@
+[
+  {
+    "collection": "animal",
+    "glsl": "/home/pi/GitHub/glsl-studies/animal/lib/01_human_iris_fibres_responding_to_pupil_dilation.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/01_human_iris_fibres_responding_to_pupil_dilation.wgsl",
+        "mode": "hero",
+        "png": "/tmp/animal_qa/01_human_iris_fibres_responding_to_pupil_dilation_hero.png",
+        "render_ms": 1463.52,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0008,
+          "max_luma": 0.992355,
+          "mean_luma": 0.560919,
+          "min_luma": 0.018774,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_human_iris_fibres_responding_to_pupil_dilation"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/01_human_iris_fibres_responding_to_pupil_dilation.wgsl",
+        "mode": "macro",
+        "png": "/tmp/animal_qa/01_human_iris_fibres_responding_to_pupil_dilation_macro.png",
+        "render_ms": 224.84,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0054,
+          "max_luma": 0.994337,
+          "mean_luma": 0.30417,
+          "min_luma": 0.018774,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_human_iris_fibres_responding_to_pupil_dilation"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/01_human_iris_fibres_responding_to_pupil_dilation.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/animal_qa/01_human_iris_fibres_responding_to_pupil_dilation_grazing.png",
+        "render_ms": 261.75,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0008,
+          "max_luma": 0.992355,
+          "mean_luma": 0.560919,
+          "min_luma": 0.018774,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_human_iris_fibres_responding_to_pupil_dilation"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/01_human_iris_fibres_responding_to_pupil_dilation.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/animal_qa/01_human_iris_fibres_responding_to_pupil_dilation_backlit.png",
+        "render_ms": 264.2,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0008,
+          "max_luma": 0.992355,
+          "mean_luma": 0.560919,
+          "min_luma": 0.018774,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_human_iris_fibres_responding_to_pupil_dilation"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/01_human_iris_fibres_responding_to_pupil_dilation.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/animal_qa/01_human_iris_fibres_responding_to_pupil_dilation_grayscale.png",
+        "render_ms": 265.29,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.996078,
+          "mean_luma": 0.559564,
+          "min_luma": 0.019608,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_human_iris_fibres_responding_to_pupil_dilation"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/01_human_iris_fibres_responding_to_pupil_dilation.wgsl",
+        "mode": "anim",
+        "png": "/tmp/animal_qa/01_human_iris_fibres_responding_to_pupil_dilation_anim.png",
+        "render_ms": 264.58,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0008,
+          "max_luma": 0.992355,
+          "mean_luma": 0.560919,
+          "min_luma": 0.018774,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_human_iris_fibres_responding_to_pupil_dilation"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "01_human_iris_fibres_responding_to_pupil_dilation",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 4646.64,
+      "total": 4841.44,
+      "validate": 133.81
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/01_human_iris_fibres_responding_to_pupil_dilation.wgsl"
+  },
+  {
+    "collection": "animal",
+    "glsl": "/home/pi/GitHub/glsl-studies/animal/lib/02_compound_eye_facets.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/02_compound_eye_facets.wgsl",
+        "mode": "hero",
+        "png": "/tmp/animal_qa/02_compound_eye_facets_hero.png",
+        "render_ms": 510.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.5854,
+          "max_luma": 0.991789,
+          "mean_luma": 0.276229,
+          "min_luma": 0.032381,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_compound_eye_facets"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/02_compound_eye_facets.wgsl",
+        "mode": "macro",
+        "png": "/tmp/animal_qa/02_compound_eye_facets_macro.png",
+        "render_ms": 614.97,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 2.4065,
+          "max_luma": 0.991789,
+          "mean_luma": 0.211956,
+          "min_luma": 0.032381,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_compound_eye_facets"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/02_compound_eye_facets.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/animal_qa/02_compound_eye_facets_grazing.png",
+        "render_ms": 476.68,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.5854,
+          "max_luma": 0.991789,
+          "mean_luma": 0.276229,
+          "min_luma": 0.032381,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_compound_eye_facets"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/02_compound_eye_facets.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/animal_qa/02_compound_eye_facets_backlit.png",
+        "render_ms": 478.64,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.5854,
+          "max_luma": 0.991789,
+          "mean_luma": 0.276229,
+          "min_luma": 0.032381,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_compound_eye_facets"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/02_compound_eye_facets.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/animal_qa/02_compound_eye_facets_grayscale.png",
+        "render_ms": 402.8,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.1644,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.281313,
+          "min_luma": 0.039216,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_compound_eye_facets"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/02_compound_eye_facets.wgsl",
+        "mode": "anim",
+        "png": "/tmp/animal_qa/02_compound_eye_facets_anim.png",
+        "render_ms": 478.8,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.5854,
+          "max_luma": 0.991789,
+          "mean_luma": 0.276229,
+          "min_luma": 0.032381,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_compound_eye_facets"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "02_compound_eye_facets",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3479.37,
+      "total": 3547.14,
+      "validate": 5.45
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/02_compound_eye_facets.wgsl"
+  },
+  {
+    "collection": "animal",
+    "glsl": "/home/pi/GitHub/glsl-studies/animal/lib/03_gecko_toe_pad_lamellae.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/03_gecko_toe_pad_lamellae.wgsl",
+        "mode": "hero",
+        "png": "/tmp/animal_qa/03_gecko_toe_pad_lamellae_hero.png",
+        "render_ms": 8829.63,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.2981,
+          "max_luma": 0.975474,
+          "mean_luma": 0.32804,
+          "min_luma": 0.097813,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_gecko_toe_pad_lamellae"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/03_gecko_toe_pad_lamellae.wgsl",
+        "mode": "macro",
+        "png": "/tmp/animal_qa/03_gecko_toe_pad_lamellae_macro.png",
+        "render_ms": 12416.45,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 3.2981,
+          "max_luma": 0.978562,
+          "mean_luma": 0.447673,
+          "min_luma": 0.14711,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_gecko_toe_pad_lamellae"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/03_gecko_toe_pad_lamellae.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/animal_qa/03_gecko_toe_pad_lamellae_grazing.png",
+        "render_ms": 8787.15,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.2981,
+          "max_luma": 0.975474,
+          "mean_luma": 0.32804,
+          "min_luma": 0.097813,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_gecko_toe_pad_lamellae"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/03_gecko_toe_pad_lamellae.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/animal_qa/03_gecko_toe_pad_lamellae_backlit.png",
+        "render_ms": 8840.53,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.2981,
+          "max_luma": 0.975474,
+          "mean_luma": 0.32804,
+          "min_luma": 0.097813,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_gecko_toe_pad_lamellae"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/03_gecko_toe_pad_lamellae.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/animal_qa/03_gecko_toe_pad_lamellae_grayscale.png",
+        "render_ms": 8741.65,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.984314,
+          "mean_luma": 0.32435,
+          "min_luma": 0.094118,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_gecko_toe_pad_lamellae"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/03_gecko_toe_pad_lamellae.wgsl",
+        "mode": "anim",
+        "png": "/tmp/animal_qa/03_gecko_toe_pad_lamellae_anim.png",
+        "render_ms": 8793.91,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.2981,
+          "max_luma": 0.975474,
+          "mean_luma": 0.32804,
+          "min_luma": 0.097813,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_gecko_toe_pad_lamellae"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "03_gecko_toe_pad_lamellae",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 56936.66,
+      "total": 57004.05,
+      "validate": 6.04
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/03_gecko_toe_pad_lamellae.wgsl"
+  },
+  {
+    "collection": "animal",
+    "glsl": "/home/pi/GitHub/glsl-studies/animal/lib/04_ridged_butterfly_wing_scales.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/04_ridged_butterfly_wing_scales.wgsl",
+        "mode": "hero",
+        "png": "/tmp/animal_qa/04_ridged_butterfly_wing_scales_hero.png",
+        "render_ms": 22730.0,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.0704,
+          "max_luma": 0.797931,
+          "mean_luma": 0.223708,
+          "min_luma": 0.018235,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_ridged_butterfly_wing_scales"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/04_ridged_butterfly_wing_scales.wgsl",
+        "mode": "macro",
+        "png": "/tmp/animal_qa/04_ridged_butterfly_wing_scales_macro.png",
+        "render_ms": 20963.45,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 2.1169,
+          "max_luma": 0.787546,
+          "mean_luma": 0.28045,
+          "min_luma": 0.024693,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_ridged_butterfly_wing_scales"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/04_ridged_butterfly_wing_scales.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/animal_qa/04_ridged_butterfly_wing_scales_grazing.png",
+        "render_ms": 22753.99,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.0704,
+          "max_luma": 0.797931,
+          "mean_luma": 0.223708,
+          "min_luma": 0.018235,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_ridged_butterfly_wing_scales"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/04_ridged_butterfly_wing_scales.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/animal_qa/04_ridged_butterfly_wing_scales_backlit.png",
+        "render_ms": 22695.12,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.0704,
+          "max_luma": 0.797931,
+          "mean_luma": 0.223708,
+          "min_luma": 0.018235,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_ridged_butterfly_wing_scales"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/04_ridged_butterfly_wing_scales.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/animal_qa/04_ridged_butterfly_wing_scales_grayscale.png",
+        "render_ms": 22636.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.756863,
+          "mean_luma": 0.219648,
+          "min_luma": 0.019608,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_ridged_butterfly_wing_scales"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/04_ridged_butterfly_wing_scales.wgsl",
+        "mode": "anim",
+        "png": "/tmp/animal_qa/04_ridged_butterfly_wing_scales_anim.png",
+        "render_ms": 22923.44,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.6538,
+          "max_luma": 0.781936,
+          "mean_luma": 0.2093,
+          "min_luma": 0.015147,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_ridged_butterfly_wing_scales"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "slow": true,
+    "status": "pass",
+    "stem": "04_ridged_butterfly_wing_scales",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 135224.25,
+      "total": 135288.84,
+      "validate": 5.29
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/04_ridged_butterfly_wing_scales.wgsl"
+  },
+  {
+    "collection": "animal",
+    "glsl": "/home/pi/GitHub/glsl-studies/animal/lib/05_radial_limpet_shell_ribs.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/05_radial_limpet_shell_ribs.wgsl",
+        "mode": "hero",
+        "png": "/tmp/animal_qa/05_radial_limpet_shell_ribs_hero.png",
+        "render_ms": 5023.17,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0838,
+          "max_luma": 0.95185,
+          "mean_luma": 0.331939,
+          "min_luma": 0.094956,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_radial_limpet_shell_ribs"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/05_radial_limpet_shell_ribs.wgsl",
+        "mode": "macro",
+        "png": "/tmp/animal_qa/05_radial_limpet_shell_ribs_macro.png",
+        "render_ms": 4720.55,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.4273,
+          "max_luma": 0.954655,
+          "mean_luma": 0.530868,
+          "min_luma": 0.143064,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_radial_limpet_shell_ribs"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/05_radial_limpet_shell_ribs.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/animal_qa/05_radial_limpet_shell_ribs_grazing.png",
+        "render_ms": 5022.04,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0838,
+          "max_luma": 0.95185,
+          "mean_luma": 0.331939,
+          "min_luma": 0.094956,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_radial_limpet_shell_ribs"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/05_radial_limpet_shell_ribs.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/animal_qa/05_radial_limpet_shell_ribs_backlit.png",
+        "render_ms": 5016.12,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0838,
+          "max_luma": 0.95185,
+          "mean_luma": 0.331939,
+          "min_luma": 0.094956,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_radial_limpet_shell_ribs"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/05_radial_limpet_shell_ribs.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/animal_qa/05_radial_limpet_shell_ribs_grayscale.png",
+        "render_ms": 4801.09,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.329796,
+          "min_luma": 0.094118,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_radial_limpet_shell_ribs"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/05_radial_limpet_shell_ribs.wgsl",
+        "mode": "anim",
+        "png": "/tmp/animal_qa/05_radial_limpet_shell_ribs_anim.png",
+        "render_ms": 5018.07,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0838,
+          "max_luma": 0.95185,
+          "mean_luma": 0.331939,
+          "min_luma": 0.094956,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_radial_limpet_shell_ribs"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "05_radial_limpet_shell_ribs",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 30121.91,
+      "total": 30186.88,
+      "validate": 4.6
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/05_radial_limpet_shell_ribs.wgsl"
+  },
+  {
+    "collection": "animal",
+    "glsl": "/home/pi/GitHub/glsl-studies/animal/lib/06_chambered_nautilus_spiral.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/06_chambered_nautilus_spiral.wgsl",
+        "mode": "hero",
+        "png": "/tmp/animal_qa/06_chambered_nautilus_spiral_hero.png",
+        "render_ms": 2001.93,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 2.8519,
+          "max_luma": 0.99547,
+          "mean_luma": 0.361468,
+          "min_luma": 0.112449,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_chambered_nautilus_spiral"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/06_chambered_nautilus_spiral.wgsl",
+        "mode": "macro",
+        "png": "/tmp/animal_qa/06_chambered_nautilus_spiral_macro.png",
+        "render_ms": 2174.88,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 7.2796,
+          "max_luma": 0.99547,
+          "mean_luma": 0.577311,
+          "min_luma": 0.124481,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_chambered_nautilus_spiral"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/06_chambered_nautilus_spiral.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/animal_qa/06_chambered_nautilus_spiral_grazing.png",
+        "render_ms": 2012.89,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 2.8519,
+          "max_luma": 0.99547,
+          "mean_luma": 0.361468,
+          "min_luma": 0.112449,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_chambered_nautilus_spiral"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/06_chambered_nautilus_spiral.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/animal_qa/06_chambered_nautilus_spiral_backlit.png",
+        "render_ms": 1994.22,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 2.8519,
+          "max_luma": 0.99547,
+          "mean_luma": 0.361468,
+          "min_luma": 0.112449,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_chambered_nautilus_spiral"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/06_chambered_nautilus_spiral.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/animal_qa/06_chambered_nautilus_spiral_grayscale.png",
+        "render_ms": 1834.73,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.441,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.360084,
+          "min_luma": 0.117647,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_chambered_nautilus_spiral"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/06_chambered_nautilus_spiral.wgsl",
+        "mode": "anim",
+        "png": "/tmp/animal_qa/06_chambered_nautilus_spiral_anim.png",
+        "render_ms": 2010.91,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 2.8519,
+          "max_luma": 0.99547,
+          "mean_luma": 0.361468,
+          "min_luma": 0.112449,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_chambered_nautilus_spiral"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "06_chambered_nautilus_spiral",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 12549.59,
+      "total": 12613.08,
+      "validate": 4.61
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/06_chambered_nautilus_spiral.wgsl"
+  },
+  {
+    "collection": "animal",
+    "glsl": "/home/pi/GitHub/glsl-studies/animal/lib/07_hinged_bivalve_shell_with_growth_lines.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/07_hinged_bivalve_shell_with_growth_lines.wgsl",
+        "mode": "hero",
+        "png": "/tmp/animal_qa/07_hinged_bivalve_shell_with_growth_lines_hero.png",
+        "render_ms": 4272.83,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 4.4567,
+          "max_luma": 0.995187,
+          "mean_luma": 0.496284,
+          "min_luma": 0.153944,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_hinged_bivalve_shell_with_growth_lines"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/07_hinged_bivalve_shell_with_growth_lines.wgsl",
+        "mode": "macro",
+        "png": "/tmp/animal_qa/07_hinged_bivalve_shell_with_growth_lines_macro.png",
+        "render_ms": 4478.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 17.1115,
+          "max_luma": 0.995187,
+          "mean_luma": 0.672044,
+          "min_luma": 0.150305,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_hinged_bivalve_shell_with_growth_lines"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/07_hinged_bivalve_shell_with_growth_lines.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/animal_qa/07_hinged_bivalve_shell_with_growth_lines_grazing.png",
+        "render_ms": 4276.32,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 4.4567,
+          "max_luma": 0.995187,
+          "mean_luma": 0.496284,
+          "min_luma": 0.153944,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_hinged_bivalve_shell_with_growth_lines"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/07_hinged_bivalve_shell_with_growth_lines.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/animal_qa/07_hinged_bivalve_shell_with_growth_lines_backlit.png",
+        "render_ms": 4280.17,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 4.4567,
+          "max_luma": 0.995187,
+          "mean_luma": 0.496284,
+          "min_luma": 0.153944,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_hinged_bivalve_shell_with_growth_lines"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/07_hinged_bivalve_shell_with_growth_lines.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/animal_qa/07_hinged_bivalve_shell_with_growth_lines_grayscale.png",
+        "render_ms": 4024.32,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.6631,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.497471,
+          "min_luma": 0.156863,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_hinged_bivalve_shell_with_growth_lines"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/07_hinged_bivalve_shell_with_growth_lines.wgsl",
+        "mode": "anim",
+        "png": "/tmp/animal_qa/07_hinged_bivalve_shell_with_growth_lines_anim.png",
+        "render_ms": 4280.46,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 4.2183,
+          "max_luma": 0.995187,
+          "mean_luma": 0.494664,
+          "min_luma": 0.153944,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_hinged_bivalve_shell_with_growth_lines"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "07_hinged_bivalve_shell_with_growth_lines",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 26126.64,
+      "total": 26191.7,
+      "validate": 5.56
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/07_hinged_bivalve_shell_with_growth_lines.wgsl"
+  },
+  {
+    "collection": "animal",
+    "glsl": "/home/pi/GitHub/glsl-studies/animal/lib/08_sea_urchin_spine_sockets.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/08_sea_urchin_spine_sockets.wgsl",
+        "mode": "hero",
+        "png": "/tmp/animal_qa/08_sea_urchin_spine_sockets_hero.png",
+        "render_ms": 3964.66,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.3687,
+          "max_luma": 0.98103,
+          "mean_luma": 0.430729,
+          "min_luma": 0.087072,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_sea_urchin_spine_sockets"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/08_sea_urchin_spine_sockets.wgsl",
+        "mode": "macro",
+        "png": "/tmp/animal_qa/08_sea_urchin_spine_sockets_macro.png",
+        "render_ms": 3192.88,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.8358,
+          "max_luma": 0.962786,
+          "mean_luma": 0.566839,
+          "min_luma": 0.123467,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_sea_urchin_spine_sockets"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/08_sea_urchin_spine_sockets.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/animal_qa/08_sea_urchin_spine_sockets_grazing.png",
+        "render_ms": 3933.91,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.3687,
+          "max_luma": 0.98103,
+          "mean_luma": 0.430729,
+          "min_luma": 0.087072,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_sea_urchin_spine_sockets"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/08_sea_urchin_spine_sockets.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/animal_qa/08_sea_urchin_spine_sockets_backlit.png",
+        "render_ms": 3903.92,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.3687,
+          "max_luma": 0.98103,
+          "mean_luma": 0.430729,
+          "min_luma": 0.087072,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_sea_urchin_spine_sockets"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/08_sea_urchin_spine_sockets.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/animal_qa/08_sea_urchin_spine_sockets_grayscale.png",
+        "render_ms": 3618.67,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0015,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.434048,
+          "min_luma": 0.090196,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_sea_urchin_spine_sockets"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/08_sea_urchin_spine_sockets.wgsl",
+        "mode": "anim",
+        "png": "/tmp/animal_qa/08_sea_urchin_spine_sockets_anim.png",
+        "render_ms": 3962.65,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.3687,
+          "max_luma": 0.98103,
+          "mean_luma": 0.430729,
+          "min_luma": 0.087072,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_sea_urchin_spine_sockets"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_sea_urchin_spine_sockets",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 23082.85,
+      "total": 23148.45,
+      "validate": 4.6
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/08_sea_urchin_spine_sockets.wgsl"
+  },
+  {
+    "collection": "animal",
+    "glsl": "/home/pi/GitHub/glsl-studies/animal/lib/09_beetle_wing_cases_opening_along_a_seam.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/09_beetle_wing_cases_opening_along_a_seam.wgsl",
+        "mode": "hero",
+        "png": "/tmp/animal_qa/09_beetle_wing_cases_opening_along_a_seam_hero.png",
+        "render_ms": 13351.85,
+        "stats": {
+          "black_pct": 0.0015,
+          "clip_pct": 0.6927,
+          "max_luma": 0.911178,
+          "mean_luma": 0.340257,
+          "min_luma": 0.008677,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_beetle_wing_cases_opening_along_a_seam"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/09_beetle_wing_cases_opening_along_a_seam.wgsl",
+        "mode": "macro",
+        "png": "/tmp/animal_qa/09_beetle_wing_cases_opening_along_a_seam_macro.png",
+        "render_ms": 12520.38,
+        "stats": {
+          "black_pct": 0.0029,
+          "clip_pct": 2.6771,
+          "max_luma": 0.906706,
+          "mean_luma": 0.231725,
+          "min_luma": 0.011482,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_beetle_wing_cases_opening_along_a_seam"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/09_beetle_wing_cases_opening_along_a_seam.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/animal_qa/09_beetle_wing_cases_opening_along_a_seam_grazing.png",
+        "render_ms": 13294.06,
+        "stats": {
+          "black_pct": 0.0015,
+          "clip_pct": 0.6927,
+          "max_luma": 0.911178,
+          "mean_luma": 0.340257,
+          "min_luma": 0.008677,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_beetle_wing_cases_opening_along_a_seam"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/09_beetle_wing_cases_opening_along_a_seam.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/animal_qa/09_beetle_wing_cases_opening_along_a_seam_backlit.png",
+        "render_ms": 13611.14,
+        "stats": {
+          "black_pct": 0.0015,
+          "clip_pct": 0.6927,
+          "max_luma": 0.911178,
+          "mean_luma": 0.340257,
+          "min_luma": 0.008677,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_beetle_wing_cases_opening_along_a_seam"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/09_beetle_wing_cases_opening_along_a_seam.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/animal_qa/09_beetle_wing_cases_opening_along_a_seam_grayscale.png",
+        "render_ms": 13120.92,
+        "stats": {
+          "black_pct": 0.0031,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.905882,
+          "mean_luma": 0.331087,
+          "min_luma": 0.007843,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_beetle_wing_cases_opening_along_a_seam"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/09_beetle_wing_cases_opening_along_a_seam.wgsl",
+        "mode": "anim",
+        "png": "/tmp/animal_qa/09_beetle_wing_cases_opening_along_a_seam_anim.png",
+        "render_ms": 13175.63,
+        "stats": {
+          "black_pct": 0.0006,
+          "clip_pct": 0.7712,
+          "max_luma": 0.932757,
+          "mean_luma": 0.340232,
+          "min_luma": 0.011482,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_beetle_wing_cases_opening_along_a_seam"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "slow": true,
+    "status": "pass",
+    "stem": "09_beetle_wing_cases_opening_along_a_seam",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 79597.99,
+      "total": 79679.75,
+      "validate": 8.76
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/09_beetle_wing_cases_opening_along_a_seam.wgsl"
+  },
+  {
+    "collection": "animal",
+    "glsl": "/home/pi/GitHub/glsl-studies/animal/lib/10_suction_cup_with_a_deformable_sealing_rim.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/10_suction_cup_with_a_deformable_sealing_rim.wgsl",
+        "mode": "hero",
+        "png": "/tmp/animal_qa/10_suction_cup_with_a_deformable_sealing_rim_hero.png",
+        "render_ms": 21719.28,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 7.7779,
+          "max_luma": 0.998867,
+          "mean_luma": 0.376043,
+          "min_luma": 0.071561,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_suction_cup_with_a_deformable_sealing_rim"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/10_suction_cup_with_a_deformable_sealing_rim.wgsl",
+        "mode": "macro",
+        "png": "/tmp/animal_qa/10_suction_cup_with_a_deformable_sealing_rim_macro.png",
+        "render_ms": 20700.83,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 8.504,
+          "max_luma": 0.999151,
+          "mean_luma": 0.493613,
+          "min_luma": 0.10405,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_suction_cup_with_a_deformable_sealing_rim"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/10_suction_cup_with_a_deformable_sealing_rim.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/animal_qa/10_suction_cup_with_a_deformable_sealing_rim_grazing.png",
+        "render_ms": 21808.36,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 7.7779,
+          "max_luma": 0.998867,
+          "mean_luma": 0.376043,
+          "min_luma": 0.071561,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_suction_cup_with_a_deformable_sealing_rim"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/10_suction_cup_with_a_deformable_sealing_rim.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/animal_qa/10_suction_cup_with_a_deformable_sealing_rim_backlit.png",
+        "render_ms": 21810.04,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 7.7779,
+          "max_luma": 0.998867,
+          "mean_luma": 0.376043,
+          "min_luma": 0.071561,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_suction_cup_with_a_deformable_sealing_rim"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/10_suction_cup_with_a_deformable_sealing_rim.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/animal_qa/10_suction_cup_with_a_deformable_sealing_rim_grayscale.png",
+        "render_ms": 21636.94,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.8431,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.385109,
+          "min_luma": 0.078431,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_suction_cup_with_a_deformable_sealing_rim"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/10_suction_cup_with_a_deformable_sealing_rim.wgsl",
+        "mode": "anim",
+        "png": "/tmp/animal_qa/10_suction_cup_with_a_deformable_sealing_rim_anim.png",
+        "render_ms": 22010.41,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 8.9,
+          "max_luma": 0.999151,
+          "mean_luma": 0.381119,
+          "min_luma": 0.071561,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_suction_cup_with_a_deformable_sealing_rim"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "slow": true,
+    "status": "pass",
+    "stem": "10_suction_cup_with_a_deformable_sealing_rim",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 130204.2,
+      "total": 130270.0,
+      "validate": 5.52
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/10_suction_cup_with_a_deformable_sealing_rim.wgsl"
+  },
+  {
+    "collection": "animal",
+    "glsl": "/home/pi/GitHub/glsl-studies/animal/lib/11_jointed_insect_antenna.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/11_jointed_insect_antenna.wgsl",
+        "mode": "hero",
+        "png": "/tmp/animal_qa/11_jointed_insect_antenna_hero.png",
+        "render_ms": 35345.38,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.707163,
+          "mean_luma": 0.432676,
+          "min_luma": 0.037229,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_jointed_insect_antenna"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/11_jointed_insect_antenna.wgsl",
+        "mode": "macro",
+        "png": "/tmp/animal_qa/11_jointed_insect_antenna_macro.png",
+        "render_ms": 34223.38,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.705779,
+          "mean_luma": 0.438644,
+          "min_luma": 0.052864,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_jointed_insect_antenna"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/11_jointed_insect_antenna.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/animal_qa/11_jointed_insect_antenna_grazing.png",
+        "render_ms": 35531.01,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.707163,
+          "mean_luma": 0.432676,
+          "min_luma": 0.037229,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_jointed_insect_antenna"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/11_jointed_insect_antenna.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/animal_qa/11_jointed_insect_antenna_backlit.png",
+        "render_ms": 35362.09,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.707163,
+          "mean_luma": 0.432676,
+          "min_luma": 0.037229,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_jointed_insect_antenna"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/11_jointed_insect_antenna.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/animal_qa/11_jointed_insect_antenna_grayscale.png",
+        "render_ms": 35352.01,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.721569,
+          "mean_luma": 0.429936,
+          "min_luma": 0.039216,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_jointed_insect_antenna"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/11_jointed_insect_antenna.wgsl",
+        "mode": "anim",
+        "png": "/tmp/animal_qa/11_jointed_insect_antenna_anim.png",
+        "render_ms": 35463.49,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.707163,
+          "mean_luma": 0.432557,
+          "min_luma": 0.037229,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_jointed_insect_antenna"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "slow": true,
+    "status": "pass",
+    "stem": "11_jointed_insect_antenna",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 211806.7,
+      "total": 211873.81,
+      "validate": 6.28
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/11_jointed_insect_antenna.wgsl"
+  },
+  {
+    "collection": "animal",
+    "glsl": "/home/pi/GitHub/glsl-studies/animal/lib/12_snake_scales.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/12_snake_scales.wgsl",
+        "mode": "hero",
+        "png": "/tmp/animal_qa/12_snake_scales_hero.png",
+        "render_ms": 12946.94,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.1031,
+          "max_luma": 0.925705,
+          "mean_luma": 0.309247,
+          "min_luma": 0.022413,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_snake_scales"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/12_snake_scales.wgsl",
+        "mode": "macro",
+        "png": "/tmp/animal_qa/12_snake_scales_macro.png",
+        "render_ms": 11593.67,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.786115,
+          "mean_luma": 0.319625,
+          "min_luma": 0.019608,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_snake_scales"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/12_snake_scales.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/animal_qa/12_snake_scales_grazing.png",
+        "render_ms": 12959.99,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.1031,
+          "max_luma": 0.925705,
+          "mean_luma": 0.309247,
+          "min_luma": 0.022413,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_snake_scales"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/12_snake_scales.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/animal_qa/12_snake_scales_backlit.png",
+        "render_ms": 13016.77,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.1031,
+          "max_luma": 0.925705,
+          "mean_luma": 0.309247,
+          "min_luma": 0.022413,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_snake_scales"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/12_snake_scales.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/animal_qa/12_snake_scales_grayscale.png",
+        "render_ms": 12770.48,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.945098,
+          "mean_luma": 0.307982,
+          "min_luma": 0.023529,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_snake_scales"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/12_snake_scales.wgsl",
+        "mode": "anim",
+        "png": "/tmp/animal_qa/12_snake_scales_anim.png",
+        "render_ms": 12957.96,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.1031,
+          "max_luma": 0.925705,
+          "mean_luma": 0.309247,
+          "min_luma": 0.022413,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_snake_scales"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "slow": true,
+    "status": "pass",
+    "stem": "12_snake_scales",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 76771.45,
+      "total": 76837.38,
+      "validate": 5.22
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/12_snake_scales.wgsl"
+  },
+  {
+    "collection": "animal",
+    "glsl": "/home/pi/GitHub/glsl-studies/animal/lib/13_fish_scales.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/13_fish_scales.wgsl",
+        "mode": "hero",
+        "png": "/tmp/animal_qa/13_fish_scales_hero.png",
+        "render_ms": 667.22,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.2454,
+          "max_luma": 0.991506,
+          "mean_luma": 0.484037,
+          "min_luma": 0.065627,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_fish_scales"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/13_fish_scales.wgsl",
+        "mode": "macro",
+        "png": "/tmp/animal_qa/13_fish_scales_macro.png",
+        "render_ms": 992.35,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.0685,
+          "max_luma": 0.991789,
+          "mean_luma": 0.697899,
+          "min_luma": 0.183047,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_fish_scales"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/13_fish_scales.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/animal_qa/13_fish_scales_grazing.png",
+        "render_ms": 668.37,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.2454,
+          "max_luma": 0.991506,
+          "mean_luma": 0.484037,
+          "min_luma": 0.065627,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_fish_scales"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/13_fish_scales.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/animal_qa/13_fish_scales_backlit.png",
+        "render_ms": 672.39,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.2454,
+          "max_luma": 0.991506,
+          "mean_luma": 0.484037,
+          "min_luma": 0.065627,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_fish_scales"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/13_fish_scales.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/animal_qa/13_fish_scales_grayscale.png",
+        "render_ms": 572.56,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.988235,
+          "mean_luma": 0.475485,
+          "min_luma": 0.062745,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_fish_scales"
+      },
+      {
+        "collection": "animal",
+        "file": "/home/pi/GitHub/glsl-studies/animal/wgsl/13_fish_scales.wgsl",
+        "mode": "anim",
+        "png": "/tmp/animal_qa/13_fish_scales_anim.png",
+        "render_ms": 668.35,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.1248,
+          "max_luma": 0.991506,
+          "mean_luma": 0.476617,
+          "min_luma": 0.065627,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_fish_scales"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "13_fish_scales",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 4751.19,
+      "total": 4877.2,
+      "validate": 10.73
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/13_fish_scales.wgsl"
+  }
+]
