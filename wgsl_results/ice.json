@@ -1,0 +1,1488 @@
+[
+  {
+    "collection": "ice",
+    "glsl": "/home/pi/GitHub/glsl-studies/ice/lib/01_ribbed_icicle_growth.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/01_ribbed_icicle_growth.wgsl",
+        "mode": "hero",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/01_ribbed_icicle_growth_hero.png",
+        "render_ms": 1610.57,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.8085,
+          "max_luma": 1.0,
+          "mean_luma": 0.479186,
+          "min_luma": 0.228294,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_ribbed_icicle_growth"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/01_ribbed_icicle_growth.wgsl",
+        "mode": "macro",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/01_ribbed_icicle_growth_macro.png",
+        "render_ms": 455.01,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.5629,
+          "max_luma": 1.0,
+          "mean_luma": 0.544253,
+          "min_luma": 0.232216,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_ribbed_icicle_growth"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/01_ribbed_icicle_growth.wgsl",
+        "mode": "grazing",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/01_ribbed_icicle_growth_grazing.png",
+        "render_ms": 546.75,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.8085,
+          "max_luma": 1.0,
+          "mean_luma": 0.479186,
+          "min_luma": 0.228294,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_ribbed_icicle_growth"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/01_ribbed_icicle_growth.wgsl",
+        "mode": "backlit",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/01_ribbed_icicle_growth_backlit.png",
+        "render_ms": 546.13,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.8085,
+          "max_luma": 1.0,
+          "mean_luma": 0.479186,
+          "min_luma": 0.228294,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_ribbed_icicle_growth"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/01_ribbed_icicle_growth.wgsl",
+        "mode": "grayscale",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/01_ribbed_icicle_growth_grayscale.png",
+        "render_ms": 361.75,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.5535,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.47267,
+          "min_luma": 0.223529,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_ribbed_icicle_growth"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/01_ribbed_icicle_growth.wgsl",
+        "mode": "anim",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/01_ribbed_icicle_growth_anim.png",
+        "render_ms": 546.74,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.8085,
+          "max_luma": 1.0,
+          "mean_luma": 0.479186,
+          "min_luma": 0.228294,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_ribbed_icicle_growth"
+      }
+    ],
+    "reference": {
+      "mae": 0.0347,
+      "pct": 0.0002
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "01_ribbed_icicle_growth",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 5963.59,
+      "total": 6153.1,
+      "validate": 130.35
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/01_ribbed_icicle_growth.wgsl"
+  },
+  {
+    "collection": "ice",
+    "glsl": "/home/pi/GitHub/glsl-studies/ice/lib/02_windward_rime_accretion.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/02_windward_rime_accretion.wgsl",
+        "mode": "hero",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/02_windward_rime_accretion_hero.png",
+        "render_ms": 1083.43,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.962713,
+          "mean_luma": 0.572755,
+          "min_luma": 0.099089,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_windward_rime_accretion"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/02_windward_rime_accretion.wgsl",
+        "mode": "macro",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/02_windward_rime_accretion_macro.png",
+        "render_ms": 1265.04,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.962713,
+          "mean_luma": 0.626785,
+          "min_luma": 0.095167,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_windward_rime_accretion"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/02_windward_rime_accretion.wgsl",
+        "mode": "grazing",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/02_windward_rime_accretion_grazing.png",
+        "render_ms": 1070.86,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.962713,
+          "mean_luma": 0.572755,
+          "min_luma": 0.099089,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_windward_rime_accretion"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/02_windward_rime_accretion.wgsl",
+        "mode": "backlit",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/02_windward_rime_accretion_backlit.png",
+        "render_ms": 1064.28,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.962713,
+          "mean_luma": 0.572755,
+          "min_luma": 0.099089,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_windward_rime_accretion"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/02_windward_rime_accretion.wgsl",
+        "mode": "grayscale",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/02_windward_rime_accretion_grayscale.png",
+        "render_ms": 1036.51,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.567506,
+          "min_luma": 0.098039,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_windward_rime_accretion"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/02_windward_rime_accretion.wgsl",
+        "mode": "anim",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/02_windward_rime_accretion_anim.png",
+        "render_ms": 1065.54,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.962713,
+          "mean_luma": 0.572755,
+          "min_luma": 0.099089,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_windward_rime_accretion"
+      }
+    ],
+    "reference": {
+      "mae": 0.0405,
+      "pct": 0.0056
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "02_windward_rime_accretion",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 7102.7,
+      "total": 7170.15,
+      "validate": 3.84
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/02_windward_rime_accretion.wgsl"
+  },
+  {
+    "collection": "ice",
+    "glsl": "/home/pi/GitHub/glsl-studies/ice/lib/03_clear_glaze_around_a_wire.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/03_clear_glaze_around_a_wire.wgsl",
+        "mode": "hero",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/03_clear_glaze_around_a_wire_hero.png",
+        "render_ms": 397.91,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.2223,
+          "max_luma": 1.0,
+          "mean_luma": 0.444086,
+          "min_luma": 0.07594,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_clear_glaze_around_a_wire"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/03_clear_glaze_around_a_wire.wgsl",
+        "mode": "macro",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/03_clear_glaze_around_a_wire_macro.png",
+        "render_ms": 370.41,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0063,
+          "max_luma": 0.995831,
+          "mean_luma": 0.420575,
+          "min_luma": 0.073726,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_clear_glaze_around_a_wire"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/03_clear_glaze_around_a_wire.wgsl",
+        "mode": "grazing",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/03_clear_glaze_around_a_wire_grazing.png",
+        "render_ms": 396.61,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.2223,
+          "max_luma": 1.0,
+          "mean_luma": 0.444086,
+          "min_luma": 0.07594,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_clear_glaze_around_a_wire"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/03_clear_glaze_around_a_wire.wgsl",
+        "mode": "backlit",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/03_clear_glaze_around_a_wire_backlit.png",
+        "render_ms": 392.17,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.2223,
+          "max_luma": 1.0,
+          "mean_luma": 0.444086,
+          "min_luma": 0.07594,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_clear_glaze_around_a_wire"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/03_clear_glaze_around_a_wire.wgsl",
+        "mode": "grayscale",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/03_clear_glaze_around_a_wire_grayscale.png",
+        "render_ms": 243.07,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.1812,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.438635,
+          "min_luma": 0.070588,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_clear_glaze_around_a_wire"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/03_clear_glaze_around_a_wire.wgsl",
+        "mode": "anim",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/03_clear_glaze_around_a_wire_anim.png",
+        "render_ms": 396.39,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.2223,
+          "max_luma": 1.0,
+          "mean_luma": 0.444086,
+          "min_luma": 0.07594,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_clear_glaze_around_a_wire"
+      }
+    ],
+    "reference": {
+      "mae": 0.0359,
+      "pct": 0.004
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "03_clear_glaze_around_a_wire",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2707.92,
+      "total": 2772.39,
+      "validate": 4.16
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/03_clear_glaze_around_a_wire.wgsl"
+  },
+  {
+    "collection": "ice",
+    "glsl": "/home/pi/GitHub/glsl-studies/ice/lib/04_needle_ice_lifting_soil.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/04_needle_ice_lifting_soil.wgsl",
+        "mode": "hero",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/04_needle_ice_lifting_soil_hero.png",
+        "render_ms": 3137.77,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0008,
+          "max_luma": 0.882245,
+          "mean_luma": 0.290363,
+          "min_luma": 0.015954,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_needle_ice_lifting_soil"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/04_needle_ice_lifting_soil.wgsl",
+        "mode": "macro",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/04_needle_ice_lifting_soil_macro.png",
+        "render_ms": 3027.42,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.836425,
+          "mean_luma": 0.353437,
+          "min_luma": 0.015954,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_needle_ice_lifting_soil"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/04_needle_ice_lifting_soil.wgsl",
+        "mode": "grazing",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/04_needle_ice_lifting_soil_grazing.png",
+        "render_ms": 3129.8,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0008,
+          "max_luma": 0.882245,
+          "mean_luma": 0.290363,
+          "min_luma": 0.015954,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_needle_ice_lifting_soil"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/04_needle_ice_lifting_soil.wgsl",
+        "mode": "backlit",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/04_needle_ice_lifting_soil_backlit.png",
+        "render_ms": 3072.84,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0008,
+          "max_luma": 0.882245,
+          "mean_luma": 0.290363,
+          "min_luma": 0.015954,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_needle_ice_lifting_soil"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/04_needle_ice_lifting_soil.wgsl",
+        "mode": "grayscale",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/04_needle_ice_lifting_soil_grayscale.png",
+        "render_ms": 2940.62,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.901961,
+          "mean_luma": 0.289888,
+          "min_luma": 0.015686,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_needle_ice_lifting_soil"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/04_needle_ice_lifting_soil.wgsl",
+        "mode": "anim",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/04_needle_ice_lifting_soil_anim.png",
+        "render_ms": 3071.07,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0008,
+          "max_luma": 0.882245,
+          "mean_luma": 0.290363,
+          "min_luma": 0.015954,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_needle_ice_lifting_soil"
+      }
+    ],
+    "reference": {
+      "mae": 0.2485,
+      "pct": 0.3847
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "04_needle_ice_lifting_soil",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 18888.17,
+      "total": 18952.65,
+      "validate": 4.22
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/04_needle_ice_lifting_soil.wgsl"
+  },
+  {
+    "collection": "ice",
+    "glsl": "/home/pi/GitHub/glsl-studies/ice/lib/05_buried_ice_lenses.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/05_buried_ice_lenses.wgsl",
+        "mode": "hero",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/05_buried_ice_lenses_hero.png",
+        "render_ms": 1307.14,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0006,
+          "max_luma": 0.95746,
+          "mean_luma": 0.265755,
+          "min_luma": 0.017071,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_buried_ice_lenses"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/05_buried_ice_lenses.wgsl",
+        "mode": "macro",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/05_buried_ice_lenses_macro.png",
+        "render_ms": 1506.05,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.001,
+          "max_luma": 0.960547,
+          "mean_luma": 0.29352,
+          "min_luma": 0.017071,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_buried_ice_lenses"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/05_buried_ice_lenses.wgsl",
+        "mode": "grazing",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/05_buried_ice_lenses_grazing.png",
+        "render_ms": 1302.1,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0006,
+          "max_luma": 0.95746,
+          "mean_luma": 0.265755,
+          "min_luma": 0.017071,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_buried_ice_lenses"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/05_buried_ice_lenses.wgsl",
+        "mode": "backlit",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/05_buried_ice_lenses_backlit.png",
+        "render_ms": 1299.51,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0006,
+          "max_luma": 0.95746,
+          "mean_luma": 0.265755,
+          "min_luma": 0.017071,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_buried_ice_lenses"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/05_buried_ice_lenses.wgsl",
+        "mode": "grayscale",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/05_buried_ice_lenses_grayscale.png",
+        "render_ms": 1196.52,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0002,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.265562,
+          "min_luma": 0.019608,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_buried_ice_lenses"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/05_buried_ice_lenses.wgsl",
+        "mode": "anim",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/05_buried_ice_lenses_anim.png",
+        "render_ms": 1360.62,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0006,
+          "max_luma": 0.95746,
+          "mean_luma": 0.265755,
+          "min_luma": 0.017071,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_buried_ice_lenses"
+      }
+    ],
+    "reference": {
+      "mae": 0.1106,
+      "pct": 0.1282
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "05_buried_ice_lenses",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 8486.43,
+      "total": 8561.98,
+      "validate": 5.13
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/05_buried_ice_lenses.wgsl"
+  },
+  {
+    "collection": "ice",
+    "glsl": "/home/pi/GitHub/glsl-studies/ice/lib/06_pancake_ice_with_raised_rims.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/06_pancake_ice_with_raised_rims.wgsl",
+        "mode": "hero",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/06_pancake_ice_with_raised_rims_hero.png",
+        "render_ms": 890.77,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0223,
+          "max_luma": 0.996885,
+          "mean_luma": 0.490362,
+          "min_luma": 0.145222,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_pancake_ice_with_raised_rims"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/06_pancake_ice_with_raised_rims.wgsl",
+        "mode": "macro",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/06_pancake_ice_with_raised_rims_macro.png",
+        "render_ms": 899.46,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0242,
+          "max_luma": 0.996602,
+          "mean_luma": 0.565528,
+          "min_luma": 0.154182,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_pancake_ice_with_raised_rims"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/06_pancake_ice_with_raised_rims.wgsl",
+        "mode": "grazing",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/06_pancake_ice_with_raised_rims_grazing.png",
+        "render_ms": 876.33,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0223,
+          "max_luma": 0.996885,
+          "mean_luma": 0.490362,
+          "min_luma": 0.145222,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_pancake_ice_with_raised_rims"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/06_pancake_ice_with_raised_rims.wgsl",
+        "mode": "backlit",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/06_pancake_ice_with_raised_rims_backlit.png",
+        "render_ms": 877.85,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0223,
+          "max_luma": 0.996885,
+          "mean_luma": 0.490362,
+          "min_luma": 0.145222,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_pancake_ice_with_raised_rims"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/06_pancake_ice_with_raised_rims.wgsl",
+        "mode": "grayscale",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/06_pancake_ice_with_raised_rims_grayscale.png",
+        "render_ms": 795.23,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0075,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.485441,
+          "min_luma": 0.141176,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_pancake_ice_with_raised_rims"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/06_pancake_ice_with_raised_rims.wgsl",
+        "mode": "anim",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/06_pancake_ice_with_raised_rims_anim.png",
+        "render_ms": 877.63,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0223,
+          "max_luma": 0.996885,
+          "mean_luma": 0.490362,
+          "min_luma": 0.145222,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_pancake_ice_with_raised_rims"
+      }
+    ],
+    "reference": {
+      "mae": 1.777,
+      "pct": 5.34
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "06_pancake_ice_with_raised_rims",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 5720.71,
+      "total": 5782.95,
+      "validate": 3.72
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/06_pancake_ice_with_raised_rims.wgsl"
+  },
+  {
+    "collection": "ice",
+    "glsl": "/home/pi/GitHub/glsl-studies/ice/lib/07_snowmelt_sun_cups.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/07_snowmelt_sun_cups.wgsl",
+        "mode": "hero",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/07_snowmelt_sun_cups_hero.png",
+        "render_ms": 2104.72,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 5.8781,
+          "max_luma": 1.0,
+          "mean_luma": 0.788988,
+          "min_luma": 0.410016,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_snowmelt_sun_cups"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/07_snowmelt_sun_cups.wgsl",
+        "mode": "macro",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/07_snowmelt_sun_cups_macro.png",
+        "render_ms": 1949.41,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 3.4377,
+          "max_luma": 1.0,
+          "mean_luma": 0.745377,
+          "min_luma": 0.409183,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_snowmelt_sun_cups"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/07_snowmelt_sun_cups.wgsl",
+        "mode": "grazing",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/07_snowmelt_sun_cups_grazing.png",
+        "render_ms": 2103.75,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 5.8781,
+          "max_luma": 1.0,
+          "mean_luma": 0.788988,
+          "min_luma": 0.410016,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_snowmelt_sun_cups"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/07_snowmelt_sun_cups.wgsl",
+        "mode": "backlit",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/07_snowmelt_sun_cups_backlit.png",
+        "render_ms": 2103.35,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 5.8781,
+          "max_luma": 1.0,
+          "mean_luma": 0.788988,
+          "min_luma": 0.410016,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_snowmelt_sun_cups"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/07_snowmelt_sun_cups.wgsl",
+        "mode": "grayscale",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/07_snowmelt_sun_cups_grayscale.png",
+        "render_ms": 1895.64,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 4.1352,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.78372,
+          "min_luma": 0.403922,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_snowmelt_sun_cups"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/07_snowmelt_sun_cups.wgsl",
+        "mode": "anim",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/07_snowmelt_sun_cups_anim.png",
+        "render_ms": 2102.53,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 5.8781,
+          "max_luma": 1.0,
+          "mean_luma": 0.788988,
+          "min_luma": 0.410016,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_snowmelt_sun_cups"
+      }
+    ],
+    "reference": {
+      "mae": 0.074,
+      "pct": 0.0699
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "07_snowmelt_sun_cups",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 12763.2,
+      "total": 12827.56,
+      "validate": 3.0
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/07_snowmelt_sun_cups.wgsl"
+  },
+  {
+    "collection": "ice",
+    "glsl": "/home/pi/GitHub/glsl-studies/ice/lib/08_penitente_spikes.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/08_penitente_spikes.wgsl",
+        "mode": "hero",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/08_penitente_spikes_hero.png",
+        "render_ms": 2704.49,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.3237,
+          "max_luma": 1.0,
+          "mean_luma": 0.663412,
+          "min_luma": 0.388993,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_penitente_spikes"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/08_penitente_spikes.wgsl",
+        "mode": "macro",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/08_penitente_spikes_macro.png",
+        "render_ms": 2740.88,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 3.2285,
+          "max_luma": 1.0,
+          "mean_luma": 0.695334,
+          "min_luma": 0.385071,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_penitente_spikes"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/08_penitente_spikes.wgsl",
+        "mode": "grazing",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/08_penitente_spikes_grazing.png",
+        "render_ms": 2703.89,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.3237,
+          "max_luma": 1.0,
+          "mean_luma": 0.663412,
+          "min_luma": 0.388993,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_penitente_spikes"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/08_penitente_spikes.wgsl",
+        "mode": "backlit",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/08_penitente_spikes_backlit.png",
+        "render_ms": 2648.74,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.3237,
+          "max_luma": 1.0,
+          "mean_luma": 0.663412,
+          "min_luma": 0.388993,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_penitente_spikes"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/08_penitente_spikes.wgsl",
+        "mode": "grayscale",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/08_penitente_spikes_grayscale.png",
+        "render_ms": 2512.01,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.3015,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.658504,
+          "min_luma": 0.384314,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_penitente_spikes"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/08_penitente_spikes.wgsl",
+        "mode": "anim",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/08_penitente_spikes_anim.png",
+        "render_ms": 2647.34,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.3237,
+          "max_luma": 1.0,
+          "mean_luma": 0.663412,
+          "min_luma": 0.388993,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_penitente_spikes"
+      }
+    ],
+    "reference": {
+      "mae": 0.1234,
+      "pct": 0.1269
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_penitente_spikes",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 16461.94,
+      "total": 16528.41,
+      "validate": 5.29
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/08_penitente_spikes.wgsl"
+  },
+  {
+    "collection": "ice",
+    "glsl": "/home/pi/GitHub/glsl-studies/ice/lib/09_refrozen_granular_crust.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/09_refrozen_granular_crust.wgsl",
+        "mode": "hero",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/09_refrozen_granular_crust_hero.png",
+        "render_ms": 12386.6,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.7604,
+          "max_luma": 1.0,
+          "mean_luma": 0.755346,
+          "min_luma": 0.309218,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_refrozen_granular_crust"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/09_refrozen_granular_crust.wgsl",
+        "mode": "macro",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/09_refrozen_granular_crust_macro.png",
+        "render_ms": 10769.25,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 3.4102,
+          "max_luma": 1.0,
+          "mean_luma": 0.713133,
+          "min_luma": 0.308384,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_refrozen_granular_crust"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/09_refrozen_granular_crust.wgsl",
+        "mode": "grazing",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/09_refrozen_granular_crust_grazing.png",
+        "render_ms": 12131.96,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.7604,
+          "max_luma": 1.0,
+          "mean_luma": 0.755346,
+          "min_luma": 0.309218,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_refrozen_granular_crust"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/09_refrozen_granular_crust.wgsl",
+        "mode": "backlit",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/09_refrozen_granular_crust_backlit.png",
+        "render_ms": 11242.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.7604,
+          "max_luma": 1.0,
+          "mean_luma": 0.755346,
+          "min_luma": 0.309218,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_refrozen_granular_crust"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/09_refrozen_granular_crust.wgsl",
+        "mode": "grayscale",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/09_refrozen_granular_crust_grayscale.png",
+        "render_ms": 11817.17,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.0488,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.749038,
+          "min_luma": 0.301961,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_refrozen_granular_crust"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/09_refrozen_granular_crust.wgsl",
+        "mode": "anim",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/09_refrozen_granular_crust_anim.png",
+        "render_ms": 11338.31,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.7604,
+          "max_luma": 1.0,
+          "mean_luma": 0.755346,
+          "min_luma": 0.309218,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_refrozen_granular_crust"
+      }
+    ],
+    "reference": {
+      "mae": 5.58,
+      "pct": 19.41
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "slow": true,
+    "status": "pass",
+    "stem": "09_refrozen_granular_crust",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 71778.03,
+      "total": 71982.14,
+      "validate": 139.03
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/09_refrozen_granular_crust.wgsl"
+  },
+  {
+    "collection": "ice",
+    "glsl": "/home/pi/GitHub/glsl-studies/ice/lib/10_compressed_footprint_with_displaced_snow.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/10_compressed_footprint_with_displaced_snow.wgsl",
+        "mode": "hero",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/10_compressed_footprint_with_displaced_snow_hero.png",
+        "render_ms": 6339.28,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 21.7812,
+          "max_luma": 1.0,
+          "mean_luma": 0.869327,
+          "min_luma": 0.511442,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_compressed_footprint_with_displaced_snow"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/10_compressed_footprint_with_displaced_snow.wgsl",
+        "mode": "macro",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/10_compressed_footprint_with_displaced_snow_macro.png",
+        "render_ms": 7007.48,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 9.7494,
+          "max_luma": 1.0,
+          "mean_luma": 0.805423,
+          "min_luma": 0.510609,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_compressed_footprint_with_displaced_snow"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/10_compressed_footprint_with_displaced_snow.wgsl",
+        "mode": "grazing",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/10_compressed_footprint_with_displaced_snow_grazing.png",
+        "render_ms": 6339.94,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 21.7812,
+          "max_luma": 1.0,
+          "mean_luma": 0.869327,
+          "min_luma": 0.511442,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_compressed_footprint_with_displaced_snow"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/10_compressed_footprint_with_displaced_snow.wgsl",
+        "mode": "backlit",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/10_compressed_footprint_with_displaced_snow_backlit.png",
+        "render_ms": 6341.41,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 21.7812,
+          "max_luma": 1.0,
+          "mean_luma": 0.869327,
+          "min_luma": 0.511442,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_compressed_footprint_with_displaced_snow"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/10_compressed_footprint_with_displaced_snow.wgsl",
+        "mode": "grayscale",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/10_compressed_footprint_with_displaced_snow_grayscale.png",
+        "render_ms": 6132.95,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.3419,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.865555,
+          "min_luma": 0.505882,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_compressed_footprint_with_displaced_snow"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/10_compressed_footprint_with_displaced_snow.wgsl",
+        "mode": "anim",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/10_compressed_footprint_with_displaced_snow_anim.png",
+        "render_ms": 6323.46,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 21.7812,
+          "max_luma": 1.0,
+          "mean_luma": 0.869327,
+          "min_luma": 0.511442,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_compressed_footprint_with_displaced_snow"
+      }
+    ],
+    "reference": {
+      "mae": 2.184,
+      "pct": 4.73
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "10_compressed_footprint_with_displaced_snow",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 39065.85,
+      "total": 39150.62,
+      "validate": 5.51
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/10_compressed_footprint_with_displaced_snow.wgsl"
+  },
+  {
+    "collection": "ice",
+    "glsl": "/home/pi/GitHub/glsl-studies/ice/lib/11_meltwater_channels_incised_into_ice.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/11_meltwater_channels_incised_into_ice.wgsl",
+        "mode": "hero",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/11_meltwater_channels_incised_into_ice_hero.png",
+        "render_ms": 3161.39,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0006,
+          "max_luma": 0.961798,
+          "mean_luma": 0.724765,
+          "min_luma": 0.191165,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_meltwater_channels_incised_into_ice"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/11_meltwater_channels_incised_into_ice.wgsl",
+        "mode": "macro",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/11_meltwater_channels_incised_into_ice_macro.png",
+        "render_ms": 3194.87,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0058,
+          "max_luma": 0.969075,
+          "mean_luma": 0.583126,
+          "min_luma": 0.188077,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_meltwater_channels_incised_into_ice"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/11_meltwater_channels_incised_into_ice.wgsl",
+        "mode": "grazing",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/11_meltwater_channels_incised_into_ice_grazing.png",
+        "render_ms": 3189.99,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0006,
+          "max_luma": 0.961798,
+          "mean_luma": 0.724765,
+          "min_luma": 0.191165,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_meltwater_channels_incised_into_ice"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/11_meltwater_channels_incised_into_ice.wgsl",
+        "mode": "backlit",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/11_meltwater_channels_incised_into_ice_backlit.png",
+        "render_ms": 3155.86,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0006,
+          "max_luma": 0.961798,
+          "mean_luma": 0.724765,
+          "min_luma": 0.191165,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_meltwater_channels_incised_into_ice"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/11_meltwater_channels_incised_into_ice.wgsl",
+        "mode": "grayscale",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/11_meltwater_channels_incised_into_ice_grayscale.png",
+        "render_ms": 2764.23,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.712759,
+          "min_luma": 0.176471,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_meltwater_channels_incised_into_ice"
+      },
+      {
+        "collection": "ice",
+        "file": "/home/pi/GitHub/glsl-studies/ice/wgsl/11_meltwater_channels_incised_into_ice.wgsl",
+        "mode": "anim",
+        "png": "/home/pi/.hermes/cache/scratch/opencode/ice_qa/11_meltwater_channels_incised_into_ice_anim.png",
+        "render_ms": 3203.38,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0006,
+          "max_luma": 0.961798,
+          "mean_luma": 0.724765,
+          "min_luma": 0.191165,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_meltwater_channels_incised_into_ice"
+      }
+    ],
+    "reference": {
+      "mae": 0.652,
+      "pct": 0.22
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "11_meltwater_channels_incised_into_ice",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 19240.62,
+      "total": 19314.53,
+      "validate": 4.0
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/11_meltwater_channels_incised_into_ice.wgsl"
+  }
+]
