@@ -1,0 +1,1967 @@
+[
+  {
+    "collection": "construction",
+    "glsl": "/home/pi/GitHub/glsl-studies/construction/lib/01_dovetail_joint.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/01_dovetail_joint.wgsl",
+        "mode": "hero",
+        "png": "/tmp/construction_qa/01_dovetail_joint_hero.png",
+        "render_ms": 1694.45,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.784984,
+          "mean_luma": 0.465827,
+          "min_luma": 0.068565,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_dovetail_joint"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/01_dovetail_joint.wgsl",
+        "mode": "macro",
+        "png": "/tmp/construction_qa/01_dovetail_joint_macro.png",
+        "render_ms": 1665.87,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.763708,
+          "mean_luma": 0.479595,
+          "min_luma": 0.067732,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_dovetail_joint"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/01_dovetail_joint.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/construction_qa/01_dovetail_joint_grazing.png",
+        "render_ms": 892.49,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.784984,
+          "mean_luma": 0.465827,
+          "min_luma": 0.068565,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_dovetail_joint"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/01_dovetail_joint.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/construction_qa/01_dovetail_joint_backlit.png",
+        "render_ms": 880.61,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.784984,
+          "mean_luma": 0.465827,
+          "min_luma": 0.068565,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_dovetail_joint"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/01_dovetail_joint.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/construction_qa/01_dovetail_joint_grayscale.png",
+        "render_ms": 853.88,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.792157,
+          "mean_luma": 0.468008,
+          "min_luma": 0.070588,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_dovetail_joint"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/01_dovetail_joint.wgsl",
+        "mode": "anim",
+        "png": "/tmp/construction_qa/01_dovetail_joint_anim.png",
+        "render_ms": 898.15,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.784984,
+          "mean_luma": 0.465827,
+          "min_luma": 0.068565,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_dovetail_joint"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "01_dovetail_joint",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 8779.87,
+      "total": 8974.69,
+      "validate": 131.79
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/01_dovetail_joint.wgsl"
+  },
+  {
+    "collection": "construction",
+    "glsl": "/home/pi/GitHub/glsl-studies/construction/lib/02_mortise_and_tenon.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/02_mortise_and_tenon.wgsl",
+        "mode": "hero",
+        "png": "/tmp/construction_qa/02_mortise_and_tenon_hero.png",
+        "render_ms": 865.6,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.742082,
+          "mean_luma": 0.425444,
+          "min_luma": 0.143522,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_mortise_and_tenon"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/02_mortise_and_tenon.wgsl",
+        "mode": "macro",
+        "png": "/tmp/construction_qa/02_mortise_and_tenon_macro.png",
+        "render_ms": 1544.66,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.703999,
+          "mean_luma": 0.418637,
+          "min_luma": 0.143522,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_mortise_and_tenon"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/02_mortise_and_tenon.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/construction_qa/02_mortise_and_tenon_grazing.png",
+        "render_ms": 867.63,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.742082,
+          "mean_luma": 0.425444,
+          "min_luma": 0.143522,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_mortise_and_tenon"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/02_mortise_and_tenon.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/construction_qa/02_mortise_and_tenon_backlit.png",
+        "render_ms": 975.57,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.742082,
+          "mean_luma": 0.425444,
+          "min_luma": 0.143522,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_mortise_and_tenon"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/02_mortise_and_tenon.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/construction_qa/02_mortise_and_tenon_grayscale.png",
+        "render_ms": 794.3,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.745098,
+          "mean_luma": 0.424929,
+          "min_luma": 0.14902,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_mortise_and_tenon"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/02_mortise_and_tenon.wgsl",
+        "mode": "anim",
+        "png": "/tmp/construction_qa/02_mortise_and_tenon_anim.png",
+        "render_ms": 874.48,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.742082,
+          "mean_luma": 0.425444,
+          "min_luma": 0.143522,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_mortise_and_tenon"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "02_mortise_and_tenon",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 6449.49,
+      "total": 6520.76,
+      "validate": 7.26
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/02_mortise_and_tenon.wgsl"
+  },
+  {
+    "collection": "construction",
+    "glsl": "/home/pi/GitHub/glsl-studies/construction/lib/03_scarf_joint.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/03_scarf_joint.wgsl",
+        "mode": "hero",
+        "png": "/tmp/construction_qa/03_scarf_joint_hero.png",
+        "render_ms": 1247.29,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.613495,
+          "mean_luma": 0.393803,
+          "min_luma": 0.060439,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_scarf_joint"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/03_scarf_joint.wgsl",
+        "mode": "macro",
+        "png": "/tmp/construction_qa/03_scarf_joint_macro.png",
+        "render_ms": 3373.13,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.588565,
+          "mean_luma": 0.391397,
+          "min_luma": 0.058772,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_scarf_joint"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/03_scarf_joint.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/construction_qa/03_scarf_joint_grazing.png",
+        "render_ms": 1239.56,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.613495,
+          "mean_luma": 0.393803,
+          "min_luma": 0.060439,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_scarf_joint"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/03_scarf_joint.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/construction_qa/03_scarf_joint_backlit.png",
+        "render_ms": 1229.8,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.613495,
+          "mean_luma": 0.393803,
+          "min_luma": 0.060439,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_scarf_joint"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/03_scarf_joint.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/construction_qa/03_scarf_joint_grayscale.png",
+        "render_ms": 1170.57,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.623529,
+          "mean_luma": 0.394052,
+          "min_luma": 0.062745,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_scarf_joint"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/03_scarf_joint.wgsl",
+        "mode": "anim",
+        "png": "/tmp/construction_qa/03_scarf_joint_anim.png",
+        "render_ms": 1405.84,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.613495,
+          "mean_luma": 0.393803,
+          "min_luma": 0.060439,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_scarf_joint"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "03_scarf_joint",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 10203.22,
+      "total": 10279.66,
+      "validate": 8.43
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/03_scarf_joint.wgsl"
+  },
+  {
+    "collection": "construction",
+    "glsl": "/home/pi/GitHub/glsl-studies/construction/lib/04_tongue_and_groove_boards.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/04_tongue_and_groove_boards.wgsl",
+        "mode": "hero",
+        "png": "/tmp/construction_qa/04_tongue_and_groove_boards_hero.png",
+        "render_ms": 1601.13,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.676569,
+          "mean_luma": 0.424925,
+          "min_luma": 0.161236,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_tongue_and_groove_boards"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/04_tongue_and_groove_boards.wgsl",
+        "mode": "macro",
+        "png": "/tmp/construction_qa/04_tongue_and_groove_boards_macro.png",
+        "render_ms": 4470.81,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.684962,
+          "mean_luma": 0.505948,
+          "min_luma": 0.164304,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_tongue_and_groove_boards"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/04_tongue_and_groove_boards.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/construction_qa/04_tongue_and_groove_boards_grazing.png",
+        "render_ms": 1595.01,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.676569,
+          "mean_luma": 0.424925,
+          "min_luma": 0.161236,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_tongue_and_groove_boards"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/04_tongue_and_groove_boards.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/construction_qa/04_tongue_and_groove_boards_backlit.png",
+        "render_ms": 1587.28,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.676569,
+          "mean_luma": 0.424925,
+          "min_luma": 0.161236,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_tongue_and_groove_boards"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/04_tongue_and_groove_boards.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/construction_qa/04_tongue_and_groove_boards_grayscale.png",
+        "render_ms": 1613.84,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.678431,
+          "mean_luma": 0.426055,
+          "min_luma": 0.160784,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_tongue_and_groove_boards"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/04_tongue_and_groove_boards.wgsl",
+        "mode": "anim",
+        "png": "/tmp/construction_qa/04_tongue_and_groove_boards_anim.png",
+        "render_ms": 1593.56,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.676569,
+          "mean_luma": 0.424925,
+          "min_luma": 0.161236,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_tongue_and_groove_boards"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "04_tongue_and_groove_boards",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 12993.82,
+      "total": 13067.07,
+      "validate": 7.63
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/04_tongue_and_groove_boards.wgsl"
+  },
+  {
+    "collection": "construction",
+    "glsl": "/home/pi/GitHub/glsl-studies/construction/lib/05_exposed_plywood_plies.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/05_exposed_plywood_plies.wgsl",
+        "mode": "hero",
+        "png": "/tmp/construction_qa/05_exposed_plywood_plies_hero.png",
+        "render_ms": 405.46,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.832634,
+          "mean_luma": 0.434678,
+          "min_luma": 0.269464,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_exposed_plywood_plies"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/05_exposed_plywood_plies.wgsl",
+        "mode": "macro",
+        "png": "/tmp/construction_qa/05_exposed_plywood_plies_macro.png",
+        "render_ms": 541.24,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.813042,
+          "mean_luma": 0.459256,
+          "min_luma": 0.284659,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_exposed_plywood_plies"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/05_exposed_plywood_plies.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/construction_qa/05_exposed_plywood_plies_grazing.png",
+        "render_ms": 400.21,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.832634,
+          "mean_luma": 0.434678,
+          "min_luma": 0.269464,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_exposed_plywood_plies"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/05_exposed_plywood_plies.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/construction_qa/05_exposed_plywood_plies_backlit.png",
+        "render_ms": 395.09,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.832634,
+          "mean_luma": 0.434678,
+          "min_luma": 0.269464,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_exposed_plywood_plies"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/05_exposed_plywood_plies.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/construction_qa/05_exposed_plywood_plies_grayscale.png",
+        "render_ms": 335.5,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.835294,
+          "mean_luma": 0.433705,
+          "min_luma": 0.27451,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_exposed_plywood_plies"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/05_exposed_plywood_plies.wgsl",
+        "mode": "anim",
+        "png": "/tmp/construction_qa/05_exposed_plywood_plies_anim.png",
+        "render_ms": 401.51,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.832634,
+          "mean_luma": 0.434678,
+          "min_luma": 0.269464,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_exposed_plywood_plies"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "05_exposed_plywood_plies",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3000.93,
+      "total": 3070.74,
+      "validate": 7.91
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/05_exposed_plywood_plies.wgsl"
+  },
+  {
+    "collection": "construction",
+    "glsl": "/home/pi/GitHub/glsl-studies/construction/lib/06_lapped_corrugated_sheet.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/06_lapped_corrugated_sheet.wgsl",
+        "mode": "hero",
+        "png": "/tmp/construction_qa/06_lapped_corrugated_sheet_hero.png",
+        "render_ms": 870.04,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.001,
+          "max_luma": 0.99462,
+          "mean_luma": 0.359763,
+          "min_luma": 0.054068,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_lapped_corrugated_sheet"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/06_lapped_corrugated_sheet.wgsl",
+        "mode": "macro",
+        "png": "/tmp/construction_qa/06_lapped_corrugated_sheet_macro.png",
+        "render_ms": 2298.42,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0042,
+          "max_luma": 0.99547,
+          "mean_luma": 0.475398,
+          "min_luma": 0.050147,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_lapped_corrugated_sheet"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/06_lapped_corrugated_sheet.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/construction_qa/06_lapped_corrugated_sheet_grazing.png",
+        "render_ms": 855.34,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.001,
+          "max_luma": 0.99462,
+          "mean_luma": 0.359763,
+          "min_luma": 0.054068,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_lapped_corrugated_sheet"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/06_lapped_corrugated_sheet.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/construction_qa/06_lapped_corrugated_sheet_backlit.png",
+        "render_ms": 916.37,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.001,
+          "max_luma": 0.99462,
+          "mean_luma": 0.359763,
+          "min_luma": 0.054068,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_lapped_corrugated_sheet"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/06_lapped_corrugated_sheet.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/construction_qa/06_lapped_corrugated_sheet_grayscale.png",
+        "render_ms": 806.16,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0002,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.357228,
+          "min_luma": 0.05098,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_lapped_corrugated_sheet"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/06_lapped_corrugated_sheet.wgsl",
+        "mode": "anim",
+        "png": "/tmp/construction_qa/06_lapped_corrugated_sheet_anim.png",
+        "render_ms": 855.24,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.001,
+          "max_luma": 0.99462,
+          "mean_luma": 0.359763,
+          "min_luma": 0.054068,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_lapped_corrugated_sheet"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "06_lapped_corrugated_sheet",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 7137.1,
+      "total": 7220.51,
+      "validate": 9.4
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/06_lapped_corrugated_sheet.wgsl"
+  },
+  {
+    "collection": "construction",
+    "glsl": "/home/pi/GitHub/glsl-studies/construction/lib/07_standing_seam_metal_fold.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/07_standing_seam_metal_fold.wgsl",
+        "mode": "hero",
+        "png": "/tmp/construction_qa/07_standing_seam_metal_fold_hero.png",
+        "render_ms": 1138.96,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.882311,
+          "mean_luma": 0.334544,
+          "min_luma": 0.14219,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_standing_seam_metal_fold"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/07_standing_seam_metal_fold.wgsl",
+        "mode": "macro",
+        "png": "/tmp/construction_qa/07_standing_seam_metal_fold_macro.png",
+        "render_ms": 3104.26,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.933055,
+          "mean_luma": 0.376113,
+          "min_luma": 0.138536,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_standing_seam_metal_fold"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/07_standing_seam_metal_fold.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/construction_qa/07_standing_seam_metal_fold_grazing.png",
+        "render_ms": 1131.55,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.882311,
+          "mean_luma": 0.334544,
+          "min_luma": 0.14219,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_standing_seam_metal_fold"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/07_standing_seam_metal_fold.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/construction_qa/07_standing_seam_metal_fold_backlit.png",
+        "render_ms": 1132.85,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.882311,
+          "mean_luma": 0.334544,
+          "min_luma": 0.14219,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_standing_seam_metal_fold"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/07_standing_seam_metal_fold.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/construction_qa/07_standing_seam_metal_fold_grayscale.png",
+        "render_ms": 1066.73,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.878431,
+          "mean_luma": 0.333124,
+          "min_luma": 0.145098,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_standing_seam_metal_fold"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/07_standing_seam_metal_fold.wgsl",
+        "mode": "anim",
+        "png": "/tmp/construction_qa/07_standing_seam_metal_fold_anim.png",
+        "render_ms": 1183.28,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.882311,
+          "mean_luma": 0.334544,
+          "min_luma": 0.14219,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_standing_seam_metal_fold"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "07_standing_seam_metal_fold",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 9283.83,
+      "total": 9358.77,
+      "validate": 8.98
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/07_standing_seam_metal_fold.wgsl"
+  },
+  {
+    "collection": "construction",
+    "glsl": "/home/pi/GitHub/glsl-studies/construction/lib/08_flemish_brick_bond.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/08_flemish_brick_bond.wgsl",
+        "mode": "hero",
+        "png": "/tmp/construction_qa/08_flemish_brick_bond_hero.png",
+        "render_ms": 1666.68,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.692824,
+          "mean_luma": 0.412204,
+          "min_luma": 0.098996,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_flemish_brick_bond"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/08_flemish_brick_bond.wgsl",
+        "mode": "macro",
+        "png": "/tmp/construction_qa/08_flemish_brick_bond_macro.png",
+        "render_ms": 3723.22,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.654827,
+          "mean_luma": 0.299078,
+          "min_luma": 0.113885,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_flemish_brick_bond"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/08_flemish_brick_bond.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/construction_qa/08_flemish_brick_bond_grazing.png",
+        "render_ms": 1662.6,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.692824,
+          "mean_luma": 0.412204,
+          "min_luma": 0.098996,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_flemish_brick_bond"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/08_flemish_brick_bond.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/construction_qa/08_flemish_brick_bond_backlit.png",
+        "render_ms": 1663.01,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.692824,
+          "mean_luma": 0.412204,
+          "min_luma": 0.098996,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_flemish_brick_bond"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/08_flemish_brick_bond.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/construction_qa/08_flemish_brick_bond_grayscale.png",
+        "render_ms": 1677.49,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.694118,
+          "mean_luma": 0.417063,
+          "min_luma": 0.105882,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_flemish_brick_bond"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/08_flemish_brick_bond.wgsl",
+        "mode": "anim",
+        "png": "/tmp/construction_qa/08_flemish_brick_bond_anim.png",
+        "render_ms": 1662.68,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.692824,
+          "mean_luma": 0.412204,
+          "min_luma": 0.098996,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_flemish_brick_bond"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_flemish_brick_bond",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 12603.62,
+      "total": 12675.06,
+      "validate": 8.18
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/08_flemish_brick_bond.wgsl"
+  },
+  {
+    "collection": "construction",
+    "glsl": "/home/pi/GitHub/glsl-studies/construction/lib/09_wedge_shaped_arch_stones.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/09_wedge_shaped_arch_stones.wgsl",
+        "mode": "hero",
+        "png": "/tmp/construction_qa/09_wedge_shaped_arch_stones_hero.png",
+        "render_ms": 843.95,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.900867,
+          "mean_luma": 0.391101,
+          "min_luma": 0.152359,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_wedge_shaped_arch_stones"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/09_wedge_shaped_arch_stones.wgsl",
+        "mode": "macro",
+        "png": "/tmp/construction_qa/09_wedge_shaped_arch_stones_macro.png",
+        "render_ms": 1153.1,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.818498,
+          "mean_luma": 0.409823,
+          "min_luma": 0.149555,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_wedge_shaped_arch_stones"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/09_wedge_shaped_arch_stones.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/construction_qa/09_wedge_shaped_arch_stones_grazing.png",
+        "render_ms": 882.6,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.900867,
+          "mean_luma": 0.391101,
+          "min_luma": 0.152359,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_wedge_shaped_arch_stones"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/09_wedge_shaped_arch_stones.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/construction_qa/09_wedge_shaped_arch_stones_backlit.png",
+        "render_ms": 841.37,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.900867,
+          "mean_luma": 0.391101,
+          "min_luma": 0.152359,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_wedge_shaped_arch_stones"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/09_wedge_shaped_arch_stones.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/construction_qa/09_wedge_shaped_arch_stones_grayscale.png",
+        "render_ms": 792.8,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.901961,
+          "mean_luma": 0.390341,
+          "min_luma": 0.152941,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_wedge_shaped_arch_stones"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/09_wedge_shaped_arch_stones.wgsl",
+        "mode": "anim",
+        "png": "/tmp/construction_qa/09_wedge_shaped_arch_stones_anim.png",
+        "render_ms": 837.79,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.900867,
+          "mean_luma": 0.391101,
+          "min_luma": 0.152359,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_wedge_shaped_arch_stones"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "09_wedge_shaped_arch_stones",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 5891.99,
+      "total": 5964.05,
+      "validate": 8.11
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/09_wedge_shaped_arch_stones.wgsl"
+  },
+  {
+    "collection": "construction",
+    "glsl": "/home/pi/GitHub/glsl-studies/construction/lib/10_overlapping_slate_shingles.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/10_overlapping_slate_shingles.wgsl",
+        "mode": "hero",
+        "png": "/tmp/construction_qa/10_overlapping_slate_shingles_hero.png",
+        "render_ms": 1259.98,
+        "stats": {
+          "black_pct": 0.0008,
+          "clip_pct": 0.0,
+          "max_luma": 0.530868,
+          "mean_luma": 0.302993,
+          "min_luma": 0.010931,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_overlapping_slate_shingles"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/10_overlapping_slate_shingles.wgsl",
+        "mode": "macro",
+        "png": "/tmp/construction_qa/10_overlapping_slate_shingles_macro.png",
+        "render_ms": 1295.92,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.530585,
+          "mean_luma": 0.294722,
+          "min_luma": 0.012048,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_overlapping_slate_shingles"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/10_overlapping_slate_shingles.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/construction_qa/10_overlapping_slate_shingles_grazing.png",
+        "render_ms": 1243.41,
+        "stats": {
+          "black_pct": 0.0008,
+          "clip_pct": 0.0,
+          "max_luma": 0.530868,
+          "mean_luma": 0.302993,
+          "min_luma": 0.010931,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_overlapping_slate_shingles"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/10_overlapping_slate_shingles.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/construction_qa/10_overlapping_slate_shingles_backlit.png",
+        "render_ms": 1249.33,
+        "stats": {
+          "black_pct": 0.0008,
+          "clip_pct": 0.0,
+          "max_luma": 0.530868,
+          "mean_luma": 0.302993,
+          "min_luma": 0.010931,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_overlapping_slate_shingles"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/10_overlapping_slate_shingles.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/construction_qa/10_overlapping_slate_shingles_grayscale.png",
+        "render_ms": 962.02,
+        "stats": {
+          "black_pct": 0.0025,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.529412,
+          "mean_luma": 0.300471,
+          "min_luma": 0.011765,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_overlapping_slate_shingles"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/10_overlapping_slate_shingles.wgsl",
+        "mode": "anim",
+        "png": "/tmp/construction_qa/10_overlapping_slate_shingles_anim.png",
+        "render_ms": 1292.29,
+        "stats": {
+          "black_pct": 0.0008,
+          "clip_pct": 0.0,
+          "max_luma": 0.530868,
+          "mean_luma": 0.302993,
+          "min_luma": 0.010931,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_overlapping_slate_shingles"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "10_overlapping_slate_shingles",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 7830.57,
+      "total": 7892.08,
+      "validate": 3.36
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/10_overlapping_slate_shingles.wgsl"
+  },
+  {
+    "collection": "construction",
+    "glsl": "/home/pi/GitHub/glsl-studies/construction/lib/11_lead_strips_joining_stained_glass.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/11_lead_strips_joining_stained_glass.wgsl",
+        "mode": "hero",
+        "png": "/tmp/construction_qa/11_lead_strips_joining_stained_glass_hero.png",
+        "render_ms": 714.92,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0187,
+          "max_luma": 0.983955,
+          "mean_luma": 0.485357,
+          "min_luma": 0.115429,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_lead_strips_joining_stained_glass"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/11_lead_strips_joining_stained_glass.wgsl",
+        "mode": "macro",
+        "png": "/tmp/construction_qa/11_lead_strips_joining_stained_glass_macro.png",
+        "render_ms": 685.98,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.1146,
+          "max_luma": 0.935888,
+          "mean_luma": 0.442197,
+          "min_luma": 0.123272,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_lead_strips_joining_stained_glass"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/11_lead_strips_joining_stained_glass.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/construction_qa/11_lead_strips_joining_stained_glass_grazing.png",
+        "render_ms": 708.04,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0187,
+          "max_luma": 0.983955,
+          "mean_luma": 0.485357,
+          "min_luma": 0.115429,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_lead_strips_joining_stained_glass"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/11_lead_strips_joining_stained_glass.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/construction_qa/11_lead_strips_joining_stained_glass_backlit.png",
+        "render_ms": 710.61,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0187,
+          "max_luma": 0.983955,
+          "mean_luma": 0.485357,
+          "min_luma": 0.115429,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_lead_strips_joining_stained_glass"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/11_lead_strips_joining_stained_glass.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/construction_qa/11_lead_strips_joining_stained_glass_grayscale.png",
+        "render_ms": 372.51,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.976471,
+          "mean_luma": 0.476337,
+          "min_luma": 0.113725,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_lead_strips_joining_stained_glass"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/11_lead_strips_joining_stained_glass.wgsl",
+        "mode": "anim",
+        "png": "/tmp/construction_qa/11_lead_strips_joining_stained_glass_anim.png",
+        "render_ms": 709.48,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0187,
+          "max_luma": 0.983955,
+          "mean_luma": 0.485357,
+          "min_luma": 0.115429,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_lead_strips_joining_stained_glass"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "11_lead_strips_joining_stained_glass",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 4423.89,
+      "total": 4486.6,
+      "validate": 4.36
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/11_lead_strips_joining_stained_glass.wgsl"
+  },
+  {
+    "collection": "construction",
+    "glsl": "/home/pi/GitHub/glsl-studies/construction/lib/12_dry_stone_wall.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/12_dry_stone_wall.wgsl",
+        "mode": "hero",
+        "png": "/tmp/construction_qa/12_dry_stone_wall_hero.png",
+        "render_ms": 947.44,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.806704,
+          "mean_luma": 0.423387,
+          "min_luma": 0.0647,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_dry_stone_wall"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/12_dry_stone_wall.wgsl",
+        "mode": "macro",
+        "png": "/tmp/construction_qa/12_dry_stone_wall_macro.png",
+        "render_ms": 1106.65,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.727592,
+          "mean_luma": 0.388153,
+          "min_luma": 0.069739,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_dry_stone_wall"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/12_dry_stone_wall.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/construction_qa/12_dry_stone_wall_grazing.png",
+        "render_ms": 945.78,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.806704,
+          "mean_luma": 0.423387,
+          "min_luma": 0.0647,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_dry_stone_wall"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/12_dry_stone_wall.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/construction_qa/12_dry_stone_wall_backlit.png",
+        "render_ms": 946.55,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.806704,
+          "mean_luma": 0.423387,
+          "min_luma": 0.0647,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_dry_stone_wall"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/12_dry_stone_wall.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/construction_qa/12_dry_stone_wall_grayscale.png",
+        "render_ms": 776.95,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.8,
+          "mean_luma": 0.421829,
+          "min_luma": 0.062745,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_dry_stone_wall"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/12_dry_stone_wall.wgsl",
+        "mode": "anim",
+        "png": "/tmp/construction_qa/12_dry_stone_wall_anim.png",
+        "render_ms": 943.33,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.806704,
+          "mean_luma": 0.423387,
+          "min_luma": 0.0647,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_dry_stone_wall"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "12_dry_stone_wall",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 6193.02,
+      "total": 6256.6,
+      "validate": 4.62
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/12_dry_stone_wall.wgsl"
+  },
+  {
+    "collection": "construction",
+    "glsl": "/home/pi/GitHub/glsl-studies/construction/lib/13_clay_roof_tiles.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/13_clay_roof_tiles.wgsl",
+        "mode": "hero",
+        "png": "/tmp/construction_qa/13_clay_roof_tiles_hero.png",
+        "render_ms": 782.79,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.603315,
+          "mean_luma": 0.311546,
+          "min_luma": 0.063722,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_clay_roof_tiles"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/13_clay_roof_tiles.wgsl",
+        "mode": "macro",
+        "png": "/tmp/construction_qa/13_clay_roof_tiles_macro.png",
+        "render_ms": 959.35,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.593218,
+          "mean_luma": 0.306527,
+          "min_luma": 0.107889,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_clay_roof_tiles"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/13_clay_roof_tiles.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/construction_qa/13_clay_roof_tiles_grazing.png",
+        "render_ms": 777.47,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.603315,
+          "mean_luma": 0.311546,
+          "min_luma": 0.063722,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_clay_roof_tiles"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/13_clay_roof_tiles.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/construction_qa/13_clay_roof_tiles_backlit.png",
+        "render_ms": 769.94,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.603315,
+          "mean_luma": 0.311546,
+          "min_luma": 0.063722,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_clay_roof_tiles"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/13_clay_roof_tiles.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/construction_qa/13_clay_roof_tiles_grayscale.png",
+        "render_ms": 612.12,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.631373,
+          "mean_luma": 0.326664,
+          "min_luma": 0.066667,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_clay_roof_tiles"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/13_clay_roof_tiles.wgsl",
+        "mode": "anim",
+        "png": "/tmp/construction_qa/13_clay_roof_tiles_anim.png",
+        "render_ms": 773.45,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.603315,
+          "mean_luma": 0.311546,
+          "min_luma": 0.063722,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_clay_roof_tiles"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "13_clay_roof_tiles",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 5189.18,
+      "total": 5254.08,
+      "validate": 3.79
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/13_clay_roof_tiles.wgsl"
+  },
+  {
+    "collection": "construction",
+    "glsl": "/home/pi/GitHub/glsl-studies/construction/lib/14_cobblestones.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/14_cobblestones.wgsl",
+        "mode": "hero",
+        "png": "/tmp/construction_qa/14_cobblestones_hero.png",
+        "render_ms": 633.71,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.881093,
+          "mean_luma": 0.29513,
+          "min_luma": 0.082049,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_cobblestones"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/14_cobblestones.wgsl",
+        "mode": "macro",
+        "png": "/tmp/construction_qa/14_cobblestones_macro.png",
+        "render_ms": 729.46,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.881093,
+          "mean_luma": 0.305598,
+          "min_luma": 0.077845,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_cobblestones"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/14_cobblestones.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/construction_qa/14_cobblestones_grazing.png",
+        "render_ms": 625.59,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.881093,
+          "mean_luma": 0.29513,
+          "min_luma": 0.082049,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_cobblestones"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/14_cobblestones.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/construction_qa/14_cobblestones_backlit.png",
+        "render_ms": 628.05,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.881093,
+          "mean_luma": 0.29513,
+          "min_luma": 0.082049,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_cobblestones"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/14_cobblestones.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/construction_qa/14_cobblestones_grayscale.png",
+        "render_ms": 521.29,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.878431,
+          "mean_luma": 0.295424,
+          "min_luma": 0.082353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_cobblestones"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/14_cobblestones.wgsl",
+        "mode": "anim",
+        "png": "/tmp/construction_qa/14_cobblestones_anim.png",
+        "render_ms": 626.12,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.881093,
+          "mean_luma": 0.29513,
+          "min_luma": 0.082049,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_cobblestones"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "14_cobblestones",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 4293.88,
+      "total": 4357.44,
+      "validate": 4.63
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/14_cobblestones.wgsl"
+  },
+  {
+    "collection": "construction",
+    "glsl": "/home/pi/GitHub/glsl-studies/construction/lib/15_glass_curtain_wall.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/15_glass_curtain_wall.wgsl",
+        "mode": "hero",
+        "png": "/tmp/construction_qa/15_glass_curtain_wall_hero.png",
+        "render_ms": 639.97,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.762158,
+          "mean_luma": 0.367885,
+          "min_luma": 0.066703,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "15_glass_curtain_wall"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/15_glass_curtain_wall.wgsl",
+        "mode": "macro",
+        "png": "/tmp/construction_qa/15_glass_curtain_wall_macro.png",
+        "render_ms": 629.16,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.801656,
+          "mean_luma": 0.373451,
+          "min_luma": 0.070624,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "15_glass_curtain_wall"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/15_glass_curtain_wall.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/construction_qa/15_glass_curtain_wall_grazing.png",
+        "render_ms": 624.27,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.762158,
+          "mean_luma": 0.367885,
+          "min_luma": 0.066703,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "15_glass_curtain_wall"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/15_glass_curtain_wall.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/construction_qa/15_glass_curtain_wall_backlit.png",
+        "render_ms": 605.76,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.762158,
+          "mean_luma": 0.367885,
+          "min_luma": 0.066703,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "15_glass_curtain_wall"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/15_glass_curtain_wall.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/construction_qa/15_glass_curtain_wall_grayscale.png",
+        "render_ms": 316.75,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.760784,
+          "mean_luma": 0.365255,
+          "min_luma": 0.066667,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "15_glass_curtain_wall"
+      },
+      {
+        "collection": "construction",
+        "file": "/home/pi/GitHub/glsl-studies/construction/wgsl/15_glass_curtain_wall.wgsl",
+        "mode": "anim",
+        "png": "/tmp/construction_qa/15_glass_curtain_wall_anim.png",
+        "render_ms": 603.6,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.762158,
+          "mean_luma": 0.367885,
+          "min_luma": 0.066703,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "15_glass_curtain_wall"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "15_glass_curtain_wall",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3937.54,
+      "total": 4001.84,
+      "validate": 4.42
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/15_glass_curtain_wall.wgsl"
+  }
+]

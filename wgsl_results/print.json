@@ -11,7 +11,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/01_folded_paper_crease_with_sheet_thickness.wgsl",
         "mode": "hero",
         "png": "/tmp/print_qa/01_folded_paper_crease_with_sheet_thickness_hero.png",
-        "render_ms": 4801.42,
+        "render_ms": 4785.18,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -28,7 +28,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/01_folded_paper_crease_with_sheet_thickness.wgsl",
         "mode": "macro",
         "png": "/tmp/print_qa/01_folded_paper_crease_with_sheet_thickness_macro.png",
-        "render_ms": 6095.66,
+        "render_ms": 6078.87,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -45,7 +45,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/01_folded_paper_crease_with_sheet_thickness.wgsl",
         "mode": "grazing",
         "png": "/tmp/print_qa/01_folded_paper_crease_with_sheet_thickness_grazing.png",
-        "render_ms": 4029.29,
+        "render_ms": 4061.77,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -62,7 +62,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/01_folded_paper_crease_with_sheet_thickness.wgsl",
         "mode": "backlit",
         "png": "/tmp/print_qa/01_folded_paper_crease_with_sheet_thickness_backlit.png",
-        "render_ms": 3995.75,
+        "render_ms": 3995.96,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -79,7 +79,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/01_folded_paper_crease_with_sheet_thickness.wgsl",
         "mode": "grayscale",
         "png": "/tmp/print_qa/01_folded_paper_crease_with_sheet_thickness_grayscale.png",
-        "render_ms": 3984.7,
+        "render_ms": 3925.28,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -97,7 +97,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/01_folded_paper_crease_with_sheet_thickness.wgsl",
         "mode": "anim",
         "png": "/tmp/print_qa/01_folded_paper_crease_with_sheet_thickness_anim.png",
-        "render_ms": 4002.18,
+        "render_ms": 4090.1,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -122,9 +122,9 @@
     "stem": "01_folded_paper_crease_with_sheet_thickness",
     "subset_green": true,
     "timings_ms": {
-      "render": 28808.83,
-      "total": 29003.36,
-      "validate": 130.66
+      "render": 28842.47,
+      "total": 29036.77,
+      "validate": 133.36
     },
     "validate_error": "",
     "validate_ok": true,
@@ -142,7 +142,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/02_corrugated_cardboard_cutaway.wgsl",
         "mode": "hero",
         "png": "/tmp/print_qa/02_corrugated_cardboard_cutaway_hero.png",
-        "render_ms": 2917.34,
+        "render_ms": 2927.23,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -159,7 +159,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/02_corrugated_cardboard_cutaway.wgsl",
         "mode": "macro",
         "png": "/tmp/print_qa/02_corrugated_cardboard_cutaway_macro.png",
-        "render_ms": 6114.66,
+        "render_ms": 6134.06,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -176,7 +176,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/02_corrugated_cardboard_cutaway.wgsl",
         "mode": "grazing",
         "png": "/tmp/print_qa/02_corrugated_cardboard_cutaway_grazing.png",
-        "render_ms": 2919.62,
+        "render_ms": 2980.93,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -193,7 +193,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/02_corrugated_cardboard_cutaway.wgsl",
         "mode": "backlit",
         "png": "/tmp/print_qa/02_corrugated_cardboard_cutaway_backlit.png",
-        "render_ms": 2914.45,
+        "render_ms": 2909.91,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -210,7 +210,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/02_corrugated_cardboard_cutaway.wgsl",
         "mode": "grayscale",
         "png": "/tmp/print_qa/02_corrugated_cardboard_cutaway_grayscale.png",
-        "render_ms": 2805.84,
+        "render_ms": 2810.4,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -228,7 +228,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/02_corrugated_cardboard_cutaway.wgsl",
         "mode": "anim",
         "png": "/tmp/print_qa/02_corrugated_cardboard_cutaway_anim.png",
-        "render_ms": 2913.82,
+        "render_ms": 2917.53,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -253,9 +253,9 @@
     "stem": "02_corrugated_cardboard_cutaway",
     "subset_green": true,
     "timings_ms": {
-      "render": 21094.27,
-      "total": 21159.06,
-      "validate": 5.19
+      "render": 21204.67,
+      "total": 21270.6,
+      "validate": 5.51
     },
     "validate_error": "",
     "validate_ok": true,
@@ -273,7 +273,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/03_translucent_watermark.wgsl",
         "mode": "hero",
         "png": "/tmp/print_qa/03_translucent_watermark_hero.png",
-        "render_ms": 616.24,
+        "render_ms": 624.78,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -290,7 +290,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/03_translucent_watermark.wgsl",
         "mode": "macro",
         "png": "/tmp/print_qa/03_translucent_watermark_macro.png",
-        "render_ms": 702.66,
+        "render_ms": 752.44,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -307,7 +307,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/03_translucent_watermark.wgsl",
         "mode": "grazing",
         "png": "/tmp/print_qa/03_translucent_watermark_grazing.png",
-        "render_ms": 614.29,
+        "render_ms": 609.27,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -324,7 +324,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/03_translucent_watermark.wgsl",
         "mode": "backlit",
         "png": "/tmp/print_qa/03_translucent_watermark_backlit.png",
-        "render_ms": 609.35,
+        "render_ms": 612.78,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -341,7 +341,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/03_translucent_watermark.wgsl",
         "mode": "grayscale",
         "png": "/tmp/print_qa/03_translucent_watermark_grayscale.png",
-        "render_ms": 402.58,
+        "render_ms": 400.51,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -359,7 +359,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/03_translucent_watermark.wgsl",
         "mode": "anim",
         "png": "/tmp/print_qa/03_translucent_watermark_anim.png",
-        "render_ms": 602.16,
+        "render_ms": 612.46,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -384,9 +384,9 @@
     "stem": "03_translucent_watermark",
     "subset_green": true,
     "timings_ms": {
-      "render": 4051.72,
-      "total": 4117.35,
-      "validate": 5.6
+      "render": 4130.21,
+      "total": 4195.87,
+      "validate": 5.3
     },
     "validate_error": "",
     "validate_ok": true,
@@ -404,7 +404,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/04_letterpress_impression_with_ink_squeeze.wgsl",
         "mode": "hero",
         "png": "/tmp/print_qa/04_letterpress_impression_with_ink_squeeze_hero.png",
-        "render_ms": 1344.5,
+        "render_ms": 1349.93,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -421,7 +421,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/04_letterpress_impression_with_ink_squeeze.wgsl",
         "mode": "macro",
         "png": "/tmp/print_qa/04_letterpress_impression_with_ink_squeeze_macro.png",
-        "render_ms": 1329.98,
+        "render_ms": 1407.68,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -438,7 +438,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/04_letterpress_impression_with_ink_squeeze.wgsl",
         "mode": "grazing",
         "png": "/tmp/print_qa/04_letterpress_impression_with_ink_squeeze_grazing.png",
-        "render_ms": 1345.22,
+        "render_ms": 1342.87,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -455,7 +455,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/04_letterpress_impression_with_ink_squeeze.wgsl",
         "mode": "backlit",
         "png": "/tmp/print_qa/04_letterpress_impression_with_ink_squeeze_backlit.png",
-        "render_ms": 1391.66,
+        "render_ms": 1353.28,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -472,7 +472,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/04_letterpress_impression_with_ink_squeeze.wgsl",
         "mode": "grayscale",
         "png": "/tmp/print_qa/04_letterpress_impression_with_ink_squeeze_grayscale.png",
-        "render_ms": 1180.13,
+        "render_ms": 1179.34,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -490,7 +490,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/04_letterpress_impression_with_ink_squeeze.wgsl",
         "mode": "anim",
         "png": "/tmp/print_qa/04_letterpress_impression_with_ink_squeeze_anim.png",
-        "render_ms": 1339.57,
+        "render_ms": 1405.52,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -515,9 +515,9 @@
     "stem": "04_letterpress_impression_with_ink_squeeze",
     "subset_green": true,
     "timings_ms": {
-      "render": 8449.21,
-      "total": 8513.29,
-      "validate": 4.79
+      "render": 8546.6,
+      "total": 8610.28,
+      "validate": 4.6
     },
     "validate_error": "",
     "validate_ok": true,
@@ -535,7 +535,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/05_offset_halftone_rosette.wgsl",
         "mode": "hero",
         "png": "/tmp/print_qa/05_offset_halftone_rosette_hero.png",
-        "render_ms": 708.13,
+        "render_ms": 726.51,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -552,7 +552,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/05_offset_halftone_rosette.wgsl",
         "mode": "macro",
         "png": "/tmp/print_qa/05_offset_halftone_rosette_macro.png",
-        "render_ms": 629.64,
+        "render_ms": 633.22,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0004,
@@ -569,7 +569,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/05_offset_halftone_rosette.wgsl",
         "mode": "grazing",
         "png": "/tmp/print_qa/05_offset_halftone_rosette_grazing.png",
-        "render_ms": 747.49,
+        "render_ms": 711.35,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -586,7 +586,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/05_offset_halftone_rosette.wgsl",
         "mode": "backlit",
         "png": "/tmp/print_qa/05_offset_halftone_rosette_backlit.png",
-        "render_ms": 708.36,
+        "render_ms": 705.57,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -603,7 +603,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/05_offset_halftone_rosette.wgsl",
         "mode": "grayscale",
         "png": "/tmp/print_qa/05_offset_halftone_rosette_grayscale.png",
-        "render_ms": 594.62,
+        "render_ms": 596.77,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -621,7 +621,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/05_offset_halftone_rosette.wgsl",
         "mode": "anim",
         "png": "/tmp/print_qa/05_offset_halftone_rosette_anim.png",
-        "render_ms": 709.31,
+        "render_ms": 704.67,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -646,9 +646,9 @@
     "stem": "05_offset_halftone_rosette",
     "subset_green": true,
     "timings_ms": {
-      "render": 4621.72,
-      "total": 4687.32,
-      "validate": 5.28
+      "render": 4588.79,
+      "total": 4654.61,
+      "validate": 5.33
     },
     "validate_error": "",
     "validate_ok": true,
@@ -666,7 +666,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/06_misregistered_colour_separations.wgsl",
         "mode": "hero",
         "png": "/tmp/print_qa/06_misregistered_colour_separations_hero.png",
-        "render_ms": 644.55,
+        "render_ms": 652.42,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0131,
@@ -683,7 +683,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/06_misregistered_colour_separations.wgsl",
         "mode": "macro",
         "png": "/tmp/print_qa/06_misregistered_colour_separations_macro.png",
-        "render_ms": 688.84,
+        "render_ms": 689.0,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -700,7 +700,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/06_misregistered_colour_separations.wgsl",
         "mode": "grazing",
         "png": "/tmp/print_qa/06_misregistered_colour_separations_grazing.png",
-        "render_ms": 643.05,
+        "render_ms": 648.66,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0131,
@@ -717,7 +717,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/06_misregistered_colour_separations.wgsl",
         "mode": "backlit",
         "png": "/tmp/print_qa/06_misregistered_colour_separations_backlit.png",
-        "render_ms": 643.55,
+        "render_ms": 646.01,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0131,
@@ -734,7 +734,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/06_misregistered_colour_separations.wgsl",
         "mode": "grayscale",
         "png": "/tmp/print_qa/06_misregistered_colour_separations_grayscale.png",
-        "render_ms": 563.51,
+        "render_ms": 562.18,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -752,7 +752,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/06_misregistered_colour_separations.wgsl",
         "mode": "anim",
         "png": "/tmp/print_qa/06_misregistered_colour_separations_anim.png",
-        "render_ms": 647.37,
+        "render_ms": 648.07,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0131,
@@ -777,9 +777,9 @@
     "stem": "06_misregistered_colour_separations",
     "subset_green": true,
     "timings_ms": {
-      "render": 17096.39,
-      "total": 17160.68,
-      "validate": 4.9
+      "render": 4355.12,
+      "total": 4421.11,
+      "validate": 5.01
     },
     "validate_error": "",
     "validate_ok": true,
@@ -797,7 +797,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/07_watercolor_pigment_gathering_at_a_drying_edge.wgsl",
         "mode": "hero",
         "png": "/tmp/print_qa/07_watercolor_pigment_gathering_at_a_drying_edge_hero.png",
-        "render_ms": 613.37,
+        "render_ms": 592.08,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 1.2594,
@@ -814,7 +814,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/07_watercolor_pigment_gathering_at_a_drying_edge.wgsl",
         "mode": "macro",
         "png": "/tmp/print_qa/07_watercolor_pigment_gathering_at_a_drying_edge_macro.png",
-        "render_ms": 795.6,
+        "render_ms": 795.97,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0015,
@@ -831,7 +831,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/07_watercolor_pigment_gathering_at_a_drying_edge.wgsl",
         "mode": "grazing",
         "png": "/tmp/print_qa/07_watercolor_pigment_gathering_at_a_drying_edge_grazing.png",
-        "render_ms": 555.64,
+        "render_ms": 554.71,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 1.2594,
@@ -848,7 +848,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/07_watercolor_pigment_gathering_at_a_drying_edge.wgsl",
         "mode": "backlit",
         "png": "/tmp/print_qa/07_watercolor_pigment_gathering_at_a_drying_edge_backlit.png",
-        "render_ms": 550.99,
+        "render_ms": 549.03,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 1.2594,
@@ -865,7 +865,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/07_watercolor_pigment_gathering_at_a_drying_edge.wgsl",
         "mode": "grayscale",
         "png": "/tmp/print_qa/07_watercolor_pigment_gathering_at_a_drying_edge_grayscale.png",
-        "render_ms": 606.61,
+        "render_ms": 600.89,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.1837,
@@ -883,7 +883,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/07_watercolor_pigment_gathering_at_a_drying_edge.wgsl",
         "mode": "anim",
         "png": "/tmp/print_qa/07_watercolor_pigment_gathering_at_a_drying_edge_anim.png",
-        "render_ms": 554.93,
+        "render_ms": 548.83,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 1.2594,
@@ -908,9 +908,9 @@
     "stem": "07_watercolor_pigment_gathering_at_a_drying_edge",
     "subset_green": true,
     "timings_ms": {
-      "render": 4132.78,
-      "total": 4193.21,
-      "validate": 3.48
+      "render": 4150.83,
+      "total": 4229.59,
+      "validate": 4.77
     },
     "validate_error": "",
     "validate_ok": true,
@@ -928,7 +928,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/08_watercolor_backrun_bloom.wgsl",
         "mode": "hero",
         "png": "/tmp/print_qa/08_watercolor_backrun_bloom_hero.png",
-        "render_ms": 1190.07,
+        "render_ms": 1176.05,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -945,7 +945,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/08_watercolor_backrun_bloom.wgsl",
         "mode": "macro",
         "png": "/tmp/print_qa/08_watercolor_backrun_bloom_macro.png",
-        "render_ms": 1119.18,
+        "render_ms": 1104.21,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -962,7 +962,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/08_watercolor_backrun_bloom.wgsl",
         "mode": "grazing",
         "png": "/tmp/print_qa/08_watercolor_backrun_bloom_grazing.png",
-        "render_ms": 1150.8,
+        "render_ms": 1141.98,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -979,7 +979,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/08_watercolor_backrun_bloom.wgsl",
         "mode": "backlit",
         "png": "/tmp/print_qa/08_watercolor_backrun_bloom_backlit.png",
-        "render_ms": 1151.83,
+        "render_ms": 1138.43,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -996,7 +996,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/08_watercolor_backrun_bloom.wgsl",
         "mode": "grayscale",
         "png": "/tmp/print_qa/08_watercolor_backrun_bloom_grayscale.png",
-        "render_ms": 806.26,
+        "render_ms": 799.12,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -1014,7 +1014,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/08_watercolor_backrun_bloom.wgsl",
         "mode": "anim",
         "png": "/tmp/print_qa/08_watercolor_backrun_bloom_anim.png",
-        "render_ms": 1151.69,
+        "render_ms": 1183.28,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -1039,9 +1039,9 @@
     "stem": "08_watercolor_backrun_bloom",
     "subset_green": true,
     "timings_ms": {
-      "render": 7019.86,
-      "total": 7081.27,
-      "validate": 3.65
+      "render": 7076.67,
+      "total": 7138.01,
+      "validate": 3.58
     },
     "validate_error": "",
     "validate_ok": true,
@@ -1059,7 +1059,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/09_graphite_catching_on_paper_tooth.wgsl",
         "mode": "hero",
         "png": "/tmp/print_qa/09_graphite_catching_on_paper_tooth_hero.png",
-        "render_ms": 703.83,
+        "render_ms": 692.5,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.314,
@@ -1076,7 +1076,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/09_graphite_catching_on_paper_tooth.wgsl",
         "mode": "macro",
         "png": "/tmp/print_qa/09_graphite_catching_on_paper_tooth_macro.png",
-        "render_ms": 706.76,
+        "render_ms": 694.5,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0004,
@@ -1093,7 +1093,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/09_graphite_catching_on_paper_tooth.wgsl",
         "mode": "grazing",
         "png": "/tmp/print_qa/09_graphite_catching_on_paper_tooth_grazing.png",
-        "render_ms": 695.67,
+        "render_ms": 683.89,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.314,
@@ -1110,7 +1110,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/09_graphite_catching_on_paper_tooth.wgsl",
         "mode": "backlit",
         "png": "/tmp/print_qa/09_graphite_catching_on_paper_tooth_backlit.png",
-        "render_ms": 701.56,
+        "render_ms": 682.96,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.314,
@@ -1127,7 +1127,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/09_graphite_catching_on_paper_tooth.wgsl",
         "mode": "grayscale",
         "png": "/tmp/print_qa/09_graphite_catching_on_paper_tooth_grayscale.png",
-        "render_ms": 540.68,
+        "render_ms": 526.91,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0242,
@@ -1145,7 +1145,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/09_graphite_catching_on_paper_tooth.wgsl",
         "mode": "anim",
         "png": "/tmp/print_qa/09_graphite_catching_on_paper_tooth_anim.png",
-        "render_ms": 734.14,
+        "render_ms": 687.31,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.314,
@@ -1170,9 +1170,9 @@
     "stem": "09_graphite_catching_on_paper_tooth",
     "subset_green": true,
     "timings_ms": {
-      "render": 4533.43,
-      "total": 4596.78,
-      "validate": 4.32
+      "render": 4484.43,
+      "total": 4549.08,
+      "validate": 4.27
     },
     "validate_error": "",
     "validate_ok": true,
@@ -1190,7 +1190,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/10_dry_brush_bristle_skips.wgsl",
         "mode": "hero",
         "png": "/tmp/print_qa/10_dry_brush_bristle_skips_hero.png",
-        "render_ms": 602.45,
+        "render_ms": 587.61,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 1.341,
@@ -1207,7 +1207,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/10_dry_brush_bristle_skips.wgsl",
         "mode": "macro",
         "png": "/tmp/print_qa/10_dry_brush_bristle_skips_macro.png",
-        "render_ms": 599.59,
+        "render_ms": 597.18,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0048,
@@ -1224,7 +1224,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/10_dry_brush_bristle_skips.wgsl",
         "mode": "grazing",
         "png": "/tmp/print_qa/10_dry_brush_bristle_skips_grazing.png",
-        "render_ms": 601.99,
+        "render_ms": 595.55,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 1.341,
@@ -1241,7 +1241,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/10_dry_brush_bristle_skips.wgsl",
         "mode": "backlit",
         "png": "/tmp/print_qa/10_dry_brush_bristle_skips_backlit.png",
-        "render_ms": 595.68,
+        "render_ms": 597.57,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 1.341,
@@ -1258,7 +1258,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/10_dry_brush_bristle_skips.wgsl",
         "mode": "grayscale",
         "png": "/tmp/print_qa/10_dry_brush_bristle_skips_grayscale.png",
-        "render_ms": 517.52,
+        "render_ms": 515.99,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0138,
@@ -1276,7 +1276,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/10_dry_brush_bristle_skips.wgsl",
         "mode": "anim",
         "png": "/tmp/print_qa/10_dry_brush_bristle_skips_anim.png",
-        "render_ms": 600.45,
+        "render_ms": 596.8,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 1.341,
@@ -1301,9 +1301,9 @@
     "stem": "10_dry_brush_bristle_skips",
     "subset_green": true,
     "timings_ms": {
-      "render": 3977.72,
-      "total": 4041.05,
-      "validate": 4.1
+      "render": 4010.68,
+      "total": 4073.72,
+      "validate": 4.05
     },
     "validate_error": "",
     "validate_ok": true,
@@ -1321,7 +1321,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/11_combed_marbling_bands.wgsl",
         "mode": "hero",
         "png": "/tmp/print_qa/11_combed_marbling_bands_hero.png",
-        "render_ms": 442.49,
+        "render_ms": 439.96,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -1338,7 +1338,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/11_combed_marbling_bands.wgsl",
         "mode": "macro",
         "png": "/tmp/print_qa/11_combed_marbling_bands_macro.png",
-        "render_ms": 620.31,
+        "render_ms": 568.51,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -1355,7 +1355,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/11_combed_marbling_bands.wgsl",
         "mode": "grazing",
         "png": "/tmp/print_qa/11_combed_marbling_bands_grazing.png",
-        "render_ms": 442.95,
+        "render_ms": 433.27,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -1372,7 +1372,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/11_combed_marbling_bands.wgsl",
         "mode": "backlit",
         "png": "/tmp/print_qa/11_combed_marbling_bands_backlit.png",
-        "render_ms": 447.65,
+        "render_ms": 434.25,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -1389,7 +1389,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/11_combed_marbling_bands.wgsl",
         "mode": "grayscale",
         "png": "/tmp/print_qa/11_combed_marbling_bands_grayscale.png",
-        "render_ms": 379.55,
+        "render_ms": 378.18,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -1407,7 +1407,7 @@
         "file": "/home/pi/GitHub/glsl-studies/print/wgsl/11_combed_marbling_bands.wgsl",
         "mode": "anim",
         "png": "/tmp/print_qa/11_combed_marbling_bands_anim.png",
-        "render_ms": 457.92,
+        "render_ms": 434.19,
         "stats": {
           "black_pct": 0.0,
           "clip_pct": 0.0,
@@ -1432,9 +1432,9 @@
     "stem": "11_combed_marbling_bands",
     "subset_green": true,
     "timings_ms": {
-      "render": 3246.14,
-      "total": 3311.36,
-      "validate": 4.83
+      "render": 3206.24,
+      "total": 3269.45,
+      "validate": 4.46
     },
     "validate_error": "",
     "validate_ok": true,

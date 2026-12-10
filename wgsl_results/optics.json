@@ -1,0 +1,1487 @@
+[
+  {
+    "collection": "optics",
+    "glsl": "/home/pi/GitHub/glsl-studies/optics/lib/01_fresnel_lens_grooves.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/01_fresnel_lens_grooves.wgsl",
+        "mode": "hero",
+        "png": "/tmp/optics_qa/01_fresnel_lens_grooves_hero.png",
+        "render_ms": 1641.91,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0223,
+          "max_luma": 0.978528,
+          "mean_luma": 0.443622,
+          "min_luma": 0.038382,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_fresnel_lens_grooves"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/01_fresnel_lens_grooves.wgsl",
+        "mode": "macro",
+        "png": "/tmp/optics_qa/01_fresnel_lens_grooves_macro.png",
+        "render_ms": 1328.73,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0173,
+          "max_luma": 0.979362,
+          "mean_luma": 0.577552,
+          "min_luma": 0.103417,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_fresnel_lens_grooves"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/01_fresnel_lens_grooves.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/optics_qa/01_fresnel_lens_grooves_grazing.png",
+        "render_ms": 821.29,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0223,
+          "max_luma": 0.978528,
+          "mean_luma": 0.443625,
+          "min_luma": 0.038382,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_fresnel_lens_grooves"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/01_fresnel_lens_grooves.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/optics_qa/01_fresnel_lens_grooves_backlit.png",
+        "render_ms": 917.02,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0223,
+          "max_luma": 0.978528,
+          "mean_luma": 0.443624,
+          "min_luma": 0.038382,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_fresnel_lens_grooves"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/01_fresnel_lens_grooves.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/optics_qa/01_fresnel_lens_grooves_grayscale.png",
+        "render_ms": 644.03,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.984314,
+          "mean_luma": 0.440394,
+          "min_luma": 0.035294,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_fresnel_lens_grooves"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/01_fresnel_lens_grooves.wgsl",
+        "mode": "anim",
+        "png": "/tmp/optics_qa/01_fresnel_lens_grooves_anim.png",
+        "render_ms": 834.65,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0223,
+          "max_luma": 0.978528,
+          "mean_luma": 0.443623,
+          "min_luma": 0.038382,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_fresnel_lens_grooves"
+      }
+    ],
+    "reference": {
+      "mae": 0.3349,
+      "pct": 0.88
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "01_fresnel_lens_grooves",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 8080.35,
+      "total": 8272.72,
+      "validate": 131.76
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/optics/wgsl/01_fresnel_lens_grooves.wgsl"
+  },
+  {
+    "collection": "optics",
+    "glsl": "/home/pi/GitHub/glsl-studies/optics/lib/02_lenticular_view_selector_sheet.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/02_lenticular_view_selector_sheet.wgsl",
+        "mode": "hero",
+        "png": "/tmp/optics_qa/02_lenticular_view_selector_sheet_hero.png",
+        "render_ms": 1088.39,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.021,
+          "max_luma": 1.0,
+          "mean_luma": 0.326502,
+          "min_luma": 0.05799,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_lenticular_view_selector_sheet"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/02_lenticular_view_selector_sheet.wgsl",
+        "mode": "macro",
+        "png": "/tmp/optics_qa/02_lenticular_view_selector_sheet_macro.png",
+        "render_ms": 1185.48,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.1331,
+          "max_luma": 1.0,
+          "mean_luma": 0.274764,
+          "min_luma": 0.057707,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_lenticular_view_selector_sheet"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/02_lenticular_view_selector_sheet.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/optics_qa/02_lenticular_view_selector_sheet_grazing.png",
+        "render_ms": 1081.48,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.021,
+          "max_luma": 1.0,
+          "mean_luma": 0.326502,
+          "min_luma": 0.05799,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_lenticular_view_selector_sheet"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/02_lenticular_view_selector_sheet.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/optics_qa/02_lenticular_view_selector_sheet_backlit.png",
+        "render_ms": 1102.6,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.021,
+          "max_luma": 1.0,
+          "mean_luma": 0.326502,
+          "min_luma": 0.05799,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_lenticular_view_selector_sheet"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/02_lenticular_view_selector_sheet.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/optics_qa/02_lenticular_view_selector_sheet_grayscale.png",
+        "render_ms": 978.49,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.011,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.326349,
+          "min_luma": 0.058824,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_lenticular_view_selector_sheet"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/02_lenticular_view_selector_sheet.wgsl",
+        "mode": "anim",
+        "png": "/tmp/optics_qa/02_lenticular_view_selector_sheet_anim.png",
+        "render_ms": 1076.26,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.021,
+          "max_luma": 1.0,
+          "mean_luma": 0.326502,
+          "min_luma": 0.05799,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_lenticular_view_selector_sheet"
+      }
+    ],
+    "reference": {
+      "mae": 0.0197,
+      "pct": 0.019
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "02_lenticular_view_selector_sheet",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 7042.06,
+      "total": 7106.64,
+      "validate": 4.9
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/optics/wgsl/02_lenticular_view_selector_sheet.wgsl"
+  },
+  {
+    "collection": "optics",
+    "glsl": "/home/pi/GitHub/glsl-studies/optics/lib/03_ruled_diffraction_grating.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/03_ruled_diffraction_grating.wgsl",
+        "mode": "hero",
+        "png": "/tmp/optics_qa/03_ruled_diffraction_grating_hero.png",
+        "render_ms": 541.04,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.7494,
+          "max_luma": 1.0,
+          "mean_luma": 0.223918,
+          "min_luma": 0.042304,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_ruled_diffraction_grating"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/03_ruled_diffraction_grating.wgsl",
+        "mode": "macro",
+        "png": "/tmp/optics_qa/03_ruled_diffraction_grating_macro.png",
+        "render_ms": 534.67,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 4.4177,
+          "max_luma": 1.0,
+          "mean_luma": 0.356765,
+          "min_luma": 0.135871,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_ruled_diffraction_grating"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/03_ruled_diffraction_grating.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/optics_qa/03_ruled_diffraction_grating_grazing.png",
+        "render_ms": 536.04,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.7494,
+          "max_luma": 1.0,
+          "mean_luma": 0.223918,
+          "min_luma": 0.042304,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_ruled_diffraction_grating"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/03_ruled_diffraction_grating.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/optics_qa/03_ruled_diffraction_grating_backlit.png",
+        "render_ms": 578.3,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.7494,
+          "max_luma": 1.0,
+          "mean_luma": 0.223918,
+          "min_luma": 0.042304,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_ruled_diffraction_grating"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/03_ruled_diffraction_grating.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/optics_qa/03_ruled_diffraction_grating_grayscale.png",
+        "render_ms": 309.42,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.2192,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.222891,
+          "min_luma": 0.039216,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_ruled_diffraction_grating"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/03_ruled_diffraction_grating.wgsl",
+        "mode": "anim",
+        "png": "/tmp/optics_qa/03_ruled_diffraction_grating_anim.png",
+        "render_ms": 539.5,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.7494,
+          "max_luma": 1.0,
+          "mean_luma": 0.223918,
+          "min_luma": 0.042304,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_ruled_diffraction_grating"
+      }
+    ],
+    "reference": {
+      "mae": 0.0101,
+      "pct": 0.0
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "03_ruled_diffraction_grating",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3563.33,
+      "total": 3628.2,
+      "validate": 4.91
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/optics/wgsl/03_ruled_diffraction_grating.wgsl"
+  },
+  {
+    "collection": "optics",
+    "glsl": "/home/pi/GitHub/glsl-studies/optics/lib/04_corner_cube_retroreflector.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/04_corner_cube_retroreflector.wgsl",
+        "mode": "hero",
+        "png": "/tmp/optics_qa/04_corner_cube_retroreflector_hero.png",
+        "render_ms": 432.67,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.679,
+          "max_luma": 0.991663,
+          "mean_luma": 0.275574,
+          "min_luma": 0.064999,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_corner_cube_retroreflector"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/04_corner_cube_retroreflector.wgsl",
+        "mode": "macro",
+        "png": "/tmp/optics_qa/04_corner_cube_retroreflector_macro.png",
+        "render_ms": 558.69,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 9.3883,
+          "max_luma": 0.991663,
+          "mean_luma": 0.372918,
+          "min_luma": 0.088529,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_corner_cube_retroreflector"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/04_corner_cube_retroreflector.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/optics_qa/04_corner_cube_retroreflector_grazing.png",
+        "render_ms": 429.13,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.679,
+          "max_luma": 0.991663,
+          "mean_luma": 0.275574,
+          "min_luma": 0.064999,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_corner_cube_retroreflector"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/04_corner_cube_retroreflector.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/optics_qa/04_corner_cube_retroreflector_backlit.png",
+        "render_ms": 424.16,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.679,
+          "max_luma": 0.991663,
+          "mean_luma": 0.275574,
+          "min_luma": 0.064999,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_corner_cube_retroreflector"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/04_corner_cube_retroreflector.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/optics_qa/04_corner_cube_retroreflector_grayscale.png",
+        "render_ms": 302.73,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.299,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.273778,
+          "min_luma": 0.062745,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_corner_cube_retroreflector"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/04_corner_cube_retroreflector.wgsl",
+        "mode": "anim",
+        "png": "/tmp/optics_qa/04_corner_cube_retroreflector_anim.png",
+        "render_ms": 424.47,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.679,
+          "max_luma": 0.991663,
+          "mean_luma": 0.275574,
+          "min_luma": 0.064999,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_corner_cube_retroreflector"
+      }
+    ],
+    "reference": {
+      "mae": 0.015,
+      "pct": 0.0
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "04_corner_cube_retroreflector",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3087.23,
+      "total": 3152.62,
+      "validate": 5.17
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/optics/wgsl/04_corner_cube_retroreflector.wgsl"
+  },
+  {
+    "collection": "optics",
+    "glsl": "/home/pi/GitHub/glsl-studies/optics/lib/05_frosted_transmissive_diffuser.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/05_frosted_transmissive_diffuser.wgsl",
+        "mode": "hero",
+        "png": "/tmp/optics_qa/05_frosted_transmissive_diffuser_hero.png",
+        "render_ms": 891.9,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.820451,
+          "mean_luma": 0.41235,
+          "min_luma": 0.159133,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_frosted_transmissive_diffuser"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/05_frosted_transmissive_diffuser.wgsl",
+        "mode": "macro",
+        "png": "/tmp/optics_qa/05_frosted_transmissive_diffuser_macro.png",
+        "render_ms": 1734.06,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.820451,
+          "mean_luma": 0.6388,
+          "min_luma": 0.166461,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_frosted_transmissive_diffuser"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/05_frosted_transmissive_diffuser.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/optics_qa/05_frosted_transmissive_diffuser_grazing.png",
+        "render_ms": 880.17,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.820451,
+          "mean_luma": 0.41235,
+          "min_luma": 0.159133,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_frosted_transmissive_diffuser"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/05_frosted_transmissive_diffuser.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/optics_qa/05_frosted_transmissive_diffuser_backlit.png",
+        "render_ms": 879.22,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.820451,
+          "mean_luma": 0.41235,
+          "min_luma": 0.159133,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_frosted_transmissive_diffuser"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/05_frosted_transmissive_diffuser.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/optics_qa/05_frosted_transmissive_diffuser_grayscale.png",
+        "render_ms": 916.92,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.815686,
+          "mean_luma": 0.406356,
+          "min_luma": 0.160784,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_frosted_transmissive_diffuser"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/05_frosted_transmissive_diffuser.wgsl",
+        "mode": "anim",
+        "png": "/tmp/optics_qa/05_frosted_transmissive_diffuser_anim.png",
+        "render_ms": 883.92,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.820451,
+          "mean_luma": 0.412334,
+          "min_luma": 0.159133,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_frosted_transmissive_diffuser"
+      }
+    ],
+    "reference": {
+      "mae": 0.0191,
+      "pct": 0.001
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "05_frosted_transmissive_diffuser",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 6717.51,
+      "total": 6790.77,
+      "validate": 7.52
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/optics/wgsl/05_frosted_transmissive_diffuser.wgsl"
+  },
+  {
+    "collection": "optics",
+    "glsl": "/home/pi/GitHub/glsl-studies/optics/lib/06_stress_fringes_between_crossed_polarizers.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/06_stress_fringes_between_crossed_polarizers.wgsl",
+        "mode": "hero",
+        "png": "/tmp/optics_qa/06_stress_fringes_between_crossed_polarizers_hero.png",
+        "render_ms": 1383.57,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0167,
+          "max_luma": 0.954938,
+          "mean_luma": 0.379972,
+          "min_luma": 0.123288,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_stress_fringes_between_crossed_polarizers"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/06_stress_fringes_between_crossed_polarizers.wgsl",
+        "mode": "macro",
+        "png": "/tmp/optics_qa/06_stress_fringes_between_crossed_polarizers_macro.png",
+        "render_ms": 2270.32,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.875591,
+          "mean_luma": 0.543172,
+          "min_luma": 0.177089,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_stress_fringes_between_crossed_polarizers"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/06_stress_fringes_between_crossed_polarizers.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/optics_qa/06_stress_fringes_between_crossed_polarizers_grazing.png",
+        "render_ms": 1377.28,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0167,
+          "max_luma": 0.954938,
+          "mean_luma": 0.379972,
+          "min_luma": 0.123288,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_stress_fringes_between_crossed_polarizers"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/06_stress_fringes_between_crossed_polarizers.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/optics_qa/06_stress_fringes_between_crossed_polarizers_backlit.png",
+        "render_ms": 1375.67,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0167,
+          "max_luma": 0.954938,
+          "mean_luma": 0.379972,
+          "min_luma": 0.123288,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_stress_fringes_between_crossed_polarizers"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/06_stress_fringes_between_crossed_polarizers.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/optics_qa/06_stress_fringes_between_crossed_polarizers_grayscale.png",
+        "render_ms": 1236.26,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.94902,
+          "mean_luma": 0.378405,
+          "min_luma": 0.12549,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_stress_fringes_between_crossed_polarizers"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/06_stress_fringes_between_crossed_polarizers.wgsl",
+        "mode": "anim",
+        "png": "/tmp/optics_qa/06_stress_fringes_between_crossed_polarizers_anim.png",
+        "render_ms": 1440.45,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0167,
+          "max_luma": 0.954938,
+          "mean_luma": 0.379787,
+          "min_luma": 0.123288,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_stress_fringes_between_crossed_polarizers"
+      }
+    ],
+    "reference": {
+      "mae": 0.0581,
+      "pct": 0.017
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "06_stress_fringes_between_crossed_polarizers",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 9642.37,
+      "total": 9714.1,
+      "validate": 7.16
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/optics/wgsl/06_stress_fringes_between_crossed_polarizers.wgsl"
+  },
+  {
+    "collection": "optics",
+    "glsl": "/home/pi/GitHub/glsl-studies/optics/lib/07_calcite_double_imaging.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/07_calcite_double_imaging.wgsl",
+        "mode": "hero",
+        "png": "/tmp/optics_qa/07_calcite_double_imaging_hero.png",
+        "render_ms": 682.02,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.814763,
+          "mean_luma": 0.534745,
+          "min_luma": 0.164747,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_calcite_double_imaging"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/07_calcite_double_imaging.wgsl",
+        "mode": "macro",
+        "png": "/tmp/optics_qa/07_calcite_double_imaging_macro.png",
+        "render_ms": 1091.65,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.818685,
+          "mean_luma": 0.670798,
+          "min_luma": 0.201158,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_calcite_double_imaging"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/07_calcite_double_imaging.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/optics_qa/07_calcite_double_imaging_grazing.png",
+        "render_ms": 676.62,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.814763,
+          "mean_luma": 0.534745,
+          "min_luma": 0.164747,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_calcite_double_imaging"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/07_calcite_double_imaging.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/optics_qa/07_calcite_double_imaging_backlit.png",
+        "render_ms": 679.79,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.814763,
+          "mean_luma": 0.534745,
+          "min_luma": 0.164747,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_calcite_double_imaging"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/07_calcite_double_imaging.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/optics_qa/07_calcite_double_imaging_grayscale.png",
+        "render_ms": 650.05,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.811765,
+          "mean_luma": 0.532985,
+          "min_luma": 0.160784,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_calcite_double_imaging"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/07_calcite_double_imaging.wgsl",
+        "mode": "anim",
+        "png": "/tmp/optics_qa/07_calcite_double_imaging_anim.png",
+        "render_ms": 757.29,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.814213,
+          "mean_luma": 0.531194,
+          "min_luma": 0.164747,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_calcite_double_imaging"
+      }
+    ],
+    "reference": {
+      "mae": 0.0295,
+      "pct": 0.02
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "07_calcite_double_imaging",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 5058.37,
+      "total": 5130.5,
+      "validate": 7.31
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/optics/wgsl/07_calcite_double_imaging.wgsl"
+  },
+  {
+    "collection": "optics",
+    "glsl": "/home/pi/GitHub/glsl-studies/optics/lib/08_graded_index_rod_lens.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/08_graded_index_rod_lens.wgsl",
+        "mode": "hero",
+        "png": "/tmp/optics_qa/08_graded_index_rod_lens_hero.png",
+        "render_ms": 830.46,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0271,
+          "max_luma": 1.0,
+          "mean_luma": 0.299471,
+          "min_luma": 0.147177,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_graded_index_rod_lens"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/08_graded_index_rod_lens.wgsl",
+        "mode": "macro",
+        "png": "/tmp/optics_qa/08_graded_index_rod_lens_macro.png",
+        "render_ms": 1748.48,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.1013,
+          "max_luma": 0.975367,
+          "mean_luma": 0.357101,
+          "min_luma": 0.162843,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_graded_index_rod_lens"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/08_graded_index_rod_lens.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/optics_qa/08_graded_index_rod_lens_grazing.png",
+        "render_ms": 827.61,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0271,
+          "max_luma": 1.0,
+          "mean_luma": 0.299471,
+          "min_luma": 0.147177,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_graded_index_rod_lens"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/08_graded_index_rod_lens.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/optics_qa/08_graded_index_rod_lens_backlit.png",
+        "render_ms": 824.02,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0271,
+          "max_luma": 1.0,
+          "mean_luma": 0.299471,
+          "min_luma": 0.147177,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_graded_index_rod_lens"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/08_graded_index_rod_lens.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/optics_qa/08_graded_index_rod_lens_grayscale.png",
+        "render_ms": 797.56,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0004,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.294846,
+          "min_luma": 0.145098,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_graded_index_rod_lens"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/08_graded_index_rod_lens.wgsl",
+        "mode": "anim",
+        "png": "/tmp/optics_qa/08_graded_index_rod_lens_anim.png",
+        "render_ms": 822.26,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.025,
+          "max_luma": 1.0,
+          "mean_luma": 0.299687,
+          "min_luma": 0.147177,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_graded_index_rod_lens"
+      }
+    ],
+    "reference": {
+      "mae": 0.0125,
+      "pct": 0.0
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_graded_index_rod_lens",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 6389.65,
+      "total": 6461.65,
+      "validate": 7.29
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/optics/wgsl/08_graded_index_rod_lens.wgsl"
+  },
+  {
+    "collection": "optics",
+    "glsl": "/home/pi/GitHub/glsl-studies/optics/lib/09_privacy_microlouver_film.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/09_privacy_microlouver_film.wgsl",
+        "mode": "hero",
+        "png": "/tmp/optics_qa/09_privacy_microlouver_film_hero.png",
+        "render_ms": 553.24,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.745086,
+          "mean_luma": 0.493133,
+          "min_luma": 0.168947,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_privacy_microlouver_film"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/09_privacy_microlouver_film.wgsl",
+        "mode": "macro",
+        "png": "/tmp/optics_qa/09_privacy_microlouver_film_macro.png",
+        "render_ms": 989.86,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.74592,
+          "mean_luma": 0.376584,
+          "min_luma": 0.143215,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_privacy_microlouver_film"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/09_privacy_microlouver_film.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/optics_qa/09_privacy_microlouver_film_grazing.png",
+        "render_ms": 542.82,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.745086,
+          "mean_luma": 0.493133,
+          "min_luma": 0.168947,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_privacy_microlouver_film"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/09_privacy_microlouver_film.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/optics_qa/09_privacy_microlouver_film_backlit.png",
+        "render_ms": 545.49,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.745086,
+          "mean_luma": 0.493133,
+          "min_luma": 0.168947,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_privacy_microlouver_film"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/09_privacy_microlouver_film.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/optics_qa/09_privacy_microlouver_film_grayscale.png",
+        "render_ms": 520.74,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.701961,
+          "mean_luma": 0.49008,
+          "min_luma": 0.168627,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_privacy_microlouver_film"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/09_privacy_microlouver_film.wgsl",
+        "mode": "anim",
+        "png": "/tmp/optics_qa/09_privacy_microlouver_film_anim.png",
+        "render_ms": 550.42,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.755431,
+          "mean_luma": 0.491403,
+          "min_luma": 0.160285,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_privacy_microlouver_film"
+      }
+    ],
+    "reference": {
+      "mae": 0.0257,
+      "pct": 0.001
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "09_privacy_microlouver_film",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 4212.68,
+      "total": 4282.45,
+      "validate": 6.67
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/optics/wgsl/09_privacy_microlouver_film.wgsl"
+  },
+  {
+    "collection": "optics",
+    "glsl": "/home/pi/GitHub/glsl-studies/optics/lib/10_cylindrical_anamorphic_lens.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/10_cylindrical_anamorphic_lens.wgsl",
+        "mode": "hero",
+        "png": "/tmp/optics_qa/10_cylindrical_anamorphic_lens_hero.png",
+        "render_ms": 628.84,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.836569,
+          "mean_luma": 0.611051,
+          "min_luma": 0.135958,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_cylindrical_anamorphic_lens"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/10_cylindrical_anamorphic_lens.wgsl",
+        "mode": "macro",
+        "png": "/tmp/optics_qa/10_cylindrical_anamorphic_lens_macro.png",
+        "render_ms": 691.57,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.832683,
+          "mean_luma": 0.743173,
+          "min_luma": 0.186053,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_cylindrical_anamorphic_lens"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/10_cylindrical_anamorphic_lens.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/optics_qa/10_cylindrical_anamorphic_lens_grazing.png",
+        "render_ms": 627.94,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.836569,
+          "mean_luma": 0.611051,
+          "min_luma": 0.135958,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_cylindrical_anamorphic_lens"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/10_cylindrical_anamorphic_lens.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/optics_qa/10_cylindrical_anamorphic_lens_backlit.png",
+        "render_ms": 624.94,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.836569,
+          "mean_luma": 0.611051,
+          "min_luma": 0.135958,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_cylindrical_anamorphic_lens"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/10_cylindrical_anamorphic_lens.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/optics_qa/10_cylindrical_anamorphic_lens_grayscale.png",
+        "render_ms": 549.68,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.835294,
+          "mean_luma": 0.61148,
+          "min_luma": 0.133333,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_cylindrical_anamorphic_lens"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/10_cylindrical_anamorphic_lens.wgsl",
+        "mode": "anim",
+        "png": "/tmp/optics_qa/10_cylindrical_anamorphic_lens_anim.png",
+        "render_ms": 623.71,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.836569,
+          "mean_luma": 0.612675,
+          "min_luma": 0.135958,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_cylindrical_anamorphic_lens"
+      }
+    ],
+    "reference": {
+      "mae": 0.0283,
+      "pct": 0.0
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "10_cylindrical_anamorphic_lens",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 4278.48,
+      "total": 4347.41,
+      "validate": 6.35
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/optics/wgsl/10_cylindrical_anamorphic_lens.wgsl"
+  },
+  {
+    "collection": "optics",
+    "glsl": "/home/pi/GitHub/glsl-studies/optics/lib/11_overlapping_blades_of_a_variable_iris.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/11_overlapping_blades_of_a_variable_iris.wgsl",
+        "mode": "hero",
+        "png": "/tmp/optics_qa/11_overlapping_blades_of_a_variable_iris_hero.png",
+        "render_ms": 1902.96,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0008,
+          "max_luma": 0.996346,
+          "mean_luma": 0.429786,
+          "min_luma": 0.091915,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_overlapping_blades_of_a_variable_iris"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/11_overlapping_blades_of_a_variable_iris.wgsl",
+        "mode": "macro",
+        "png": "/tmp/optics_qa/11_overlapping_blades_of_a_variable_iris_macro.png",
+        "render_ms": 1985.91,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0054,
+          "max_luma": 1.0,
+          "mean_luma": 0.555769,
+          "min_luma": 0.091632,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_overlapping_blades_of_a_variable_iris"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/11_overlapping_blades_of_a_variable_iris.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/optics_qa/11_overlapping_blades_of_a_variable_iris_grazing.png",
+        "render_ms": 1952.23,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0008,
+          "max_luma": 0.996346,
+          "mean_luma": 0.429786,
+          "min_luma": 0.091915,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_overlapping_blades_of_a_variable_iris"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/11_overlapping_blades_of_a_variable_iris.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/optics_qa/11_overlapping_blades_of_a_variable_iris_backlit.png",
+        "render_ms": 1888.19,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0008,
+          "max_luma": 0.996346,
+          "mean_luma": 0.429786,
+          "min_luma": 0.091915,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_overlapping_blades_of_a_variable_iris"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/11_overlapping_blades_of_a_variable_iris.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/optics_qa/11_overlapping_blades_of_a_variable_iris_grayscale.png",
+        "render_ms": 1836.01,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.996078,
+          "mean_luma": 0.428061,
+          "min_luma": 0.090196,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_overlapping_blades_of_a_variable_iris"
+      },
+      {
+        "collection": "optics",
+        "file": "/home/pi/GitHub/glsl-studies/optics/wgsl/11_overlapping_blades_of_a_variable_iris.wgsl",
+        "mode": "anim",
+        "png": "/tmp/optics_qa/11_overlapping_blades_of_a_variable_iris_anim.png",
+        "render_ms": 1937.89,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0008,
+          "max_luma": 0.999717,
+          "mean_luma": 0.429117,
+          "min_luma": 0.091915,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_overlapping_blades_of_a_variable_iris"
+      }
+    ],
+    "reference": {
+      "mae": 0.0303,
+      "pct": 0.029
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "11_overlapping_blades_of_a_variable_iris",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 12021.57,
+      "total": 12093.97,
+      "validate": 6.24
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/optics/wgsl/11_overlapping_blades_of_a_variable_iris.wgsl"
+  }
+]

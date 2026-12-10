@@ -24,12 +24,23 @@ import wgpu
 _DEVICE = None
 
 
+def request_device():
+    """Create a brand-new device (not cached).
+
+    batch.py uses one of these per study: reusing a single device across many
+    studies leaked GPU state between them on V3D and produced wrong per-mode
+    verdicts (identical luma in every mode, non-neutral grayscale on shaders
+    that are actually fine). A fresh device per study isolates them.
+    """
+    adapter = wgpu.gpu.request_adapter_sync(power_preference="high-performance")
+    return adapter.request_device_sync()
+
+
 def get_device():
     """Create/reuse one device for the whole process."""
     global _DEVICE
     if _DEVICE is None:
-        adapter = wgpu.gpu.request_adapter_sync(power_preference="high-performance")
-        _DEVICE = adapter.request_device_sync()
+        _DEVICE = request_device()
     return _DEVICE
 
 

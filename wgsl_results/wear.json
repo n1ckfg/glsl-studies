@@ -1,0 +1,2098 @@
+[
+  {
+    "collection": "wear",
+    "glsl": "/home/pi/GitHub/glsl-studies/wear/lib/01_directional_scuff_scratches.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/01_directional_scuff_scratches.wgsl",
+        "mode": "hero",
+        "png": "/tmp/wear_qa/01_directional_scuff_scratches_hero.png",
+        "render_ms": 1765.25,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.918075,
+          "mean_luma": 0.382153,
+          "min_luma": 0.187453,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_directional_scuff_scratches"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/01_directional_scuff_scratches.wgsl",
+        "mode": "macro",
+        "png": "/tmp/wear_qa/01_directional_scuff_scratches_macro.png",
+        "render_ms": 646.01,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0015,
+          "max_luma": 0.991663,
+          "mean_luma": 0.436928,
+          "min_luma": 0.225017,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_directional_scuff_scratches"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/01_directional_scuff_scratches.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/wear_qa/01_directional_scuff_scratches_grazing.png",
+        "render_ms": 692.34,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.918075,
+          "mean_luma": 0.382153,
+          "min_luma": 0.187453,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_directional_scuff_scratches"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/01_directional_scuff_scratches.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/wear_qa/01_directional_scuff_scratches_backlit.png",
+        "render_ms": 697.76,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.918075,
+          "mean_luma": 0.382153,
+          "min_luma": 0.187453,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_directional_scuff_scratches"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/01_directional_scuff_scratches.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/wear_qa/01_directional_scuff_scratches_grayscale.png",
+        "render_ms": 456.97,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.913725,
+          "mean_luma": 0.378338,
+          "min_luma": 0.184314,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_directional_scuff_scratches"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/01_directional_scuff_scratches.wgsl",
+        "mode": "anim",
+        "png": "/tmp/wear_qa/01_directional_scuff_scratches_anim.png",
+        "render_ms": 700.21,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.918075,
+          "mean_luma": 0.382153,
+          "min_luma": 0.187453,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_directional_scuff_scratches"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "01_directional_scuff_scratches",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 6839.88,
+      "total": 7026.23,
+      "validate": 127.93
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/01_directional_scuff_scratches.wgsl"
+  },
+  {
+    "collection": "wear",
+    "glsl": "/home/pi/GitHub/glsl-studies/wear/lib/02_contact_wear_on_handled_high_spots.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/02_contact_wear_on_handled_high_spots.wgsl",
+        "mode": "hero",
+        "png": "/tmp/wear_qa/02_contact_wear_on_handled_high_spots_hero.png",
+        "render_ms": 630.75,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.2208,
+          "max_luma": 0.886899,
+          "mean_luma": 0.149938,
+          "min_luma": 0.020709,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_contact_wear_on_handled_high_spots"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/02_contact_wear_on_handled_high_spots.wgsl",
+        "mode": "macro",
+        "png": "/tmp/wear_qa/02_contact_wear_on_handled_high_spots_macro.png",
+        "render_ms": 582.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.1279,
+          "max_luma": 0.895879,
+          "mean_luma": 0.184189,
+          "min_luma": 0.029936,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_contact_wear_on_handled_high_spots"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/02_contact_wear_on_handled_high_spots.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/wear_qa/02_contact_wear_on_handled_high_spots_grazing.png",
+        "render_ms": 626.36,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.2208,
+          "max_luma": 0.886899,
+          "mean_luma": 0.149938,
+          "min_luma": 0.020709,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_contact_wear_on_handled_high_spots"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/02_contact_wear_on_handled_high_spots.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/wear_qa/02_contact_wear_on_handled_high_spots_backlit.png",
+        "render_ms": 622.12,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.2208,
+          "max_luma": 0.886899,
+          "mean_luma": 0.149938,
+          "min_luma": 0.020709,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_contact_wear_on_handled_high_spots"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/02_contact_wear_on_handled_high_spots.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/wear_qa/02_contact_wear_on_handled_high_spots_grayscale.png",
+        "render_ms": 425.56,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.878431,
+          "mean_luma": 0.156547,
+          "min_luma": 0.019608,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_contact_wear_on_handled_high_spots"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/02_contact_wear_on_handled_high_spots.wgsl",
+        "mode": "anim",
+        "png": "/tmp/wear_qa/02_contact_wear_on_handled_high_spots_anim.png",
+        "render_ms": 618.85,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.2208,
+          "max_luma": 0.886899,
+          "mean_luma": 0.149938,
+          "min_luma": 0.020709,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_contact_wear_on_handled_high_spots"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "02_contact_wear_on_handled_high_spots",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 4014.46,
+      "total": 4078.9,
+      "validate": 4.7
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/02_contact_wear_on_handled_high_spots.wgsl"
+  },
+  {
+    "collection": "wear",
+    "glsl": "/home/pi/GitHub/glsl-studies/wear/lib/03_fretting_marks_around_a_joint.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/03_fretting_marks_around_a_joint.wgsl",
+        "mode": "hero",
+        "png": "/tmp/wear_qa/03_fretting_marks_around_a_joint_hero.png",
+        "render_ms": 522.36,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0138,
+          "max_luma": 0.989995,
+          "mean_luma": 0.403231,
+          "min_luma": 0.060527,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_fretting_marks_around_a_joint"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/03_fretting_marks_around_a_joint.wgsl",
+        "mode": "macro",
+        "png": "/tmp/wear_qa/03_fretting_marks_around_a_joint_macro.png",
+        "render_ms": 478.21,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.64763,
+          "mean_luma": 0.341126,
+          "min_luma": 0.060527,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_fretting_marks_around_a_joint"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/03_fretting_marks_around_a_joint.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/wear_qa/03_fretting_marks_around_a_joint_grazing.png",
+        "render_ms": 523.86,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0138,
+          "max_luma": 0.989995,
+          "mean_luma": 0.403231,
+          "min_luma": 0.060527,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_fretting_marks_around_a_joint"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/03_fretting_marks_around_a_joint.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/wear_qa/03_fretting_marks_around_a_joint_backlit.png",
+        "render_ms": 520.35,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0138,
+          "max_luma": 0.989995,
+          "mean_luma": 0.403231,
+          "min_luma": 0.060527,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_fretting_marks_around_a_joint"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/03_fretting_marks_around_a_joint.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/wear_qa/03_fretting_marks_around_a_joint_grayscale.png",
+        "render_ms": 345.8,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.984314,
+          "mean_luma": 0.401774,
+          "min_luma": 0.058824,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_fretting_marks_around_a_joint"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/03_fretting_marks_around_a_joint.wgsl",
+        "mode": "anim",
+        "png": "/tmp/wear_qa/03_fretting_marks_around_a_joint_anim.png",
+        "render_ms": 517.12,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0138,
+          "max_luma": 0.989995,
+          "mean_luma": 0.403231,
+          "min_luma": 0.060527,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_fretting_marks_around_a_joint"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "03_fretting_marks_around_a_joint",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3425.37,
+      "total": 3488.48,
+      "validate": 4.15
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/03_fretting_marks_around_a_joint.wgsl"
+  },
+  {
+    "collection": "wear",
+    "glsl": "/home/pi/GitHub/glsl-studies/wear/lib/04_pitting_corrosion.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/04_pitting_corrosion.wgsl",
+        "mode": "hero",
+        "png": "/tmp/wear_qa/04_pitting_corrosion_hero.png",
+        "render_ms": 1608.06,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.794685,
+          "mean_luma": 0.35302,
+          "min_luma": 0.06186,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_pitting_corrosion"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/04_pitting_corrosion.wgsl",
+        "mode": "macro",
+        "png": "/tmp/wear_qa/04_pitting_corrosion_macro.png",
+        "render_ms": 1663.67,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.763288,
+          "mean_luma": 0.368644,
+          "min_luma": 0.062143,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_pitting_corrosion"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/04_pitting_corrosion.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/wear_qa/04_pitting_corrosion_grazing.png",
+        "render_ms": 1612.78,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.794685,
+          "mean_luma": 0.35302,
+          "min_luma": 0.06186,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_pitting_corrosion"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/04_pitting_corrosion.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/wear_qa/04_pitting_corrosion_backlit.png",
+        "render_ms": 1659.86,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.794685,
+          "mean_luma": 0.35302,
+          "min_luma": 0.06186,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_pitting_corrosion"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/04_pitting_corrosion.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/wear_qa/04_pitting_corrosion_grayscale.png",
+        "render_ms": 1409.55,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.807843,
+          "mean_luma": 0.349618,
+          "min_luma": 0.062745,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_pitting_corrosion"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/04_pitting_corrosion.wgsl",
+        "mode": "anim",
+        "png": "/tmp/wear_qa/04_pitting_corrosion_anim.png",
+        "render_ms": 1608.41,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.794685,
+          "mean_luma": 0.35302,
+          "min_luma": 0.06186,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_pitting_corrosion"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "04_pitting_corrosion",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 10077.57,
+      "total": 10138.43,
+      "validate": 3.47
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/04_pitting_corrosion.wgsl"
+  },
+  {
+    "collection": "wear",
+    "glsl": "/home/pi/GitHub/glsl-studies/wear/lib/05_copper_verdigris_runoff.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/05_copper_verdigris_runoff.wgsl",
+        "mode": "hero",
+        "png": "/tmp/wear_qa/05_copper_verdigris_runoff_hero.png",
+        "render_ms": 712.79,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.750029,
+          "mean_luma": 0.274994,
+          "min_luma": 0.037816,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_copper_verdigris_runoff"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/05_copper_verdigris_runoff.wgsl",
+        "mode": "macro",
+        "png": "/tmp/wear_qa/05_copper_verdigris_runoff_macro.png",
+        "render_ms": 634.92,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.746304,
+          "mean_luma": 0.29834,
+          "min_luma": 0.037816,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_copper_verdigris_runoff"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/05_copper_verdigris_runoff.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/wear_qa/05_copper_verdigris_runoff_grazing.png",
+        "render_ms": 718.03,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.750029,
+          "mean_luma": 0.274994,
+          "min_luma": 0.037816,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_copper_verdigris_runoff"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/05_copper_verdigris_runoff.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/wear_qa/05_copper_verdigris_runoff_backlit.png",
+        "render_ms": 709.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.750029,
+          "mean_luma": 0.274994,
+          "min_luma": 0.037816,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_copper_verdigris_runoff"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/05_copper_verdigris_runoff.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/wear_qa/05_copper_verdigris_runoff_grayscale.png",
+        "render_ms": 423.61,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.72549,
+          "mean_luma": 0.279942,
+          "min_luma": 0.039216,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_copper_verdigris_runoff"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/05_copper_verdigris_runoff.wgsl",
+        "mode": "anim",
+        "png": "/tmp/wear_qa/05_copper_verdigris_runoff_anim.png",
+        "render_ms": 706.28,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.750029,
+          "mean_luma": 0.274994,
+          "min_luma": 0.037816,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_copper_verdigris_runoff"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "05_copper_verdigris_runoff",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 4421.19,
+      "total": 4488.31,
+      "validate": 4.55
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/05_copper_verdigris_runoff.wgsl"
+  },
+  {
+    "collection": "wear",
+    "glsl": "/home/pi/GitHub/glsl-studies/wear/lib/06_salt_efflorescence_on_masonry.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/06_salt_efflorescence_on_masonry.wgsl",
+        "mode": "hero",
+        "png": "/tmp/wear_qa/06_salt_efflorescence_on_masonry_hero.png",
+        "render_ms": 421.93,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.001,
+          "max_luma": 0.981676,
+          "mean_luma": 0.348853,
+          "min_luma": 0.091137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_salt_efflorescence_on_masonry"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/06_salt_efflorescence_on_masonry.wgsl",
+        "mode": "macro",
+        "png": "/tmp/wear_qa/06_salt_efflorescence_on_masonry_macro.png",
+        "render_ms": 587.23,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0008,
+          "max_luma": 0.9755,
+          "mean_luma": 0.489904,
+          "min_luma": 0.112963,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_salt_efflorescence_on_masonry"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/06_salt_efflorescence_on_masonry.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/wear_qa/06_salt_efflorescence_on_masonry_grazing.png",
+        "render_ms": 420.23,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.001,
+          "max_luma": 0.981676,
+          "mean_luma": 0.348853,
+          "min_luma": 0.091137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_salt_efflorescence_on_masonry"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/06_salt_efflorescence_on_masonry.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/wear_qa/06_salt_efflorescence_on_masonry_backlit.png",
+        "render_ms": 416.48,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.001,
+          "max_luma": 0.981676,
+          "mean_luma": 0.348853,
+          "min_luma": 0.091137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_salt_efflorescence_on_masonry"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/06_salt_efflorescence_on_masonry.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/wear_qa/06_salt_efflorescence_on_masonry_grayscale.png",
+        "render_ms": 512.98,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.976471,
+          "mean_luma": 0.358103,
+          "min_luma": 0.098039,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_salt_efflorescence_on_masonry"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/06_salt_efflorescence_on_masonry.wgsl",
+        "mode": "anim",
+        "png": "/tmp/wear_qa/06_salt_efflorescence_on_masonry_anim.png",
+        "render_ms": 419.1,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.001,
+          "max_luma": 0.981676,
+          "mean_luma": 0.348853,
+          "min_luma": 0.091137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_salt_efflorescence_on_masonry"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "06_salt_efflorescence_on_masonry",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3290.14,
+      "total": 3351.74,
+      "validate": 3.35
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/06_salt_efflorescence_on_masonry.wgsl"
+  },
+  {
+    "collection": "wear",
+    "glsl": "/home/pi/GitHub/glsl-studies/wear/lib/07_hard_water_rings.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/07_hard_water_rings.wgsl",
+        "mode": "hero",
+        "png": "/tmp/wear_qa/07_hard_water_rings_hero.png",
+        "render_ms": 648.4,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.859269,
+          "mean_luma": 0.203812,
+          "min_luma": 0.114447,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_hard_water_rings"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/07_hard_water_rings.wgsl",
+        "mode": "macro",
+        "png": "/tmp/wear_qa/07_hard_water_rings_macro.png",
+        "render_ms": 588.24,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.859269,
+          "mean_luma": 0.254161,
+          "min_luma": 0.128466,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_hard_water_rings"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/07_hard_water_rings.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/wear_qa/07_hard_water_rings_grazing.png",
+        "render_ms": 641.07,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.859269,
+          "mean_luma": 0.203812,
+          "min_luma": 0.114447,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_hard_water_rings"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/07_hard_water_rings.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/wear_qa/07_hard_water_rings_backlit.png",
+        "render_ms": 649.74,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.859269,
+          "mean_luma": 0.203812,
+          "min_luma": 0.114447,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_hard_water_rings"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/07_hard_water_rings.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/wear_qa/07_hard_water_rings_grayscale.png",
+        "render_ms": 400.83,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.858824,
+          "mean_luma": 0.199135,
+          "min_luma": 0.109804,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_hard_water_rings"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/07_hard_water_rings.wgsl",
+        "mode": "anim",
+        "png": "/tmp/wear_qa/07_hard_water_rings_anim.png",
+        "render_ms": 664.84,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.859269,
+          "mean_luma": 0.203812,
+          "min_luma": 0.114447,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_hard_water_rings"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "07_hard_water_rings",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 4101.63,
+      "total": 4163.41,
+      "validate": 3.27
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/07_hard_water_rings.wgsl"
+  },
+  {
+    "collection": "wear",
+    "glsl": "/home/pi/GitHub/glsl-studies/wear/lib/08_greasy_fingerprint_ridges.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/08_greasy_fingerprint_ridges.wgsl",
+        "mode": "hero",
+        "png": "/tmp/wear_qa/08_greasy_fingerprint_ridges_hero.png",
+        "render_ms": 633.91,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.731395,
+          "mean_luma": 0.153518,
+          "min_luma": 0.061145,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_greasy_fingerprint_ridges"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/08_greasy_fingerprint_ridges.wgsl",
+        "mode": "macro",
+        "png": "/tmp/wear_qa/08_greasy_fingerprint_ridges_macro.png",
+        "render_ms": 573.42,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.731395,
+          "mean_luma": 0.256027,
+          "min_luma": 0.061979,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_greasy_fingerprint_ridges"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/08_greasy_fingerprint_ridges.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/wear_qa/08_greasy_fingerprint_ridges_grazing.png",
+        "render_ms": 634.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.731395,
+          "mean_luma": 0.153518,
+          "min_luma": 0.061145,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_greasy_fingerprint_ridges"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/08_greasy_fingerprint_ridges.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/wear_qa/08_greasy_fingerprint_ridges_backlit.png",
+        "render_ms": 636.48,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.731395,
+          "mean_luma": 0.153518,
+          "min_luma": 0.061145,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_greasy_fingerprint_ridges"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/08_greasy_fingerprint_ridges.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/wear_qa/08_greasy_fingerprint_ridges_grayscale.png",
+        "render_ms": 453.41,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.729412,
+          "mean_luma": 0.151493,
+          "min_luma": 0.058824,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_greasy_fingerprint_ridges"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/08_greasy_fingerprint_ridges.wgsl",
+        "mode": "anim",
+        "png": "/tmp/wear_qa/08_greasy_fingerprint_ridges_anim.png",
+        "render_ms": 641.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.731395,
+          "mean_luma": 0.153518,
+          "min_luma": 0.061145,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_greasy_fingerprint_ridges"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_greasy_fingerprint_ridges",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 4097.11,
+      "total": 4156.98,
+      "validate": 3.06
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/08_greasy_fingerprint_ridges.wgsl"
+  },
+  {
+    "collection": "wear",
+    "glsl": "/home/pi/GitHub/glsl-studies/wear/lib/09_rain_cleaned_tracks_through_dust.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/09_rain_cleaned_tracks_through_dust.wgsl",
+        "mode": "hero",
+        "png": "/tmp/wear_qa/09_rain_cleaned_tracks_through_dust_hero.png",
+        "render_ms": 768.02,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0013,
+          "max_luma": 0.973321,
+          "mean_luma": 0.430506,
+          "min_luma": 0.113798,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_rain_cleaned_tracks_through_dust"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/09_rain_cleaned_tracks_through_dust.wgsl",
+        "mode": "macro",
+        "png": "/tmp/wear_qa/09_rain_cleaned_tracks_through_dust_macro.png",
+        "render_ms": 770.24,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.898878,
+          "mean_luma": 0.409199,
+          "min_luma": 0.116885,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_rain_cleaned_tracks_through_dust"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/09_rain_cleaned_tracks_through_dust.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/wear_qa/09_rain_cleaned_tracks_through_dust_grazing.png",
+        "render_ms": 749.27,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0013,
+          "max_luma": 0.973321,
+          "mean_luma": 0.430506,
+          "min_luma": 0.113798,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_rain_cleaned_tracks_through_dust"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/09_rain_cleaned_tracks_through_dust.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/wear_qa/09_rain_cleaned_tracks_through_dust_backlit.png",
+        "render_ms": 753.65,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0013,
+          "max_luma": 0.973321,
+          "mean_luma": 0.430506,
+          "min_luma": 0.113798,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_rain_cleaned_tracks_through_dust"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/09_rain_cleaned_tracks_through_dust.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/wear_qa/09_rain_cleaned_tracks_through_dust_grayscale.png",
+        "render_ms": 542.68,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.429045,
+          "min_luma": 0.109804,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_rain_cleaned_tracks_through_dust"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/09_rain_cleaned_tracks_through_dust.wgsl",
+        "mode": "anim",
+        "png": "/tmp/wear_qa/09_rain_cleaned_tracks_through_dust_anim.png",
+        "render_ms": 752.03,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0013,
+          "max_luma": 0.973321,
+          "mean_luma": 0.430506,
+          "min_luma": 0.113798,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_rain_cleaned_tracks_through_dust"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "09_rain_cleaned_tracks_through_dust",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 4866.27,
+      "total": 4929.7,
+      "validate": 4.08
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/09_rain_cleaned_tracks_through_dust.wgsl"
+  },
+  {
+    "collection": "wear",
+    "glsl": "/home/pi/GitHub/glsl-studies/wear/lib/10_soot_spreading_above_a_vent.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/10_soot_spreading_above_a_vent.wgsl",
+        "mode": "hero",
+        "png": "/tmp/wear_qa/10_soot_spreading_above_a_vent_hero.png",
+        "render_ms": 629.95,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.778867,
+          "mean_luma": 0.549066,
+          "min_luma": 0.046225,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_soot_spreading_above_a_vent"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/10_soot_spreading_above_a_vent.wgsl",
+        "mode": "macro",
+        "png": "/tmp/wear_qa/10_soot_spreading_above_a_vent_macro.png",
+        "render_ms": 440.92,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.639106,
+          "mean_luma": 0.296041,
+          "min_luma": 0.046225,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_soot_spreading_above_a_vent"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/10_soot_spreading_above_a_vent.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/wear_qa/10_soot_spreading_above_a_vent_grazing.png",
+        "render_ms": 629.81,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.778867,
+          "mean_luma": 0.549066,
+          "min_luma": 0.046225,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_soot_spreading_above_a_vent"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/10_soot_spreading_above_a_vent.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/wear_qa/10_soot_spreading_above_a_vent_backlit.png",
+        "render_ms": 635.05,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.778867,
+          "mean_luma": 0.549066,
+          "min_luma": 0.046225,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_soot_spreading_above_a_vent"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/10_soot_spreading_above_a_vent.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/wear_qa/10_soot_spreading_above_a_vent_grayscale.png",
+        "render_ms": 354.72,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.776471,
+          "mean_luma": 0.547895,
+          "min_luma": 0.047059,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_soot_spreading_above_a_vent"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/10_soot_spreading_above_a_vent.wgsl",
+        "mode": "anim",
+        "png": "/tmp/wear_qa/10_soot_spreading_above_a_vent_anim.png",
+        "render_ms": 636.89,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.778867,
+          "mean_luma": 0.547548,
+          "min_luma": 0.046225,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_soot_spreading_above_a_vent"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "10_soot_spreading_above_a_vent",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3847.79,
+      "total": 3909.84,
+      "validate": 4.12
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/10_soot_spreading_above_a_vent.wgsl"
+  },
+  {
+    "collection": "wear",
+    "glsl": "/home/pi/GitHub/glsl-studies/wear/lib/11_lint_trapped_along_a_seam.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/11_lint_trapped_along_a_seam.wgsl",
+        "mode": "hero",
+        "png": "/tmp/wear_qa/11_lint_trapped_along_a_seam_hero.png",
+        "render_ms": 1090.28,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.744674,
+          "mean_luma": 0.190618,
+          "min_luma": 0.046827,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_lint_trapped_along_a_seam"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/11_lint_trapped_along_a_seam.wgsl",
+        "mode": "macro",
+        "png": "/tmp/wear_qa/11_lint_trapped_along_a_seam_macro.png",
+        "render_ms": 1059.42,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.744674,
+          "mean_luma": 0.215124,
+          "min_luma": 0.046827,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_lint_trapped_along_a_seam"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/11_lint_trapped_along_a_seam.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/wear_qa/11_lint_trapped_along_a_seam_grazing.png",
+        "render_ms": 1077.26,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.744674,
+          "mean_luma": 0.190618,
+          "min_luma": 0.046827,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_lint_trapped_along_a_seam"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/11_lint_trapped_along_a_seam.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/wear_qa/11_lint_trapped_along_a_seam_backlit.png",
+        "render_ms": 1075.53,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.744674,
+          "mean_luma": 0.190618,
+          "min_luma": 0.046827,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_lint_trapped_along_a_seam"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/11_lint_trapped_along_a_seam.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/wear_qa/11_lint_trapped_along_a_seam_grayscale.png",
+        "render_ms": 887.29,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.745098,
+          "mean_luma": 0.185925,
+          "min_luma": 0.043137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_lint_trapped_along_a_seam"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/11_lint_trapped_along_a_seam.wgsl",
+        "mode": "anim",
+        "png": "/tmp/wear_qa/11_lint_trapped_along_a_seam_anim.png",
+        "render_ms": 1135.56,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.744674,
+          "mean_luma": 0.190618,
+          "min_luma": 0.046827,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_lint_trapped_along_a_seam"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "11_lint_trapped_along_a_seam",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 6847.72,
+      "total": 6911.19,
+      "validate": 4.16
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/11_lint_trapped_along_a_seam.wgsl"
+  },
+  {
+    "collection": "wear",
+    "glsl": "/home/pi/GitHub/glsl-studies/wear/lib/12_rust_spread.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/12_rust_spread.wgsl",
+        "mode": "hero",
+        "png": "/tmp/wear_qa/12_rust_spread_hero.png",
+        "render_ms": 639.41,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.695247,
+          "mean_luma": 0.301969,
+          "min_luma": 0.009511,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_rust_spread"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/12_rust_spread.wgsl",
+        "mode": "macro",
+        "png": "/tmp/wear_qa/12_rust_spread_macro.png",
+        "render_ms": 505.03,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.702256,
+          "mean_luma": 0.341255,
+          "min_luma": 0.013983,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_rust_spread"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/12_rust_spread.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/wear_qa/12_rust_spread_grazing.png",
+        "render_ms": 634.54,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.695247,
+          "mean_luma": 0.301969,
+          "min_luma": 0.009511,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_rust_spread"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/12_rust_spread.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/wear_qa/12_rust_spread_backlit.png",
+        "render_ms": 628.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.695247,
+          "mean_luma": 0.301969,
+          "min_luma": 0.009511,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_rust_spread"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/12_rust_spread.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/wear_qa/12_rust_spread_grayscale.png",
+        "render_ms": 385.15,
+        "stats": {
+          "black_pct": 0.001,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.686275,
+          "mean_luma": 0.296631,
+          "min_luma": 0.007843,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_rust_spread"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/12_rust_spread.wgsl",
+        "mode": "anim",
+        "png": "/tmp/wear_qa/12_rust_spread_anim.png",
+        "render_ms": 628.54,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.709816,
+          "mean_luma": 0.299799,
+          "min_luma": 0.009511,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_rust_spread"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "12_rust_spread",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3938.34,
+      "total": 4002.52,
+      "validate": 4.72
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/12_rust_spread.wgsl"
+  },
+  {
+    "collection": "wear",
+    "glsl": "/home/pi/GitHub/glsl-studies/wear/lib/13_lichen_growth.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/13_lichen_growth.wgsl",
+        "mode": "hero",
+        "png": "/tmp/wear_qa/13_lichen_growth_hero.png",
+        "render_ms": 727.64,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.766947,
+          "mean_luma": 0.3233,
+          "min_luma": 0.054053,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_lichen_growth"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/13_lichen_growth.wgsl",
+        "mode": "macro",
+        "png": "/tmp/wear_qa/13_lichen_growth_macro.png",
+        "render_ms": 635.78,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.758553,
+          "mean_luma": 0.453138,
+          "min_luma": 0.068622,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_lichen_growth"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/13_lichen_growth.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/wear_qa/13_lichen_growth_grazing.png",
+        "render_ms": 725.69,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.766947,
+          "mean_luma": 0.3233,
+          "min_luma": 0.054053,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_lichen_growth"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/13_lichen_growth.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/wear_qa/13_lichen_growth_backlit.png",
+        "render_ms": 724.18,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.766947,
+          "mean_luma": 0.3233,
+          "min_luma": 0.054053,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_lichen_growth"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/13_lichen_growth.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/wear_qa/13_lichen_growth_grayscale.png",
+        "render_ms": 548.43,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.74902,
+          "mean_luma": 0.320545,
+          "min_luma": 0.054902,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_lichen_growth"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/13_lichen_growth.wgsl",
+        "mode": "anim",
+        "png": "/tmp/wear_qa/13_lichen_growth_anim.png",
+        "render_ms": 724.56,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.766947,
+          "mean_luma": 0.323987,
+          "min_luma": 0.053219,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_lichen_growth"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "13_lichen_growth",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 4596.0,
+      "total": 4657.24,
+      "validate": 3.81
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/13_lichen_growth.wgsl"
+  },
+  {
+    "collection": "wear",
+    "glsl": "/home/pi/GitHub/glsl-studies/wear/lib/14_melting.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/14_melting.wgsl",
+        "mode": "hero",
+        "png": "/tmp/wear_qa/14_melting_hero.png",
+        "render_ms": 1021.97,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.004,
+          "max_luma": 0.957403,
+          "mean_luma": 0.354065,
+          "min_luma": 0.114328,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_melting"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/14_melting.wgsl",
+        "mode": "macro",
+        "png": "/tmp/wear_qa/14_melting_macro.png",
+        "render_ms": 1456.55,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0244,
+          "max_luma": 0.968318,
+          "mean_luma": 0.439178,
+          "min_luma": 0.114328,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_melting"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/14_melting.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/wear_qa/14_melting_grazing.png",
+        "render_ms": 1017.89,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.004,
+          "max_luma": 0.957403,
+          "mean_luma": 0.354065,
+          "min_luma": 0.114328,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_melting"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/14_melting.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/wear_qa/14_melting_backlit.png",
+        "render_ms": 1030.23,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.004,
+          "max_luma": 0.957403,
+          "mean_luma": 0.354065,
+          "min_luma": 0.114328,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_melting"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/14_melting.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/wear_qa/14_melting_grayscale.png",
+        "render_ms": 792.5,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.945098,
+          "mean_luma": 0.351638,
+          "min_luma": 0.113725,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_melting"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/14_melting.wgsl",
+        "mode": "anim",
+        "png": "/tmp/wear_qa/14_melting_anim.png",
+        "render_ms": 1023.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0077,
+          "max_luma": 0.971653,
+          "mean_luma": 0.353954,
+          "min_luma": 0.114328,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_melting"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "14_melting",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 6866.96,
+      "total": 6948.64,
+      "validate": 8.58
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/14_melting.wgsl"
+  },
+  {
+    "collection": "wear",
+    "glsl": "/home/pi/GitHub/glsl-studies/wear/lib/15_charring_front.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/15_charring_front.wgsl",
+        "mode": "hero",
+        "png": "/tmp/wear_qa/15_charring_front_hero.png",
+        "render_ms": 819.96,
+        "stats": {
+          "black_pct": 0.0358,
+          "clip_pct": 0.0129,
+          "max_luma": 0.621785,
+          "mean_luma": 0.234468,
+          "min_luma": 0.003922,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "15_charring_front"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/15_charring_front.wgsl",
+        "mode": "macro",
+        "png": "/tmp/wear_qa/15_charring_front_macro.png",
+        "render_ms": 765.44,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0854,
+          "max_luma": 0.58539,
+          "mean_luma": 0.293171,
+          "min_luma": 0.01652,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "15_charring_front"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/15_charring_front.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/wear_qa/15_charring_front_grazing.png",
+        "render_ms": 810.8,
+        "stats": {
+          "black_pct": 0.0358,
+          "clip_pct": 0.0129,
+          "max_luma": 0.621785,
+          "mean_luma": 0.234468,
+          "min_luma": 0.003922,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "15_charring_front"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/15_charring_front.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/wear_qa/15_charring_front_backlit.png",
+        "render_ms": 837.48,
+        "stats": {
+          "black_pct": 0.0358,
+          "clip_pct": 0.0129,
+          "max_luma": 0.621785,
+          "mean_luma": 0.234468,
+          "min_luma": 0.003922,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "15_charring_front"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/15_charring_front.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/wear_qa/15_charring_front_grayscale.png",
+        "render_ms": 508.71,
+        "stats": {
+          "black_pct": 0.0481,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.635294,
+          "mean_luma": 0.237538,
+          "min_luma": 0.003922,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "15_charring_front"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/15_charring_front.wgsl",
+        "mode": "anim",
+        "png": "/tmp/wear_qa/15_charring_front_anim.png",
+        "render_ms": 812.44,
+        "stats": {
+          "black_pct": 0.0371,
+          "clip_pct": 0.0065,
+          "max_luma": 0.621785,
+          "mean_luma": 0.232717,
+          "min_luma": 0.003922,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "15_charring_front"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "15_charring_front",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 5089.1,
+      "total": 5156.43,
+      "validate": 4.17
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/15_charring_front.wgsl"
+  },
+  {
+    "collection": "wear",
+    "glsl": "/home/pi/GitHub/glsl-studies/wear/lib/16_water_staining.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/16_water_staining.wgsl",
+        "mode": "hero",
+        "png": "/tmp/wear_qa/16_water_staining_hero.png",
+        "render_ms": 707.1,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.86304,
+          "mean_luma": 0.712883,
+          "min_luma": 0.053733,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "16_water_staining"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/16_water_staining.wgsl",
+        "mode": "macro",
+        "png": "/tmp/wear_qa/16_water_staining_macro.png",
+        "render_ms": 598.83,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.854363,
+          "mean_luma": 0.606293,
+          "min_luma": 0.0529,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "16_water_staining"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/16_water_staining.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/wear_qa/16_water_staining_grazing.png",
+        "render_ms": 692.97,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.86304,
+          "mean_luma": 0.712883,
+          "min_luma": 0.053733,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "16_water_staining"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/16_water_staining.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/wear_qa/16_water_staining_backlit.png",
+        "render_ms": 695.48,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.86304,
+          "mean_luma": 0.712883,
+          "min_luma": 0.053733,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "16_water_staining"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/16_water_staining.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/wear_qa/16_water_staining_grayscale.png",
+        "render_ms": 399.38,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.862745,
+          "mean_luma": 0.711942,
+          "min_luma": 0.054902,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "16_water_staining"
+      },
+      {
+        "collection": "wear",
+        "file": "/home/pi/GitHub/glsl-studies/wear/wgsl/16_water_staining.wgsl",
+        "mode": "anim",
+        "png": "/tmp/wear_qa/16_water_staining_anim.png",
+        "render_ms": 688.98,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.847637,
+          "mean_luma": 0.71272,
+          "min_luma": 0.053733,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "16_water_staining"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "16_water_staining",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 4292.81,
+      "total": 4357.79,
+      "validate": 4.34
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/16_water_staining.wgsl"
+  }
+]

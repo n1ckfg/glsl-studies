@@ -1,0 +1,1967 @@
+[
+  {
+    "collection": "liquids",
+    "glsl": "/home/pi/GitHub/glsl-studies/liquids/lib/01_impact_splash_crown.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/01_impact_splash_crown.wgsl",
+        "mode": "hero",
+        "png": "/tmp/liquids_qa/01_impact_splash_crown_hero.png",
+        "render_ms": 5155.67,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.4615,
+          "max_luma": 1.0,
+          "mean_luma": 0.324336,
+          "min_luma": 0.139864,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_impact_splash_crown"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/01_impact_splash_crown.wgsl",
+        "mode": "macro",
+        "png": "/tmp/liquids_qa/01_impact_splash_crown_macro.png",
+        "render_ms": 4263.54,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.8158,
+          "max_luma": 1.0,
+          "mean_luma": 0.369341,
+          "min_luma": 0.139864,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_impact_splash_crown"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/01_impact_splash_crown.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/liquids_qa/01_impact_splash_crown_grazing.png",
+        "render_ms": 4294.51,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.4615,
+          "max_luma": 1.0,
+          "mean_luma": 0.324336,
+          "min_luma": 0.139864,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_impact_splash_crown"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/01_impact_splash_crown.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/liquids_qa/01_impact_splash_crown_backlit.png",
+        "render_ms": 4291.61,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.4615,
+          "max_luma": 1.0,
+          "mean_luma": 0.324336,
+          "min_luma": 0.139864,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_impact_splash_crown"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/01_impact_splash_crown.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/liquids_qa/01_impact_splash_crown_grayscale.png",
+        "render_ms": 4169.14,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0788,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.315026,
+          "min_luma": 0.137255,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_impact_splash_crown"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/01_impact_splash_crown.wgsl",
+        "mode": "anim",
+        "png": "/tmp/liquids_qa/01_impact_splash_crown_anim.png",
+        "render_ms": 4488.45,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.511,
+          "max_luma": 1.0,
+          "mean_luma": 0.323503,
+          "min_luma": 0.089965,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_impact_splash_crown"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "01_impact_splash_crown",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 28890.45,
+      "total": 29129.93,
+      "validate": 161.76
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/01_impact_splash_crown.wgsl"
+  },
+  {
+    "collection": "liquids",
+    "glsl": "/home/pi/GitHub/glsl-studies/liquids/lib/02_expanding_capillary_wave_packet.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/02_expanding_capillary_wave_packet.wgsl",
+        "mode": "hero",
+        "png": "/tmp/liquids_qa/02_expanding_capillary_wave_packet_hero.png",
+        "render_ms": 1143.96,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.86317,
+          "mean_luma": 0.447921,
+          "min_luma": 0.136792,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_expanding_capillary_wave_packet"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/02_expanding_capillary_wave_packet.wgsl",
+        "mode": "macro",
+        "png": "/tmp/liquids_qa/02_expanding_capillary_wave_packet_macro.png",
+        "render_ms": 848.14,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.671914,
+          "mean_luma": 0.404258,
+          "min_luma": 0.156987,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_expanding_capillary_wave_packet"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/02_expanding_capillary_wave_packet.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/liquids_qa/02_expanding_capillary_wave_packet_grazing.png",
+        "render_ms": 1044.01,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.86317,
+          "mean_luma": 0.447921,
+          "min_luma": 0.136792,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_expanding_capillary_wave_packet"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/02_expanding_capillary_wave_packet.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/liquids_qa/02_expanding_capillary_wave_packet_backlit.png",
+        "render_ms": 1019.84,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.86317,
+          "mean_luma": 0.447921,
+          "min_luma": 0.136792,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_expanding_capillary_wave_packet"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/02_expanding_capillary_wave_packet.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/liquids_qa/02_expanding_capillary_wave_packet_grayscale.png",
+        "render_ms": 636.87,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.835294,
+          "mean_luma": 0.431954,
+          "min_luma": 0.133333,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_expanding_capillary_wave_packet"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/02_expanding_capillary_wave_packet.wgsl",
+        "mode": "anim",
+        "png": "/tmp/liquids_qa/02_expanding_capillary_wave_packet_anim.png",
+        "render_ms": 941.24,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.850268,
+          "mean_luma": 0.445315,
+          "min_luma": 0.13988,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_expanding_capillary_wave_packet"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "02_expanding_capillary_wave_packet",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 6227.07,
+      "total": 6305.8,
+      "validate": 5.64
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/02_expanding_capillary_wave_packet.wgsl"
+  },
+  {
+    "collection": "liquids",
+    "glsl": "/home/pi/GitHub/glsl-studies/liquids/lib/03_coalescing_droplet_neck.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/03_coalescing_droplet_neck.wgsl",
+        "mode": "hero",
+        "png": "/tmp/liquids_qa/03_coalescing_droplet_neck_hero.png",
+        "render_ms": 560.83,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.011,
+          "max_luma": 0.993488,
+          "mean_luma": 0.430162,
+          "min_luma": 0.122335,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_coalescing_droplet_neck"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/03_coalescing_droplet_neck.wgsl",
+        "mode": "macro",
+        "png": "/tmp/liquids_qa/03_coalescing_droplet_neck_macro.png",
+        "render_ms": 497.18,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0665,
+          "max_luma": 0.994054,
+          "mean_luma": 0.447749,
+          "min_luma": 0.118533,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_coalescing_droplet_neck"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/03_coalescing_droplet_neck.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/liquids_qa/03_coalescing_droplet_neck_grazing.png",
+        "render_ms": 551.13,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.011,
+          "max_luma": 0.993488,
+          "mean_luma": 0.430162,
+          "min_luma": 0.122335,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_coalescing_droplet_neck"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/03_coalescing_droplet_neck.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/liquids_qa/03_coalescing_droplet_neck_backlit.png",
+        "render_ms": 556.35,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.011,
+          "max_luma": 0.993488,
+          "mean_luma": 0.430162,
+          "min_luma": 0.122335,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_coalescing_droplet_neck"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/03_coalescing_droplet_neck.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/liquids_qa/03_coalescing_droplet_neck_grayscale.png",
+        "render_ms": 342.61,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.988235,
+          "mean_luma": 0.438257,
+          "min_luma": 0.121569,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_coalescing_droplet_neck"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/03_coalescing_droplet_neck.wgsl",
+        "mode": "anim",
+        "png": "/tmp/liquids_qa/03_coalescing_droplet_neck_anim.png",
+        "render_ms": 566.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0125,
+          "max_luma": 0.993205,
+          "mean_luma": 0.427272,
+          "min_luma": 0.125259,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_coalescing_droplet_neck"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "03_coalescing_droplet_neck",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3624.5,
+      "total": 3692.4,
+      "validate": 4.5
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/03_coalescing_droplet_neck.wgsl"
+  },
+  {
+    "collection": "liquids",
+    "glsl": "/home/pi/GitHub/glsl-studies/liquids/lib/04_rivulet_splitting_around_an_obstacle.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/04_rivulet_splitting_around_an_obstacle.wgsl",
+        "mode": "hero",
+        "png": "/tmp/liquids_qa/04_rivulet_splitting_around_an_obstacle_hero.png",
+        "render_ms": 1345.92,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0265,
+          "max_luma": 0.997735,
+          "mean_luma": 0.422401,
+          "min_luma": 0.073944,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_rivulet_splitting_around_an_obstacle"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/04_rivulet_splitting_around_an_obstacle.wgsl",
+        "mode": "macro",
+        "png": "/tmp/liquids_qa/04_rivulet_splitting_around_an_obstacle_macro.png",
+        "render_ms": 1336.63,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0462,
+          "max_luma": 0.994904,
+          "mean_luma": 0.351001,
+          "min_luma": 0.0661,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_rivulet_splitting_around_an_obstacle"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/04_rivulet_splitting_around_an_obstacle.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/liquids_qa/04_rivulet_splitting_around_an_obstacle_grazing.png",
+        "render_ms": 1385.46,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0265,
+          "max_luma": 0.997735,
+          "mean_luma": 0.422401,
+          "min_luma": 0.073944,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_rivulet_splitting_around_an_obstacle"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/04_rivulet_splitting_around_an_obstacle.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/liquids_qa/04_rivulet_splitting_around_an_obstacle_backlit.png",
+        "render_ms": 1408.79,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0265,
+          "max_luma": 0.997735,
+          "mean_luma": 0.422401,
+          "min_luma": 0.073944,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_rivulet_splitting_around_an_obstacle"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/04_rivulet_splitting_around_an_obstacle.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/liquids_qa/04_rivulet_splitting_around_an_obstacle_grayscale.png",
+        "render_ms": 1130.41,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0156,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.422575,
+          "min_luma": 0.07451,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_rivulet_splitting_around_an_obstacle"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/04_rivulet_splitting_around_an_obstacle.wgsl",
+        "mode": "anim",
+        "png": "/tmp/liquids_qa/04_rivulet_splitting_around_an_obstacle_anim.png",
+        "render_ms": 1328.13,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.036,
+          "max_luma": 0.996319,
+          "mean_luma": 0.422501,
+          "min_luma": 0.073944,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_rivulet_splitting_around_an_obstacle"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "04_rivulet_splitting_around_an_obstacle",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 8483.93,
+      "total": 8555.4,
+      "validate": 5.25
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/04_rivulet_splitting_around_an_obstacle.wgsl"
+  },
+  {
+    "collection": "liquids",
+    "glsl": "/home/pi/GitHub/glsl-studies/liquids/lib/05_pinned_drop_slipping_down_a_surface.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/05_pinned_drop_slipping_down_a_surface.wgsl",
+        "mode": "hero",
+        "png": "/tmp/liquids_qa/05_pinned_drop_slipping_down_a_surface_hero.png",
+        "render_ms": 842.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0971,
+          "max_luma": 1.0,
+          "mean_luma": 0.242998,
+          "min_luma": 0.097276,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_pinned_drop_slipping_down_a_surface"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/05_pinned_drop_slipping_down_a_surface.wgsl",
+        "mode": "macro",
+        "png": "/tmp/liquids_qa/05_pinned_drop_slipping_down_a_surface_macro.png",
+        "render_ms": 591.39,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.5671,
+          "max_luma": 1.0,
+          "mean_luma": 0.262303,
+          "min_luma": 0.102885,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_pinned_drop_slipping_down_a_surface"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/05_pinned_drop_slipping_down_a_surface.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/liquids_qa/05_pinned_drop_slipping_down_a_surface_grazing.png",
+        "render_ms": 768.82,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0971,
+          "max_luma": 1.0,
+          "mean_luma": 0.242998,
+          "min_luma": 0.097276,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_pinned_drop_slipping_down_a_surface"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/05_pinned_drop_slipping_down_a_surface.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/liquids_qa/05_pinned_drop_slipping_down_a_surface_backlit.png",
+        "render_ms": 771.54,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0971,
+          "max_luma": 1.0,
+          "mean_luma": 0.242998,
+          "min_luma": 0.097276,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_pinned_drop_slipping_down_a_surface"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/05_pinned_drop_slipping_down_a_surface.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/liquids_qa/05_pinned_drop_slipping_down_a_surface_grayscale.png",
+        "render_ms": 426.72,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0744,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.227032,
+          "min_luma": 0.090196,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_pinned_drop_slipping_down_a_surface"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/05_pinned_drop_slipping_down_a_surface.wgsl",
+        "mode": "anim",
+        "png": "/tmp/liquids_qa/05_pinned_drop_slipping_down_a_surface_anim.png",
+        "render_ms": 767.94,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0142,
+          "max_luma": 0.998867,
+          "mean_luma": 0.239077,
+          "min_luma": 0.104836,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_pinned_drop_slipping_down_a_surface"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "05_pinned_drop_slipping_down_a_surface",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 4682.78,
+      "total": 4746.95,
+      "validate": 4.57
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/05_pinned_drop_slipping_down_a_surface.wgsl"
+  },
+  {
+    "collection": "liquids",
+    "glsl": "/home/pi/GitHub/glsl-studies/liquids/lib/06_capillary_bridge_between_solids.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/06_capillary_bridge_between_solids.wgsl",
+        "mode": "hero",
+        "png": "/tmp/liquids_qa/06_capillary_bridge_between_solids_hero.png",
+        "render_ms": 342.97,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.7054,
+          "max_luma": 1.0,
+          "mean_luma": 0.42682,
+          "min_luma": 0.178081,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_capillary_bridge_between_solids"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/06_capillary_bridge_between_solids.wgsl",
+        "mode": "macro",
+        "png": "/tmp/liquids_qa/06_capillary_bridge_between_solids_macro.png",
+        "render_ms": 328.62,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.1985,
+          "max_luma": 0.983065,
+          "mean_luma": 0.43016,
+          "min_luma": 0.177247,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_capillary_bridge_between_solids"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/06_capillary_bridge_between_solids.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/liquids_qa/06_capillary_bridge_between_solids_grazing.png",
+        "render_ms": 338.07,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.7054,
+          "max_luma": 1.0,
+          "mean_luma": 0.42682,
+          "min_luma": 0.178081,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_capillary_bridge_between_solids"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/06_capillary_bridge_between_solids.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/liquids_qa/06_capillary_bridge_between_solids_backlit.png",
+        "render_ms": 348.5,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.7054,
+          "max_luma": 1.0,
+          "mean_luma": 0.42682,
+          "min_luma": 0.178081,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_capillary_bridge_between_solids"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/06_capillary_bridge_between_solids.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/liquids_qa/06_capillary_bridge_between_solids_grayscale.png",
+        "render_ms": 239.25,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.535,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.42674,
+          "min_luma": 0.164706,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_capillary_bridge_between_solids"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/06_capillary_bridge_between_solids.wgsl",
+        "mode": "anim",
+        "png": "/tmp/liquids_qa/06_capillary_bridge_between_solids_anim.png",
+        "render_ms": 350.59,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.8583,
+          "max_luma": 1.0,
+          "mean_luma": 0.43436,
+          "min_luma": 0.178081,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_capillary_bridge_between_solids"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "06_capillary_bridge_between_solids",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2476.07,
+      "total": 2540.9,
+      "validate": 3.95
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/06_capillary_bridge_between_solids.wgsl"
+  },
+  {
+    "collection": "liquids",
+    "glsl": "/home/pi/GitHub/glsl-studies/liquids/lib/07_kelvin_ship_wake_behind_a_moving_point.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/07_kelvin_ship_wake_behind_a_moving_point.wgsl",
+        "mode": "hero",
+        "png": "/tmp/liquids_qa/07_kelvin_ship_wake_behind_a_moving_point_hero.png",
+        "render_ms": 1154.94,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.904377,
+          "mean_luma": 0.395098,
+          "min_luma": 0.16114,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_kelvin_ship_wake_behind_a_moving_point"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/07_kelvin_ship_wake_behind_a_moving_point.wgsl",
+        "mode": "macro",
+        "png": "/tmp/liquids_qa/07_kelvin_ship_wake_behind_a_moving_point_macro.png",
+        "render_ms": 938.32,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.904377,
+          "mean_luma": 0.42984,
+          "min_luma": 0.16114,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_kelvin_ship_wake_behind_a_moving_point"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/07_kelvin_ship_wake_behind_a_moving_point.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/liquids_qa/07_kelvin_ship_wake_behind_a_moving_point_grazing.png",
+        "render_ms": 1134.78,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.904377,
+          "mean_luma": 0.395098,
+          "min_luma": 0.16114,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_kelvin_ship_wake_behind_a_moving_point"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/07_kelvin_ship_wake_behind_a_moving_point.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/liquids_qa/07_kelvin_ship_wake_behind_a_moving_point_backlit.png",
+        "render_ms": 1110.26,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.904377,
+          "mean_luma": 0.395098,
+          "min_luma": 0.16114,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_kelvin_ship_wake_behind_a_moving_point"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/07_kelvin_ship_wake_behind_a_moving_point.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/liquids_qa/07_kelvin_ship_wake_behind_a_moving_point_grayscale.png",
+        "render_ms": 892.22,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.901961,
+          "mean_luma": 0.374414,
+          "min_luma": 0.156863,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_kelvin_ship_wake_behind_a_moving_point"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/07_kelvin_ship_wake_behind_a_moving_point.wgsl",
+        "mode": "anim",
+        "png": "/tmp/liquids_qa/07_kelvin_ship_wake_behind_a_moving_point_anim.png",
+        "render_ms": 1062.61,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.904377,
+          "mean_luma": 0.396218,
+          "min_luma": 0.160398,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_kelvin_ship_wake_behind_a_moving_point"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "07_kelvin_ship_wake_behind_a_moving_point",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 6847.41,
+      "total": 6912.85,
+      "validate": 4.6
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/07_kelvin_ship_wake_behind_a_moving_point.wgsl"
+  },
+  {
+    "collection": "liquids",
+    "glsl": "/home/pi/GitHub/glsl-studies/liquids/lib/08_shoreline_swash_and_retreat.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/08_shoreline_swash_and_retreat.wgsl",
+        "mode": "hero",
+        "png": "/tmp/liquids_qa/08_shoreline_swash_and_retreat_hero.png",
+        "render_ms": 1067.25,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941973,
+          "mean_luma": 0.514499,
+          "min_luma": 0.265667,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_shoreline_swash_and_retreat"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/08_shoreline_swash_and_retreat.wgsl",
+        "mode": "macro",
+        "png": "/tmp/liquids_qa/08_shoreline_swash_and_retreat_macro.png",
+        "render_ms": 1262.62,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.942806,
+          "mean_luma": 0.523377,
+          "min_luma": 0.264833,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_shoreline_swash_and_retreat"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/08_shoreline_swash_and_retreat.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/liquids_qa/08_shoreline_swash_and_retreat_grazing.png",
+        "render_ms": 1101.02,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941973,
+          "mean_luma": 0.514499,
+          "min_luma": 0.265667,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_shoreline_swash_and_retreat"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/08_shoreline_swash_and_retreat.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/liquids_qa/08_shoreline_swash_and_retreat_backlit.png",
+        "render_ms": 1107.71,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941973,
+          "mean_luma": 0.514499,
+          "min_luma": 0.265667,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_shoreline_swash_and_retreat"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/08_shoreline_swash_and_retreat.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/liquids_qa/08_shoreline_swash_and_retreat_grayscale.png",
+        "render_ms": 949.94,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.937255,
+          "mean_luma": 0.508449,
+          "min_luma": 0.266667,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_shoreline_swash_and_retreat"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/08_shoreline_swash_and_retreat.wgsl",
+        "mode": "anim",
+        "png": "/tmp/liquids_qa/08_shoreline_swash_and_retreat_anim.png",
+        "render_ms": 1077.78,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941973,
+          "mean_luma": 0.497834,
+          "min_luma": 0.268755,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_shoreline_swash_and_retreat"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_shoreline_swash_and_retreat",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 7222.81,
+      "total": 7294.48,
+      "validate": 4.77
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/08_shoreline_swash_and_retreat.wgsl"
+  },
+  {
+    "collection": "liquids",
+    "glsl": "/home/pi/GitHub/glsl-studies/liquids/lib/09_circular_hydraulic_jump.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/09_circular_hydraulic_jump.wgsl",
+        "mode": "hero",
+        "png": "/tmp/liquids_qa/09_circular_hydraulic_jump_hero.png",
+        "render_ms": 2316.0,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.1533,
+          "max_luma": 1.0,
+          "mean_luma": 0.540556,
+          "min_luma": 0.136405,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_circular_hydraulic_jump"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/09_circular_hydraulic_jump.wgsl",
+        "mode": "macro",
+        "png": "/tmp/liquids_qa/09_circular_hydraulic_jump_macro.png",
+        "render_ms": 2323.15,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.2658,
+          "max_luma": 1.0,
+          "mean_luma": 0.771806,
+          "min_luma": 0.243648,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_circular_hydraulic_jump"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/09_circular_hydraulic_jump.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/liquids_qa/09_circular_hydraulic_jump_grazing.png",
+        "render_ms": 2215.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.1533,
+          "max_luma": 1.0,
+          "mean_luma": 0.540556,
+          "min_luma": 0.136405,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_circular_hydraulic_jump"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/09_circular_hydraulic_jump.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/liquids_qa/09_circular_hydraulic_jump_backlit.png",
+        "render_ms": 2134.89,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.1533,
+          "max_luma": 1.0,
+          "mean_luma": 0.540556,
+          "min_luma": 0.136405,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_circular_hydraulic_jump"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/09_circular_hydraulic_jump.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/liquids_qa/09_circular_hydraulic_jump_grayscale.png",
+        "render_ms": 1927.67,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.1277,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.534332,
+          "min_luma": 0.133333,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_circular_hydraulic_jump"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/09_circular_hydraulic_jump.wgsl",
+        "mode": "anim",
+        "png": "/tmp/liquids_qa/09_circular_hydraulic_jump_anim.png",
+        "render_ms": 2171.99,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.1588,
+          "max_luma": 1.0,
+          "mean_luma": 0.540767,
+          "min_luma": 0.136405,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_circular_hydraulic_jump"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "09_circular_hydraulic_jump",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 13767.38,
+      "total": 13865.37,
+      "validate": 6.32
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/09_circular_hydraulic_jump.wgsl"
+  },
+  {
+    "collection": "liquids",
+    "glsl": "/home/pi/GitHub/glsl-studies/liquids/lib/10_liquid_sheet_breaking_into_ligaments.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/10_liquid_sheet_breaking_into_ligaments.wgsl",
+        "mode": "hero",
+        "png": "/tmp/liquids_qa/10_liquid_sheet_breaking_into_ligaments_hero.png",
+        "render_ms": 673.15,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0781,
+          "max_luma": 1.0,
+          "mean_luma": 0.704075,
+          "min_luma": 0.267948,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_liquid_sheet_breaking_into_ligaments"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/10_liquid_sheet_breaking_into_ligaments.wgsl",
+        "mode": "macro",
+        "png": "/tmp/liquids_qa/10_liquid_sheet_breaking_into_ligaments_macro.png",
+        "render_ms": 803.35,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.1027,
+          "max_luma": 1.0,
+          "mean_luma": 0.670444,
+          "min_luma": 0.273805,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_liquid_sheet_breaking_into_ligaments"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/10_liquid_sheet_breaking_into_ligaments.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/liquids_qa/10_liquid_sheet_breaking_into_ligaments_grazing.png",
+        "render_ms": 686.61,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0781,
+          "max_luma": 1.0,
+          "mean_luma": 0.704075,
+          "min_luma": 0.267948,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_liquid_sheet_breaking_into_ligaments"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/10_liquid_sheet_breaking_into_ligaments.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/liquids_qa/10_liquid_sheet_breaking_into_ligaments_backlit.png",
+        "render_ms": 663.14,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0781,
+          "max_luma": 1.0,
+          "mean_luma": 0.704075,
+          "min_luma": 0.267948,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_liquid_sheet_breaking_into_ligaments"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/10_liquid_sheet_breaking_into_ligaments.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/liquids_qa/10_liquid_sheet_breaking_into_ligaments_grayscale.png",
+        "render_ms": 569.1,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0631,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.698846,
+          "min_luma": 0.258824,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_liquid_sheet_breaking_into_ligaments"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/10_liquid_sheet_breaking_into_ligaments.wgsl",
+        "mode": "anim",
+        "png": "/tmp/liquids_qa/10_liquid_sheet_breaking_into_ligaments_anim.png",
+        "render_ms": 643.31,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0862,
+          "max_luma": 1.0,
+          "mean_luma": 0.702451,
+          "min_luma": 0.253929,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_liquid_sheet_breaking_into_ligaments"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "10_liquid_sheet_breaking_into_ligaments",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 4672.12,
+      "total": 4758.45,
+      "validate": 6.15
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/10_liquid_sheet_breaking_into_ligaments.wgsl"
+  },
+  {
+    "collection": "liquids",
+    "glsl": "/home/pi/GitHub/glsl-studies/liquids/lib/11_draining_vortex_funnel.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/11_draining_vortex_funnel.wgsl",
+        "mode": "hero",
+        "png": "/tmp/liquids_qa/11_draining_vortex_funnel_hero.png",
+        "render_ms": 846.73,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0029,
+          "max_luma": 0.997216,
+          "mean_luma": 0.513216,
+          "min_luma": 0.109027,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_draining_vortex_funnel"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/11_draining_vortex_funnel.wgsl",
+        "mode": "macro",
+        "png": "/tmp/liquids_qa/11_draining_vortex_funnel_macro.png",
+        "render_ms": 759.04,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0221,
+          "max_luma": 1.0,
+          "mean_luma": 0.507464,
+          "min_luma": 0.261766,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_draining_vortex_funnel"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/11_draining_vortex_funnel.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/liquids_qa/11_draining_vortex_funnel_grazing.png",
+        "render_ms": 899.45,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0029,
+          "max_luma": 0.997216,
+          "mean_luma": 0.513216,
+          "min_luma": 0.109027,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_draining_vortex_funnel"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/11_draining_vortex_funnel.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/liquids_qa/11_draining_vortex_funnel_backlit.png",
+        "render_ms": 890.57,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0029,
+          "max_luma": 0.997216,
+          "mean_luma": 0.513216,
+          "min_luma": 0.109027,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_draining_vortex_funnel"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/11_draining_vortex_funnel.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/liquids_qa/11_draining_vortex_funnel_grayscale.png",
+        "render_ms": 833.86,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0008,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.501989,
+          "min_luma": 0.105882,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_draining_vortex_funnel"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/11_draining_vortex_funnel.wgsl",
+        "mode": "anim",
+        "png": "/tmp/liquids_qa/11_draining_vortex_funnel_anim.png",
+        "render_ms": 848.26,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0033,
+          "max_luma": 1.0,
+          "mean_luma": 0.512905,
+          "min_luma": 0.105105,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_draining_vortex_funnel"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "11_draining_vortex_funnel",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 5823.44,
+      "total": 5910.34,
+      "validate": 5.18
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/11_draining_vortex_funnel.wgsl"
+  },
+  {
+    "collection": "liquids",
+    "glsl": "/home/pi/GitHub/glsl-studies/liquids/lib/12_deep_water_swell.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/12_deep_water_swell.wgsl",
+        "mode": "hero",
+        "png": "/tmp/liquids_qa/12_deep_water_swell_hero.png",
+        "render_ms": 522.19,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 4.6777,
+          "max_luma": 1.0,
+          "mean_luma": 0.462789,
+          "min_luma": 0.103664,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_deep_water_swell"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/12_deep_water_swell.wgsl",
+        "mode": "macro",
+        "png": "/tmp/liquids_qa/12_deep_water_swell_macro.png",
+        "render_ms": 734.34,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.911099,
+          "mean_luma": 0.365852,
+          "min_luma": 0.103664,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_deep_water_swell"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/12_deep_water_swell.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/liquids_qa/12_deep_water_swell_grazing.png",
+        "render_ms": 530.67,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 4.6777,
+          "max_luma": 1.0,
+          "mean_luma": 0.462789,
+          "min_luma": 0.103664,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_deep_water_swell"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/12_deep_water_swell.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/liquids_qa/12_deep_water_swell_backlit.png",
+        "render_ms": 478.84,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 4.6777,
+          "max_luma": 1.0,
+          "mean_luma": 0.462789,
+          "min_luma": 0.103664,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_deep_water_swell"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/12_deep_water_swell.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/liquids_qa/12_deep_water_swell_grayscale.png",
+        "render_ms": 397.57,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.9117,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.453308,
+          "min_luma": 0.113725,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_deep_water_swell"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/12_deep_water_swell.wgsl",
+        "mode": "anim",
+        "png": "/tmp/liquids_qa/12_deep_water_swell_anim.png",
+        "render_ms": 498.18,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 4.6977,
+          "max_luma": 1.0,
+          "mean_luma": 0.456915,
+          "min_luma": 0.103664,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_deep_water_swell"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "12_deep_water_swell",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3752.99,
+      "total": 3864.89,
+      "validate": 8.16
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/12_deep_water_swell.wgsl"
+  },
+  {
+    "collection": "liquids",
+    "glsl": "/home/pi/GitHub/glsl-studies/liquids/lib/13_shore_break.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/13_shore_break.wgsl",
+        "mode": "hero",
+        "png": "/tmp/liquids_qa/13_shore_break_hero.png",
+        "render_ms": 1089.48,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.816,
+          "max_luma": 1.0,
+          "mean_luma": 0.653158,
+          "min_luma": 0.262266,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_shore_break"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/13_shore_break.wgsl",
+        "mode": "macro",
+        "png": "/tmp/liquids_qa/13_shore_break_macro.png",
+        "render_ms": 1565.03,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0017,
+          "max_luma": 1.0,
+          "mean_luma": 0.606373,
+          "min_luma": 0.262266,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_shore_break"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/13_shore_break.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/liquids_qa/13_shore_break_grazing.png",
+        "render_ms": 1078.54,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.816,
+          "max_luma": 1.0,
+          "mean_luma": 0.653158,
+          "min_luma": 0.262266,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_shore_break"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/13_shore_break.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/liquids_qa/13_shore_break_backlit.png",
+        "render_ms": 1112.15,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.816,
+          "max_luma": 1.0,
+          "mean_luma": 0.653158,
+          "min_luma": 0.262266,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_shore_break"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/13_shore_break.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/liquids_qa/13_shore_break_grayscale.png",
+        "render_ms": 981.98,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.4383,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.640166,
+          "min_luma": 0.243137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_shore_break"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/13_shore_break.wgsl",
+        "mode": "anim",
+        "png": "/tmp/liquids_qa/13_shore_break_anim.png",
+        "render_ms": 1138.43,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.794,
+          "max_luma": 1.0,
+          "mean_luma": 0.630278,
+          "min_luma": 0.22322,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_shore_break"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "13_shore_break",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 7539.17,
+      "total": 7628.11,
+      "validate": 15.26
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/13_shore_break.wgsl"
+  },
+  {
+    "collection": "liquids",
+    "glsl": "/home/pi/GitHub/glsl-studies/liquids/lib/14_rain_rings_on_a_pond.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/14_rain_rings_on_a_pond.wgsl",
+        "mode": "hero",
+        "png": "/tmp/liquids_qa/14_rain_rings_on_a_pond_hero.png",
+        "render_ms": 932.42,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.643879,
+          "mean_luma": 0.291561,
+          "min_luma": 0.131696,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_rain_rings_on_a_pond"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/14_rain_rings_on_a_pond.wgsl",
+        "mode": "macro",
+        "png": "/tmp/liquids_qa/14_rain_rings_on_a_pond_macro.png",
+        "render_ms": 848.6,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.504716,
+          "mean_luma": 0.310138,
+          "min_luma": 0.155189,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_rain_rings_on_a_pond"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/14_rain_rings_on_a_pond.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/liquids_qa/14_rain_rings_on_a_pond_grazing.png",
+        "render_ms": 1062.73,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.643879,
+          "mean_luma": 0.291561,
+          "min_luma": 0.131696,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_rain_rings_on_a_pond"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/14_rain_rings_on_a_pond.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/liquids_qa/14_rain_rings_on_a_pond_backlit.png",
+        "render_ms": 1098.25,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.643879,
+          "mean_luma": 0.291561,
+          "min_luma": 0.131696,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_rain_rings_on_a_pond"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/14_rain_rings_on_a_pond.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/liquids_qa/14_rain_rings_on_a_pond_grayscale.png",
+        "render_ms": 653.12,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.639216,
+          "mean_luma": 0.287365,
+          "min_luma": 0.12549,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_rain_rings_on_a_pond"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/14_rain_rings_on_a_pond.wgsl",
+        "mode": "anim",
+        "png": "/tmp/liquids_qa/14_rain_rings_on_a_pond_anim.png",
+        "render_ms": 1152.51,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.571972,
+          "mean_luma": 0.288786,
+          "min_luma": 0.129421,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_rain_rings_on_a_pond"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "14_rain_rings_on_a_pond",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 6414.17,
+      "total": 6491.2,
+      "validate": 5.08
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/14_rain_rings_on_a_pond.wgsl"
+  },
+  {
+    "collection": "liquids",
+    "glsl": "/home/pi/GitHub/glsl-studies/liquids/lib/15_river_riffle_over_cobbles.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/15_river_riffle_over_cobbles.wgsl",
+        "mode": "hero",
+        "png": "/tmp/liquids_qa/15_river_riffle_over_cobbles_hero.png",
+        "render_ms": 1059.58,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.3023,
+          "max_luma": 1.0,
+          "mean_luma": 0.344998,
+          "min_luma": 0.129133,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "15_river_riffle_over_cobbles"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/15_river_riffle_over_cobbles.wgsl",
+        "mode": "macro",
+        "png": "/tmp/liquids_qa/15_river_riffle_over_cobbles_macro.png",
+        "render_ms": 951.69,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.792031,
+          "mean_luma": 0.305032,
+          "min_luma": 0.125212,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "15_river_riffle_over_cobbles"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/15_river_riffle_over_cobbles.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/liquids_qa/15_river_riffle_over_cobbles_grazing.png",
+        "render_ms": 875.01,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.3023,
+          "max_luma": 1.0,
+          "mean_luma": 0.344998,
+          "min_luma": 0.129133,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "15_river_riffle_over_cobbles"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/15_river_riffle_over_cobbles.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/liquids_qa/15_river_riffle_over_cobbles_backlit.png",
+        "render_ms": 895.22,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.3023,
+          "max_luma": 1.0,
+          "mean_luma": 0.344998,
+          "min_luma": 0.129133,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "15_river_riffle_over_cobbles"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/15_river_riffle_over_cobbles.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/liquids_qa/15_river_riffle_over_cobbles_grayscale.png",
+        "render_ms": 705.57,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.1229,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.343528,
+          "min_luma": 0.12549,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "15_river_riffle_over_cobbles"
+      },
+      {
+        "collection": "liquids",
+        "file": "/home/pi/GitHub/glsl-studies/liquids/wgsl/15_river_riffle_over_cobbles.wgsl",
+        "mode": "anim",
+        "png": "/tmp/liquids_qa/15_river_riffle_over_cobbles_anim.png",
+        "render_ms": 910.9,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.4627,
+          "max_luma": 1.0,
+          "mean_luma": 0.347166,
+          "min_luma": 0.122994,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "15_river_riffle_over_cobbles"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "15_river_riffle_over_cobbles",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 6000.57,
+      "total": 6102.3,
+      "validate": 8.26
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/15_river_riffle_over_cobbles.wgsl"
+  }
+]

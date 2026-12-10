@@ -27,7 +27,7 @@ import sys
 import time
 
 from render import MODES, render_wgsl
-from validate import get_device, validate_source
+from validate import request_device, validate_source
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -187,7 +187,6 @@ def main(argv=None):
         glsl_files = glsl_files[: args.limit]
 
     os.makedirs(args.out_dir, exist_ok=True)
-    device = get_device()
 
     records = []
     for glsl_path in glsl_files:
@@ -195,6 +194,11 @@ def main(argv=None):
         wgsl_path = os.path.join(port_dir, stem + ".wgsl")
         if not os.path.exists(wgsl_path):
             wgsl_path = None
+        # One fresh device per study. Reusing a single device across studies
+        # leaked GPU state on V3D and produced wrong per-mode verdicts (every
+        # mode reported the same luma and grayscale was non-neutral). Missing
+        # ports never touch the GPU, so they skip device creation entirely.
+        device = request_device() if wgsl_path is not None else None
         try:
             rec = study_record(
                 collection, glsl_path, wgsl_path, args.out_dir, device, args
@@ -214,6 +218,12 @@ def main(argv=None):
                 "green": False,
                 "timings_ms": {},
             }
+        finally:
+            if device is not None:
+                try:
+                    device.destroy()
+                except Exception:
+                    pass
         records.append(rec)
         records.sort(key=lambda r: r["stem"])
         with open(args.json, "w", encoding="utf-8") as fh:

@@ -1,0 +1,1722 @@
+[
+  {
+    "collection": "minerals",
+    "glsl": "/home/pi/GitHub/glsl-studies/minerals/lib/01_agate_slice_with_bands_growing_inward_from_a_cavity.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/01_agate_slice_with_bands_growing_inward_from_a_cavity.wgsl",
+        "mode": "hero",
+        "png": "/tmp/minerals_qa/01_agate_slice_with_bands_growing_inward_from_a_cavity_hero.png",
+        "render_ms": 2632.47,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.798118,
+          "mean_luma": 0.323439,
+          "min_luma": 0.077793,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_agate_slice_with_bands_growing_inward_from_a_cavity"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/01_agate_slice_with_bands_growing_inward_from_a_cavity.wgsl",
+        "mode": "macro",
+        "png": "/tmp/minerals_qa/01_agate_slice_with_bands_growing_inward_from_a_cavity_macro.png",
+        "render_ms": 960.94,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.800089,
+          "mean_luma": 0.492946,
+          "min_luma": 0.116211,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_agate_slice_with_bands_growing_inward_from_a_cavity"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/01_agate_slice_with_bands_growing_inward_from_a_cavity.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/minerals_qa/01_agate_slice_with_bands_growing_inward_from_a_cavity_grazing.png",
+        "render_ms": 1843.86,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.798118,
+          "mean_luma": 0.323439,
+          "min_luma": 0.077793,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_agate_slice_with_bands_growing_inward_from_a_cavity"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/01_agate_slice_with_bands_growing_inward_from_a_cavity.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/minerals_qa/01_agate_slice_with_bands_growing_inward_from_a_cavity_backlit.png",
+        "render_ms": 1824.07,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.798118,
+          "mean_luma": 0.323439,
+          "min_luma": 0.077793,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_agate_slice_with_bands_growing_inward_from_a_cavity"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/01_agate_slice_with_bands_growing_inward_from_a_cavity.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/minerals_qa/01_agate_slice_with_bands_growing_inward_from_a_cavity_grayscale.png",
+        "render_ms": 1727.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.807843,
+          "mean_luma": 0.328178,
+          "min_luma": 0.082353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_agate_slice_with_bands_growing_inward_from_a_cavity"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/01_agate_slice_with_bands_growing_inward_from_a_cavity.wgsl",
+        "mode": "anim",
+        "png": "/tmp/minerals_qa/01_agate_slice_with_bands_growing_inward_from_a_cavity_anim.png",
+        "render_ms": 1882.44,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.798118,
+          "mean_luma": 0.324363,
+          "min_luma": 0.077793,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_agate_slice_with_bands_growing_inward_from_a_cavity"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "01_agate_slice_with_bands_growing_inward_from_a_cavity",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 12799.2,
+      "total": 12987.14,
+      "validate": 129.31
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/01_agate_slice_with_bands_growing_inward_from_a_cavity.wgsl"
+  },
+  {
+    "collection": "minerals",
+    "glsl": "/home/pi/GitHub/glsl-studies/minerals/lib/02_quartz_points_lining_a_geode.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/02_quartz_points_lining_a_geode.wgsl",
+        "mode": "hero",
+        "png": "/tmp/minerals_qa/02_quartz_points_lining_a_geode_hero.png",
+        "render_ms": 2026.99,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0019,
+          "max_luma": 0.955125,
+          "mean_luma": 0.250365,
+          "min_luma": 0.016254,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_quartz_points_lining_a_geode"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/02_quartz_points_lining_a_geode.wgsl",
+        "mode": "macro",
+        "png": "/tmp/minerals_qa/02_quartz_points_lining_a_geode_macro.png",
+        "render_ms": 4033.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.892107,
+          "mean_luma": 0.198619,
+          "min_luma": 0.015137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_quartz_points_lining_a_geode"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/02_quartz_points_lining_a_geode.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/minerals_qa/02_quartz_points_lining_a_geode_grazing.png",
+        "render_ms": 2018.47,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0019,
+          "max_luma": 0.955125,
+          "mean_luma": 0.250365,
+          "min_luma": 0.016254,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_quartz_points_lining_a_geode"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/02_quartz_points_lining_a_geode.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/minerals_qa/02_quartz_points_lining_a_geode_backlit.png",
+        "render_ms": 2037.74,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0019,
+          "max_luma": 0.955125,
+          "mean_luma": 0.250365,
+          "min_luma": 0.016254,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_quartz_points_lining_a_geode"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/02_quartz_points_lining_a_geode.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/minerals_qa/02_quartz_points_lining_a_geode_grayscale.png",
+        "render_ms": 1875.63,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.256896,
+          "min_luma": 0.023529,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_quartz_points_lining_a_geode"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/02_quartz_points_lining_a_geode.wgsl",
+        "mode": "anim",
+        "png": "/tmp/minerals_qa/02_quartz_points_lining_a_geode_anim.png",
+        "render_ms": 2036.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0021,
+          "max_luma": 0.960734,
+          "mean_luma": 0.250447,
+          "min_luma": 0.016254,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_quartz_points_lining_a_geode"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "02_quartz_points_lining_a_geode",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 14541.94,
+      "total": 14607.95,
+      "validate": 5.53
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/02_quartz_points_lining_a_geode.wgsl"
+  },
+  {
+    "collection": "minerals",
+    "glsl": "/home/pi/GitHub/glsl-studies/minerals/lib/03_splitting_mica_sheets.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/03_splitting_mica_sheets.wgsl",
+        "mode": "hero",
+        "png": "/tmp/minerals_qa/03_splitting_mica_sheets_hero.png",
+        "render_ms": 2682.99,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.870508,
+          "mean_luma": 0.282031,
+          "min_luma": 0.077315,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_splitting_mica_sheets"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/03_splitting_mica_sheets.wgsl",
+        "mode": "macro",
+        "png": "/tmp/minerals_qa/03_splitting_mica_sheets_macro.png",
+        "render_ms": 3906.95,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.735487,
+          "mean_luma": 0.502201,
+          "min_luma": 0.081236,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_splitting_mica_sheets"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/03_splitting_mica_sheets.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/minerals_qa/03_splitting_mica_sheets_grazing.png",
+        "render_ms": 2612.91,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.870508,
+          "mean_luma": 0.282031,
+          "min_luma": 0.077315,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_splitting_mica_sheets"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/03_splitting_mica_sheets.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/minerals_qa/03_splitting_mica_sheets_backlit.png",
+        "render_ms": 2606.97,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.870508,
+          "mean_luma": 0.282031,
+          "min_luma": 0.077315,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_splitting_mica_sheets"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/03_splitting_mica_sheets.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/minerals_qa/03_splitting_mica_sheets_grayscale.png",
+        "render_ms": 2540.04,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.862745,
+          "mean_luma": 0.280294,
+          "min_luma": 0.078431,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_splitting_mica_sheets"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/03_splitting_mica_sheets.wgsl",
+        "mode": "anim",
+        "png": "/tmp/minerals_qa/03_splitting_mica_sheets_anim.png",
+        "render_ms": 2612.96,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.87498,
+          "mean_luma": 0.281676,
+          "min_luma": 0.077315,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_splitting_mica_sheets"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "03_splitting_mica_sheets",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 17471.74,
+      "total": 17535.87,
+      "validate": 4.3
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/03_splitting_mica_sheets.wgsl"
+  },
+  {
+    "collection": "minerals",
+    "glsl": "/home/pi/GitHub/glsl-studies/minerals/lib/04_intergrown_pyrite_cubes.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/04_intergrown_pyrite_cubes.wgsl",
+        "mode": "hero",
+        "png": "/tmp/minerals_qa/04_intergrown_pyrite_cubes_hero.png",
+        "render_ms": 1634.36,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.1213,
+          "max_luma": 0.986126,
+          "mean_luma": 0.273326,
+          "min_luma": 0.051798,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_intergrown_pyrite_cubes"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/04_intergrown_pyrite_cubes.wgsl",
+        "mode": "macro",
+        "png": "/tmp/minerals_qa/04_intergrown_pyrite_cubes_macro.png",
+        "render_ms": 3642.5,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 6.6681,
+          "max_luma": 0.986409,
+          "mean_luma": 0.582243,
+          "min_luma": 0.074762,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_intergrown_pyrite_cubes"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/04_intergrown_pyrite_cubes.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/minerals_qa/04_intergrown_pyrite_cubes_grazing.png",
+        "render_ms": 1631.64,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.1213,
+          "max_luma": 0.986126,
+          "mean_luma": 0.273326,
+          "min_luma": 0.051798,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_intergrown_pyrite_cubes"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/04_intergrown_pyrite_cubes.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/minerals_qa/04_intergrown_pyrite_cubes_backlit.png",
+        "render_ms": 1633.54,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.1213,
+          "max_luma": 0.986126,
+          "mean_luma": 0.273326,
+          "min_luma": 0.051798,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_intergrown_pyrite_cubes"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/04_intergrown_pyrite_cubes.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/minerals_qa/04_intergrown_pyrite_cubes_grayscale.png",
+        "render_ms": 1567.52,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.976471,
+          "mean_luma": 0.27222,
+          "min_luma": 0.05098,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_intergrown_pyrite_cubes"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/04_intergrown_pyrite_cubes.wgsl",
+        "mode": "anim",
+        "png": "/tmp/minerals_qa/04_intergrown_pyrite_cubes_anim.png",
+        "render_ms": 1634.94,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 1.1275,
+          "max_luma": 0.986126,
+          "mean_luma": 0.272568,
+          "min_luma": 0.05572,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_intergrown_pyrite_cubes"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "04_intergrown_pyrite_cubes",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 12259.92,
+      "total": 12328.01,
+      "validate": 5.93
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/04_intergrown_pyrite_cubes.wgsl"
+  },
+  {
+    "collection": "minerals",
+    "glsl": "/home/pi/GitHub/glsl-studies/minerals/lib/05_porous_travertine.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/05_porous_travertine.wgsl",
+        "mode": "hero",
+        "png": "/tmp/minerals_qa/05_porous_travertine_hero.png",
+        "render_ms": 1250.12,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.729733,
+          "mean_luma": 0.384504,
+          "min_luma": 0.115912,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_porous_travertine"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/05_porous_travertine.wgsl",
+        "mode": "macro",
+        "png": "/tmp/minerals_qa/05_porous_travertine_macro.png",
+        "render_ms": 1873.75,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.730016,
+          "mean_luma": 0.498678,
+          "min_luma": 0.112824,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_porous_travertine"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/05_porous_travertine.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/minerals_qa/05_porous_travertine_grazing.png",
+        "render_ms": 1241.06,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.729733,
+          "mean_luma": 0.384504,
+          "min_luma": 0.115912,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_porous_travertine"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/05_porous_travertine.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/minerals_qa/05_porous_travertine_backlit.png",
+        "render_ms": 1241.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.729733,
+          "mean_luma": 0.384504,
+          "min_luma": 0.115912,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_porous_travertine"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/05_porous_travertine.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/minerals_qa/05_porous_travertine_grayscale.png",
+        "render_ms": 989.39,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.729412,
+          "mean_luma": 0.385642,
+          "min_luma": 0.117647,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_porous_travertine"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/05_porous_travertine.wgsl",
+        "mode": "anim",
+        "png": "/tmp/minerals_qa/05_porous_travertine_anim.png",
+        "render_ms": 1282.18,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.729733,
+          "mean_luma": 0.384504,
+          "min_luma": 0.115912,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_porous_travertine"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "05_porous_travertine",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 8382.32,
+      "total": 8445.82,
+      "validate": 4.22
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/05_porous_travertine.wgsl"
+  },
+  {
+    "collection": "minerals",
+    "glsl": "/home/pi/GitHub/glsl-studies/minerals/lib/06_interlocking_granite_grains.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/06_interlocking_granite_grains.wgsl",
+        "mode": "hero",
+        "png": "/tmp/minerals_qa/06_interlocking_granite_grains_hero.png",
+        "render_ms": 1425.52,
+        "stats": {
+          "black_pct": 0.0063,
+          "clip_pct": 0.0,
+          "max_luma": 0.959553,
+          "mean_luma": 0.354993,
+          "min_luma": 0.0,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_interlocking_granite_grains"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/06_interlocking_granite_grains.wgsl",
+        "mode": "macro",
+        "png": "/tmp/minerals_qa/06_interlocking_granite_grains_macro.png",
+        "render_ms": 2552.42,
+        "stats": {
+          "black_pct": 0.0004,
+          "clip_pct": 0.0002,
+          "max_luma": 0.970201,
+          "mean_luma": 0.594409,
+          "min_luma": 0.002805,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_interlocking_granite_grains"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/06_interlocking_granite_grains.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/minerals_qa/06_interlocking_granite_grains_grazing.png",
+        "render_ms": 1435.8,
+        "stats": {
+          "black_pct": 0.0063,
+          "clip_pct": 0.0,
+          "max_luma": 0.959553,
+          "mean_luma": 0.354993,
+          "min_luma": 0.0,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_interlocking_granite_grains"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/06_interlocking_granite_grains.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/minerals_qa/06_interlocking_granite_grains_backlit.png",
+        "render_ms": 1417.53,
+        "stats": {
+          "black_pct": 0.0063,
+          "clip_pct": 0.0,
+          "max_luma": 0.959553,
+          "mean_luma": 0.354993,
+          "min_luma": 0.0,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_interlocking_granite_grains"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/06_interlocking_granite_grains.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/minerals_qa/06_interlocking_granite_grains_grayscale.png",
+        "render_ms": 1404.07,
+        "stats": {
+          "black_pct": 0.0069,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.356987,
+          "min_luma": 0.0,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_interlocking_granite_grains"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/06_interlocking_granite_grains.wgsl",
+        "mode": "anim",
+        "png": "/tmp/minerals_qa/06_interlocking_granite_grains_anim.png",
+        "render_ms": 1421.44,
+        "stats": {
+          "black_pct": 0.0063,
+          "clip_pct": 0.0,
+          "max_luma": 0.959553,
+          "mean_luma": 0.354993,
+          "min_luma": 0.0,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_interlocking_granite_grains"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "06_interlocking_granite_grains",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 10168.79,
+      "total": 10235.53,
+      "validate": 5.49
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/06_interlocking_granite_grains.wgsl"
+  },
+  {
+    "collection": "minerals",
+    "glsl": "/home/pi/GitHub/glsl-studies/minerals/lib/07_garnet_crystals_embedded_in_schist.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": false,
+    "modes": [],
+    "status": "missing",
+    "stem": "07_garnet_crystals_embedded_in_schist",
+    "timings_ms": {
+      "total": 59.98
+    },
+    "validate_error": "",
+    "validate_ok": false,
+    "wgsl": null
+  },
+  {
+    "collection": "minerals",
+    "glsl": "/home/pi/GitHub/glsl-studies/minerals/lib/08_fossil_fragments_in_a_limestone_cut.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/08_fossil_fragments_in_a_limestone_cut.wgsl",
+        "mode": "hero",
+        "png": "/tmp/minerals_qa/08_fossil_fragments_in_a_limestone_cut_hero.png",
+        "render_ms": 1264.31,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.845733,
+          "mean_luma": 0.278467,
+          "min_luma": 0.129679,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_fossil_fragments_in_a_limestone_cut"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/08_fossil_fragments_in_a_limestone_cut.wgsl",
+        "mode": "macro",
+        "png": "/tmp/minerals_qa/08_fossil_fragments_in_a_limestone_cut_macro.png",
+        "render_ms": 1731.37,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.83789,
+          "mean_luma": 0.309628,
+          "min_luma": 0.136972,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_fossil_fragments_in_a_limestone_cut"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/08_fossil_fragments_in_a_limestone_cut.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/minerals_qa/08_fossil_fragments_in_a_limestone_cut_grazing.png",
+        "render_ms": 1140.18,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.845733,
+          "mean_luma": 0.278467,
+          "min_luma": 0.129679,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_fossil_fragments_in_a_limestone_cut"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/08_fossil_fragments_in_a_limestone_cut.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/minerals_qa/08_fossil_fragments_in_a_limestone_cut_backlit.png",
+        "render_ms": 1186.59,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.845733,
+          "mean_luma": 0.278467,
+          "min_luma": 0.129679,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_fossil_fragments_in_a_limestone_cut"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/08_fossil_fragments_in_a_limestone_cut.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/minerals_qa/08_fossil_fragments_in_a_limestone_cut_grayscale.png",
+        "render_ms": 993.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.843137,
+          "mean_luma": 0.278261,
+          "min_luma": 0.129412,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_fossil_fragments_in_a_limestone_cut"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/08_fossil_fragments_in_a_limestone_cut.wgsl",
+        "mode": "anim",
+        "png": "/tmp/minerals_qa/08_fossil_fragments_in_a_limestone_cut_anim.png",
+        "render_ms": 1140.17,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.845733,
+          "mean_luma": 0.278467,
+          "min_luma": 0.129679,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_fossil_fragments_in_a_limestone_cut"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_fossil_fragments_in_a_limestone_cut",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 7990.62,
+      "total": 8097.03,
+      "validate": 4.56
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/08_fossil_fragments_in_a_limestone_cut.wgsl"
+  },
+  {
+    "collection": "minerals",
+    "glsl": "/home/pi/GitHub/glsl-studies/minerals/lib/09_crossed_metal_bands_in_an_etched_meteorite.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/09_crossed_metal_bands_in_an_etched_meteorite.wgsl",
+        "mode": "hero",
+        "png": "/tmp/minerals_qa/09_crossed_metal_bands_in_an_etched_meteorite_hero.png",
+        "render_ms": 2041.47,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.961067,
+          "mean_luma": 0.374155,
+          "min_luma": 0.07506,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_crossed_metal_bands_in_an_etched_meteorite"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/09_crossed_metal_bands_in_an_etched_meteorite.wgsl",
+        "mode": "macro",
+        "png": "/tmp/minerals_qa/09_crossed_metal_bands_in_an_etched_meteorite_macro.png",
+        "render_ms": 901.44,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.842319,
+          "mean_luma": 0.567332,
+          "min_luma": 0.078699,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_crossed_metal_bands_in_an_etched_meteorite"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/09_crossed_metal_bands_in_an_etched_meteorite.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/minerals_qa/09_crossed_metal_bands_in_an_etched_meteorite_grazing.png",
+        "render_ms": 2047.66,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.961067,
+          "mean_luma": 0.374155,
+          "min_luma": 0.07506,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_crossed_metal_bands_in_an_etched_meteorite"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/09_crossed_metal_bands_in_an_etched_meteorite.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/minerals_qa/09_crossed_metal_bands_in_an_etched_meteorite_backlit.png",
+        "render_ms": 2044.66,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.961067,
+          "mean_luma": 0.374155,
+          "min_luma": 0.07506,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_crossed_metal_bands_in_an_etched_meteorite"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/09_crossed_metal_bands_in_an_etched_meteorite.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/minerals_qa/09_crossed_metal_bands_in_an_etched_meteorite_grayscale.png",
+        "render_ms": 1975.2,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.373859,
+          "min_luma": 0.07451,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_crossed_metal_bands_in_an_etched_meteorite"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/09_crossed_metal_bands_in_an_etched_meteorite.wgsl",
+        "mode": "anim",
+        "png": "/tmp/minerals_qa/09_crossed_metal_bands_in_an_etched_meteorite_anim.png",
+        "render_ms": 2045.3,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964155,
+          "mean_luma": 0.37243,
+          "min_luma": 0.07506,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_crossed_metal_bands_in_an_etched_meteorite"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "09_crossed_metal_bands_in_an_etched_meteorite",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 11591.14,
+      "total": 11655.11,
+      "validate": 4.38
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/09_crossed_metal_bands_in_an_etched_meteorite.wgsl"
+  },
+  {
+    "collection": "minerals",
+    "glsl": "/home/pi/GitHub/glsl-studies/minerals/lib/10_branching_manganese_stains.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/10_branching_manganese_stains.wgsl",
+        "mode": "hero",
+        "png": "/tmp/minerals_qa/10_branching_manganese_stains_hero.png",
+        "render_ms": 3383.96,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.914104,
+          "mean_luma": 0.510401,
+          "min_luma": 0.08262,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_branching_manganese_stains"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/10_branching_manganese_stains.wgsl",
+        "mode": "macro",
+        "png": "/tmp/minerals_qa/10_branching_manganese_stains_macro.png",
+        "render_ms": 5916.95,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.914937,
+          "mean_luma": 0.634104,
+          "min_luma": 0.095486,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_branching_manganese_stains"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/10_branching_manganese_stains.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/minerals_qa/10_branching_manganese_stains_grazing.png",
+        "render_ms": 3252.48,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.914104,
+          "mean_luma": 0.510401,
+          "min_luma": 0.08262,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_branching_manganese_stains"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/10_branching_manganese_stains.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/minerals_qa/10_branching_manganese_stains_backlit.png",
+        "render_ms": 3416.94,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.914104,
+          "mean_luma": 0.510401,
+          "min_luma": 0.08262,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_branching_manganese_stains"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/10_branching_manganese_stains.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/minerals_qa/10_branching_manganese_stains_grayscale.png",
+        "render_ms": 3169.03,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.913725,
+          "mean_luma": 0.510555,
+          "min_luma": 0.082353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_branching_manganese_stains"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/10_branching_manganese_stains.wgsl",
+        "mode": "anim",
+        "png": "/tmp/minerals_qa/10_branching_manganese_stains_anim.png",
+        "render_ms": 3319.69,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.914104,
+          "mean_luma": 0.510401,
+          "min_luma": 0.08262,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_branching_manganese_stains"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "10_branching_manganese_stains",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 22988.55,
+      "total": 23055.21,
+      "validate": 4.91
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/10_branching_manganese_stains.wgsl"
+  },
+  {
+    "collection": "minerals",
+    "glsl": "/home/pi/GitHub/glsl-studies/minerals/lib/11_oriented_inclusions_producing_a_star_sapphire.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/11_oriented_inclusions_producing_a_star_sapphire.wgsl",
+        "mode": "hero",
+        "png": "/tmp/minerals_qa/11_oriented_inclusions_producing_a_star_sapphire_hero.png",
+        "render_ms": 869.45,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0467,
+          "max_luma": 1.0,
+          "mean_luma": 0.326469,
+          "min_luma": 0.176203,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_oriented_inclusions_producing_a_star_sapphire"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/11_oriented_inclusions_producing_a_star_sapphire.wgsl",
+        "mode": "macro",
+        "png": "/tmp/minerals_qa/11_oriented_inclusions_producing_a_star_sapphire_macro.png",
+        "render_ms": 1282.56,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.879678,
+          "mean_luma": 0.418761,
+          "min_luma": 0.199811,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_oriented_inclusions_producing_a_star_sapphire"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/11_oriented_inclusions_producing_a_star_sapphire.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/minerals_qa/11_oriented_inclusions_producing_a_star_sapphire_grazing.png",
+        "render_ms": 857.69,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0467,
+          "max_luma": 1.0,
+          "mean_luma": 0.326469,
+          "min_luma": 0.176203,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_oriented_inclusions_producing_a_star_sapphire"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/11_oriented_inclusions_producing_a_star_sapphire.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/minerals_qa/11_oriented_inclusions_producing_a_star_sapphire_backlit.png",
+        "render_ms": 855.16,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0467,
+          "max_luma": 1.0,
+          "mean_luma": 0.326469,
+          "min_luma": 0.176203,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_oriented_inclusions_producing_a_star_sapphire"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/11_oriented_inclusions_producing_a_star_sapphire.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/minerals_qa/11_oriented_inclusions_producing_a_star_sapphire_grayscale.png",
+        "render_ms": 609.55,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0092,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.327304,
+          "min_luma": 0.176471,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_oriented_inclusions_producing_a_star_sapphire"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/11_oriented_inclusions_producing_a_star_sapphire.wgsl",
+        "mode": "anim",
+        "png": "/tmp/minerals_qa/11_oriented_inclusions_producing_a_star_sapphire_anim.png",
+        "render_ms": 861.3,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0454,
+          "max_luma": 0.998333,
+          "mean_luma": 0.326174,
+          "min_luma": 0.176297,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_oriented_inclusions_producing_a_star_sapphire"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "11_oriented_inclusions_producing_a_star_sapphire",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 5858.27,
+      "total": 5926.97,
+      "validate": 4.45
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/11_oriented_inclusions_producing_a_star_sapphire.wgsl"
+  },
+  {
+    "collection": "minerals",
+    "glsl": "/home/pi/GitHub/glsl-studies/minerals/lib/12_quartz_cluster.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/12_quartz_cluster.wgsl",
+        "mode": "hero",
+        "png": "/tmp/minerals_qa/12_quartz_cluster_hero.png",
+        "render_ms": 13830.66,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.938696,
+          "mean_luma": 0.40628,
+          "min_luma": 0.210133,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_quartz_cluster"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/12_quartz_cluster.wgsl",
+        "mode": "macro",
+        "png": "/tmp/minerals_qa/12_quartz_cluster_macro.png",
+        "render_ms": 23951.68,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.912413,
+          "mean_luma": 0.534747,
+          "min_luma": 0.293907,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_quartz_cluster"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/12_quartz_cluster.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/minerals_qa/12_quartz_cluster_grazing.png",
+        "render_ms": 13812.33,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.938696,
+          "mean_luma": 0.40628,
+          "min_luma": 0.210133,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_quartz_cluster"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/12_quartz_cluster.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/minerals_qa/12_quartz_cluster_backlit.png",
+        "render_ms": 13836.53,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.938696,
+          "mean_luma": 0.40628,
+          "min_luma": 0.210133,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_quartz_cluster"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/12_quartz_cluster.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/minerals_qa/12_quartz_cluster_grayscale.png",
+        "render_ms": 13756.92,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.937255,
+          "mean_luma": 0.403886,
+          "min_luma": 0.207843,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_quartz_cluster"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/12_quartz_cluster.wgsl",
+        "mode": "anim",
+        "png": "/tmp/minerals_qa/12_quartz_cluster_anim.png",
+        "render_ms": 13831.8,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.938696,
+          "mean_luma": 0.40628,
+          "min_luma": 0.210133,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_quartz_cluster"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "slow": true,
+    "status": "pass",
+    "stem": "12_quartz_cluster",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 93551.76,
+      "total": 93622.63,
+      "validate": 6.8
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/12_quartz_cluster.wgsl"
+  },
+  {
+    "collection": "minerals",
+    "glsl": "/home/pi/GitHub/glsl-studies/minerals/lib/13_bismuth_hopper_crystal.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/13_bismuth_hopper_crystal.wgsl",
+        "mode": "hero",
+        "png": "/tmp/minerals_qa/13_bismuth_hopper_crystal_hero.png",
+        "render_ms": 5903.23,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.920389,
+          "mean_luma": 0.343104,
+          "min_luma": 0.159392,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_bismuth_hopper_crystal"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/13_bismuth_hopper_crystal.wgsl",
+        "mode": "macro",
+        "png": "/tmp/minerals_qa/13_bismuth_hopper_crystal_macro.png",
+        "render_ms": 2008.76,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.912546,
+          "mean_luma": 0.483879,
+          "min_luma": 0.178618,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_bismuth_hopper_crystal"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/13_bismuth_hopper_crystal.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/minerals_qa/13_bismuth_hopper_crystal_grazing.png",
+        "render_ms": 5901.36,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.920389,
+          "mean_luma": 0.343104,
+          "min_luma": 0.159392,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_bismuth_hopper_crystal"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/13_bismuth_hopper_crystal.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/minerals_qa/13_bismuth_hopper_crystal_backlit.png",
+        "render_ms": 5866.43,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.920389,
+          "mean_luma": 0.343104,
+          "min_luma": 0.159392,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_bismuth_hopper_crystal"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/13_bismuth_hopper_crystal.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/minerals_qa/13_bismuth_hopper_crystal_grayscale.png",
+        "render_ms": 5903.46,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.921569,
+          "mean_luma": 0.343855,
+          "min_luma": 0.168627,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_bismuth_hopper_crystal"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/13_bismuth_hopper_crystal.wgsl",
+        "mode": "anim",
+        "png": "/tmp/minerals_qa/13_bismuth_hopper_crystal_anim.png",
+        "render_ms": 5882.93,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.897379,
+          "mean_luma": 0.342531,
+          "min_luma": 0.159675,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_bismuth_hopper_crystal"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "13_bismuth_hopper_crystal",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 32036.66,
+      "total": 32103.47,
+      "validate": 5.47
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/13_bismuth_hopper_crystal.wgsl"
+  },
+  {
+    "collection": "minerals",
+    "glsl": "/home/pi/GitHub/glsl-studies/minerals/lib/14_labradorite.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/14_labradorite.wgsl",
+        "mode": "hero",
+        "png": "/tmp/minerals_qa/14_labradorite_hero.png",
+        "render_ms": 2040.82,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.699263,
+          "mean_luma": 0.337736,
+          "min_luma": 0.134502,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_labradorite"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/14_labradorite.wgsl",
+        "mode": "macro",
+        "png": "/tmp/minerals_qa/14_labradorite_macro.png",
+        "render_ms": 3239.77,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.708223,
+          "mean_luma": 0.45223,
+          "min_luma": 0.176569,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_labradorite"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/14_labradorite.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/minerals_qa/14_labradorite_grazing.png",
+        "render_ms": 2155.61,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.699263,
+          "mean_luma": 0.337736,
+          "min_luma": 0.134502,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_labradorite"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/14_labradorite.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/minerals_qa/14_labradorite_backlit.png",
+        "render_ms": 2045.89,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.699263,
+          "mean_luma": 0.337736,
+          "min_luma": 0.134502,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_labradorite"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/14_labradorite.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/minerals_qa/14_labradorite_grayscale.png",
+        "render_ms": 1976.6,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.67451,
+          "mean_luma": 0.337777,
+          "min_luma": 0.133333,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_labradorite"
+      },
+      {
+        "collection": "minerals",
+        "file": "/home/pi/GitHub/glsl-studies/minerals/wgsl/14_labradorite.wgsl",
+        "mode": "anim",
+        "png": "/tmp/minerals_qa/14_labradorite_anim.png",
+        "render_ms": 2155.05,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.711027,
+          "mean_luma": 0.337878,
+          "min_luma": 0.138424,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_labradorite"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "14_labradorite",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 14293.78,
+      "total": 14382.95,
+      "validate": 5.82
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/14_labradorite.wgsl"
+  }
+]
