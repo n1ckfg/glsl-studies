@@ -1,4 +1,4 @@
-# WGSL port report: `animal`, `ceramics`, `construction`, `deformation`, `fibres`, `foams`, `fur`, `ice`, `leaves`, `liquids`, `mechanical`, `metals`, `minerals`, `optics`, `plants`, `print`, `skin`, `textiles`, `wear` collections
+# WGSL port report: `animal`, `ceramics`, `construction`, `deformation`, `fibres`, `foams`, `fur`, `ice`, `leaves`, `liquids`, `mechanical`, `metals`, `minerals`, `optics`, `plants`, `print`, `skin`, `textiles`, `vfx_stylized`, `wear` collections
 
 Generated from the batch JSON by `tools/wgsl/make_report.py`.
 The title, collection names, summary rows and study names all come from
@@ -29,15 +29,16 @@ a sanity check, not part of the pass/fail gate.
 | `print` | 11 | 11 | 11 | 11 | 11 |
 | `skin` | 10 | 10 | 10 | 10 | 10 |
 | `textiles` | 15 | 15 | 15 | 15 | 15 |
+| `vfx_stylized` | 10 | 10 | 10 | 10 | 10 |
 | `wear` | 16 | 16 | 16 | 16 | 16 |
 
-`glslangValidator -S frag` passed on 227/227 original GLSL files, so every WGSL result below is compared against a valid GLSL baseline.
+`glslangValidator -S frag` passed on 237/237 original GLSL files, so every WGSL result below is compared against a valid GLSL baseline.
 
 At least one study exceeded the default 60 s per-study budget, so its batch must use `--max-seconds 0` to keep all six modes.
 
 ## Per-study failures
 
-No study failed. All 227 ports validated with naga, rendered all six
+No study failed. All 237 ports validated with naga, rendered all six
 modes without validation/pipeline/runtime errors, and produced strictly
 neutral grayscale pixels in `grayscale` mode.
 
@@ -256,6 +257,16 @@ neutral grayscale pixels in `grayscale` mode.
 | `textiles/13_corduroy` | ok | ok | 6/6 | yes | 4137.41 | 0.0 | 0.1583 | 0.414535 | 0 |
 | `textiles/14_chainmail` | ok | ok | 6/6 | yes | 5432.73 | 0.0 | 0.4617 | 0.336478 | 0 |
 | `textiles/15_sequins` | ok | ok | 6/6 | yes | 5138.61 | 0.0 | 0.2431 | 0.255976 | 0 |
+| `vfx_stylized/01_crimson_oni_blade_cleave` | ok | ok | 6/6 | yes | 2155.45 | 0.0 | 0.0 | 0.234686 | 0 |
+| `vfx_stylized/02_emerald_venom_acid_splash` | ok | ok | 6/6 | yes | 744.13 | 0.0 | 0.0 | 0.273297 | 0 |
+| `vfx_stylized/03_solar_gold_holy_smite_pillar` | ok | ok | 6/6 | yes | 1947.05 | 0.0 | 0.0 | 0.47783 | 0 |
+| `vfx_stylized/04_violet_void_blackhole_pull` | ok | ok | 6/6 | yes | 808.31 | 0.0 | 0.0 | 0.365275 | 0 |
+| `vfx_stylized/05_frost_teal_ice_nova_spikes` | ok | ok | 6/6 | yes | 939.94 | 0.0 | 0.0 | 0.237137 | 0 |
+| `vfx_stylized/06_amber_earth_seismic_fissure` | ok | ok | 6/6 | yes | 1077.54 | 0.0 | 0.0 | 0.321231 | 0 |
+| `vfx_stylized/07_sakura_pink_healing_blossom` | ok | ok | 6/6 | yes | 923.76 | 0.0 | 0.0 | 0.274991 | 0 |
+| `vfx_stylized/08_neon_magenta_plasma_grenade` | ok | ok | 6/6 | yes | 880.5 | 0.0 | 0.0 | 0.425191 | 0 |
+| `vfx_stylized/09_jade_wind_tornado_ribbons` | ok | ok | 6/6 | yes | 792.55 | 0.0 | 0.0 | 0.223097 | 0 |
+| `vfx_stylized/10_indigo_shadow_smoke_decoy` | ok | ok | 6/6 | yes | 1009.5 | 0.0 | 0.0 | 0.495346 | 0 |
 | `wear/01_directional_scuff_scratches` | ok | ok | 6/6 | yes | 7026.23 | 0.0 | 0.0 | 0.382153 | 0 |
 | `wear/02_contact_wear_on_handled_high_spots` | ok | ok | 6/6 | yes | 4078.9 | 0.0 | 0.2208 | 0.149938 | 0 |
 | `wear/03_fretting_marks_around_a_joint` | ok | ok | 6/6 | yes | 3488.48 | 0.0 | 0.0138 | 0.403231 | 0 |
@@ -493,6 +504,16 @@ check the low-frequency appearance and mean luminance as well.
 | `textiles/13_corduroy` | 0.0337 | 0.011% |
 | `textiles/14_chainmail` | 0.1113 | 0.067% |
 | `textiles/15_sequins` | 0.0295 | 0.001% |
+| `vfx_stylized/01_crimson_oni_blade_cleave` | 0.0775 | 0.04% |
+| `vfx_stylized/02_emerald_venom_acid_splash` | 0.0462 | 0.025% |
+| `vfx_stylized/03_solar_gold_holy_smite_pillar` | 0.0479 | 0.002% |
+| `vfx_stylized/04_violet_void_blackhole_pull` | 0.0878 | 0.121% |
+| `vfx_stylized/05_frost_teal_ice_nova_spikes` | 0.1112 | 0.147% |
+| `vfx_stylized/06_amber_earth_seismic_fissure` | 0.2185 | 0.537% |
+| `vfx_stylized/07_sakura_pink_healing_blossom` | 0.1011 | 0.109% |
+| `vfx_stylized/08_neon_magenta_plasma_grenade` | 0.0391 | 0.002% |
+| `vfx_stylized/09_jade_wind_tornado_ribbons` | 0.1144 | 0.151% |
+| `vfx_stylized/10_indigo_shadow_smoke_decoy` | 0.0548 | 0.013% |
 | `wear/01_directional_scuff_scratches` | 2.3681 | 8.048% |
 | `wear/02_contact_wear_on_handled_high_spots` | 0.0077 | 0.003% |
 | `wear/03_fretting_marks_around_a_joint` | 0.1356 | 0.386% |
@@ -1106,6 +1127,32 @@ textiles/14_chainmail: pass glsl_ok=True modes=6/6 total=5432.73ms
 textiles/15_sequins: pass glsl_ok=True modes=6/6 total=5138.61ms
 -- 15 studies, 15 fully green
 
+$ ~/venv/prose-render/bin/python3 tools/wgsl/validate.py vfx_stylized/wgsl/*.wgsl
+PASS vfx_stylized/wgsl/01_crimson_oni_blade_cleave.wgsl
+PASS vfx_stylized/wgsl/02_emerald_venom_acid_splash.wgsl
+PASS vfx_stylized/wgsl/03_solar_gold_holy_smite_pillar.wgsl
+PASS vfx_stylized/wgsl/04_violet_void_blackhole_pull.wgsl
+PASS vfx_stylized/wgsl/05_frost_teal_ice_nova_spikes.wgsl
+PASS vfx_stylized/wgsl/06_amber_earth_seismic_fissure.wgsl
+PASS vfx_stylized/wgsl/07_sakura_pink_healing_blossom.wgsl
+PASS vfx_stylized/wgsl/08_neon_magenta_plasma_grenade.wgsl
+PASS vfx_stylized/wgsl/09_jade_wind_tornado_ribbons.wgsl
+PASS vfx_stylized/wgsl/10_indigo_shadow_smoke_decoy.wgsl
+-- 10 file(s), 0 failed
+
+$ ~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection vfx_stylized --out-dir /tmp/vfx_stylized_qa --json wgsl_results/vfx_stylized.json
+vfx_stylized/01_crimson_oni_blade_cleave: pass glsl_ok=True modes=6/6 total=2155.45ms
+vfx_stylized/02_emerald_venom_acid_splash: pass glsl_ok=True modes=6/6 total=744.13ms
+vfx_stylized/03_solar_gold_holy_smite_pillar: pass glsl_ok=True modes=6/6 total=1947.05ms
+vfx_stylized/04_violet_void_blackhole_pull: pass glsl_ok=True modes=6/6 total=808.31ms
+vfx_stylized/05_frost_teal_ice_nova_spikes: pass glsl_ok=True modes=6/6 total=939.94ms
+vfx_stylized/06_amber_earth_seismic_fissure: pass glsl_ok=True modes=6/6 total=1077.54ms
+vfx_stylized/07_sakura_pink_healing_blossom: pass glsl_ok=True modes=6/6 total=923.76ms
+vfx_stylized/08_neon_magenta_plasma_grenade: pass glsl_ok=True modes=6/6 total=880.5ms
+vfx_stylized/09_jade_wind_tornado_ribbons: pass glsl_ok=True modes=6/6 total=792.55ms
+vfx_stylized/10_indigo_shadow_smoke_decoy: pass glsl_ok=True modes=6/6 total=1009.5ms
+-- 10 studies, 10 fully green
+
 $ ~/venv/prose-render/bin/python3 tools/wgsl/validate.py wear/wgsl/*.wgsl
 PASS wear/wgsl/01_directional_scuff_scratches.wgsl
 PASS wear/wgsl/02_contact_wear_on_handled_high_spots.wgsl
@@ -1168,6 +1215,7 @@ wear/16_water_staining: pass glsl_ok=True modes=6/6 total=4357.79ms
 ~/venv/prose-render/bin/python3 tools/wgsl/validate.py print/wgsl/*.wgsl
 ~/venv/prose-render/bin/python3 tools/wgsl/validate.py skin/wgsl/*.wgsl
 ~/venv/prose-render/bin/python3 tools/wgsl/validate.py textiles/wgsl/*.wgsl
+~/venv/prose-render/bin/python3 tools/wgsl/validate.py vfx_stylized/wgsl/*.wgsl
 ~/venv/prose-render/bin/python3 tools/wgsl/validate.py wear/wgsl/*.wgsl
 
 # Render one study in all six modes at 800x600.
@@ -1211,11 +1259,13 @@ wear/16_water_staining: pass glsl_ok=True modes=6/6 total=4357.79ms
   --out-dir /tmp/skin_qa --json wgsl_results/skin.json
 ~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection textiles \
   --out-dir /tmp/textiles_qa --json wgsl_results/textiles.json --max-seconds 0
+~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection vfx_stylized \
+  --out-dir /tmp/vfx_stylized_qa --json wgsl_results/vfx_stylized.json
 ~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection wear \
   --out-dir /tmp/wear_qa --json wgsl_results/wear.json
 
 # Regenerate this report from the batch JSON.
 ~/venv/prose-render/bin/python3 tools/wgsl/make_report.py \
-  --json wgsl_results/animal.json wgsl_results/ceramics.json wgsl_results/construction.json wgsl_results/deformation.json wgsl_results/fibres.json wgsl_results/foams.json wgsl_results/fur.json wgsl_results/ice.json wgsl_results/leaves.json wgsl_results/liquids.json wgsl_results/mechanical.json wgsl_results/metals.json wgsl_results/minerals.json wgsl_results/optics.json wgsl_results/plants.json wgsl_results/print.json wgsl_results/skin.json wgsl_results/textiles.json wgsl_results/wear.json --out report.md
+  --json wgsl_results/animal.json wgsl_results/ceramics.json wgsl_results/construction.json wgsl_results/deformation.json wgsl_results/fibres.json wgsl_results/foams.json wgsl_results/fur.json wgsl_results/ice.json wgsl_results/leaves.json wgsl_results/liquids.json wgsl_results/mechanical.json wgsl_results/metals.json wgsl_results/minerals.json wgsl_results/optics.json wgsl_results/plants.json wgsl_results/print.json wgsl_results/skin.json wgsl_results/textiles.json wgsl_results/vfx_stylized.json wgsl_results/wear.json --out report.md
 ```
 
