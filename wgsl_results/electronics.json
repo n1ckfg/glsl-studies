@@ -1,0 +1,1412 @@
+[
+  {
+    "collection": "electronics",
+    "glsl": "/root/work/glsl-studies/electronics/lib/01_rgb_oled_pentile_subpixel_matrix.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/01_rgb_oled_pentile_subpixel_matrix.wgsl",
+        "mode": "hero",
+        "png": "/tmp/electronics_qa/01_rgb_oled_pentile_subpixel_matrix_hero.png",
+        "render_ms": 449.85,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.972832,
+          "mean_luma": 0.317048,
+          "min_luma": 0.082353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_rgb_oled_pentile_subpixel_matrix",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/01_rgb_oled_pentile_subpixel_matrix.wgsl",
+        "mode": "macro",
+        "png": "/tmp/electronics_qa/01_rgb_oled_pentile_subpixel_matrix_macro.png",
+        "render_ms": 135.99,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.875543,
+          "mean_luma": 0.237099,
+          "min_luma": 0.082353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_rgb_oled_pentile_subpixel_matrix",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/01_rgb_oled_pentile_subpixel_matrix.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/electronics_qa/01_rgb_oled_pentile_subpixel_matrix_grazing.png",
+        "render_ms": 73.13,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.976471,
+          "mean_luma": 0.275197,
+          "min_luma": 0.082353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_rgb_oled_pentile_subpixel_matrix",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/01_rgb_oled_pentile_subpixel_matrix.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/electronics_qa/01_rgb_oled_pentile_subpixel_matrix_backlit.png",
+        "render_ms": 83.19,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.967526,
+          "mean_luma": 0.494636,
+          "min_luma": 0.082353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_rgb_oled_pentile_subpixel_matrix",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/01_rgb_oled_pentile_subpixel_matrix.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/electronics_qa/01_rgb_oled_pentile_subpixel_matrix_grayscale.png",
+        "render_ms": 39.5,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.976471,
+          "mean_luma": 0.207382,
+          "min_luma": 0.082353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_rgb_oled_pentile_subpixel_matrix",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/01_rgb_oled_pentile_subpixel_matrix.wgsl",
+        "mode": "anim",
+        "png": "/tmp/electronics_qa/01_rgb_oled_pentile_subpixel_matrix_anim.png",
+        "render_ms": 70.03,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.975637,
+          "mean_luma": 0.316576,
+          "min_luma": 0.082353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_rgb_oled_pentile_subpixel_matrix",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.1396,
+      "pct": 0.005
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "01_rgb_oled_pentile_subpixel_matrix",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1754.39,
+      "total": 1828.15,
+      "validate": 46.32
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/electronics/wgsl/01_rgb_oled_pentile_subpixel_matrix.wgsl"
+  },
+  {
+    "collection": "electronics",
+    "glsl": "/root/work/glsl-studies/electronics/lib/02_crt_aperture_grille_phosphor_stripes.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/02_crt_aperture_grille_phosphor_stripes.wgsl",
+        "mode": "hero",
+        "png": "/tmp/electronics_qa/02_crt_aperture_grille_phosphor_stripes_hero.png",
+        "render_ms": 95.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.381991,
+          "min_luma": 0.035294,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_crt_aperture_grille_phosphor_stripes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/02_crt_aperture_grille_phosphor_stripes.wgsl",
+        "mode": "macro",
+        "png": "/tmp/electronics_qa/02_crt_aperture_grille_phosphor_stripes_macro.png",
+        "render_ms": 63.24,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.818413,
+          "mean_luma": 0.500616,
+          "min_luma": 0.33864,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_crt_aperture_grille_phosphor_stripes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/02_crt_aperture_grille_phosphor_stripes.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/electronics_qa/02_crt_aperture_grille_phosphor_stripes_grazing.png",
+        "render_ms": 85.57,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941176,
+          "mean_luma": 0.302997,
+          "min_luma": 0.035294,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_crt_aperture_grille_phosphor_stripes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/02_crt_aperture_grille_phosphor_stripes.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/electronics_qa/02_crt_aperture_grille_phosphor_stripes_backlit.png",
+        "render_ms": 89.42,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.929695,
+          "mean_luma": 0.405322,
+          "min_luma": 0.035294,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_crt_aperture_grille_phosphor_stripes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/02_crt_aperture_grille_phosphor_stripes.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/electronics_qa/02_crt_aperture_grille_phosphor_stripes_grayscale.png",
+        "render_ms": 37.16,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.415871,
+          "min_luma": 0.035294,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_crt_aperture_grille_phosphor_stripes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/02_crt_aperture_grille_phosphor_stripes.wgsl",
+        "mode": "anim",
+        "png": "/tmp/electronics_qa/02_crt_aperture_grille_phosphor_stripes_anim.png",
+        "render_ms": 86.23,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.38199,
+          "min_luma": 0.035294,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_crt_aperture_grille_phosphor_stripes",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.0394,
+      "pct": 0.02
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "02_crt_aperture_grille_phosphor_stripes",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 952.37,
+      "total": 987.14,
+      "validate": 6.15
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/electronics/wgsl/02_crt_aperture_grille_phosphor_stripes.wgsl"
+  },
+  {
+    "collection": "electronics",
+    "glsl": "/root/work/glsl-studies/electronics/lib/03_pcb_solder_mask_and_copper_traces.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/03_pcb_solder_mask_and_copper_traces.wgsl",
+        "mode": "hero",
+        "png": "/tmp/electronics_qa/03_pcb_solder_mask_and_copper_traces_hero.png",
+        "render_ms": 145.07,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.520064,
+          "min_luma": 0.046225,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_pcb_solder_mask_and_copper_traces",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/03_pcb_solder_mask_and_copper_traces.wgsl",
+        "mode": "macro",
+        "png": "/tmp/electronics_qa/03_pcb_solder_mask_and_copper_traces_macro.png",
+        "render_ms": 118.68,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.49213,
+          "min_luma": 0.039499,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_pcb_solder_mask_and_copper_traces",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/03_pcb_solder_mask_and_copper_traces.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/electronics_qa/03_pcb_solder_mask_and_copper_traces_grazing.png",
+        "render_ms": 115.32,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.363617,
+          "min_luma": 0.046508,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_pcb_solder_mask_and_copper_traces",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/03_pcb_solder_mask_and_copper_traces.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/electronics_qa/03_pcb_solder_mask_and_copper_traces_backlit.png",
+        "render_ms": 121.4,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.554382,
+          "min_luma": 0.039499,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_pcb_solder_mask_and_copper_traces",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/03_pcb_solder_mask_and_copper_traces.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/electronics_qa/03_pcb_solder_mask_and_copper_traces_grayscale.png",
+        "render_ms": 80.14,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.530441,
+          "min_luma": 0.043137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_pcb_solder_mask_and_copper_traces",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/03_pcb_solder_mask_and_copper_traces.wgsl",
+        "mode": "anim",
+        "png": "/tmp/electronics_qa/03_pcb_solder_mask_and_copper_traces_anim.png",
+        "render_ms": 135.19,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.519493,
+          "min_luma": 0.046225,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_pcb_solder_mask_and_copper_traces",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.2549,
+      "pct": 0.071
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "03_pcb_solder_mask_and_copper_traces",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1510.9,
+      "total": 1546.84,
+      "validate": 6.04
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/electronics/wgsl/03_pcb_solder_mask_and_copper_traces.wgsl"
+  },
+  {
+    "collection": "electronics",
+    "glsl": "/root/work/glsl-studies/electronics/lib/04_silicon_wafer_die_diffraction.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/04_silicon_wafer_die_diffraction.wgsl",
+        "mode": "hero",
+        "png": "/tmp/electronics_qa/04_silicon_wafer_die_diffraction_hero.png",
+        "render_ms": 108.78,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941176,
+          "mean_luma": 0.388408,
+          "min_luma": 0.058824,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_silicon_wafer_die_diffraction",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/04_silicon_wafer_die_diffraction.wgsl",
+        "mode": "macro",
+        "png": "/tmp/electronics_qa/04_silicon_wafer_die_diffraction_macro.png",
+        "render_ms": 88.09,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941176,
+          "mean_luma": 0.562793,
+          "min_luma": 0.06977,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_silicon_wafer_die_diffraction",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/04_silicon_wafer_die_diffraction.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/electronics_qa/04_silicon_wafer_die_diffraction_grazing.png",
+        "render_ms": 95.48,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941176,
+          "mean_luma": 0.309088,
+          "min_luma": 0.058824,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_silicon_wafer_die_diffraction",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/04_silicon_wafer_die_diffraction.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/electronics_qa/04_silicon_wafer_die_diffraction_backlit.png",
+        "render_ms": 109.27,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941176,
+          "mean_luma": 0.411898,
+          "min_luma": 0.058824,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_silicon_wafer_die_diffraction",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/04_silicon_wafer_die_diffraction.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/electronics_qa/04_silicon_wafer_die_diffraction_grayscale.png",
+        "render_ms": 87.4,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.941176,
+          "mean_luma": 0.359628,
+          "min_luma": 0.058824,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_silicon_wafer_die_diffraction",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/04_silicon_wafer_die_diffraction.wgsl",
+        "mode": "anim",
+        "png": "/tmp/electronics_qa/04_silicon_wafer_die_diffraction_anim.png",
+        "render_ms": 103.89,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941176,
+          "mean_luma": 0.388408,
+          "min_luma": 0.058824,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_silicon_wafer_die_diffraction",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 1.8938,
+      "pct": 5.36
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "04_silicon_wafer_die_diffraction",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 984.42,
+      "total": 1036.08,
+      "validate": 4.46
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/electronics/wgsl/04_silicon_wafer_die_diffraction.wgsl"
+  },
+  {
+    "collection": "electronics",
+    "glsl": "/root/work/glsl-studies/electronics/lib/05_e_ink_microcapsule_stipple.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/05_e_ink_microcapsule_stipple.wgsl",
+        "mode": "hero",
+        "png": "/tmp/electronics_qa/05_e_ink_microcapsule_stipple_hero.png",
+        "render_ms": 115.98,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.944532,
+          "mean_luma": 0.743728,
+          "min_luma": 0.105615,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_e_ink_microcapsule_stipple",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/05_e_ink_microcapsule_stipple.wgsl",
+        "mode": "macro",
+        "png": "/tmp/electronics_qa/05_e_ink_microcapsule_stipple_macro.png",
+        "render_ms": 130.5,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.945649,
+          "mean_luma": 0.839779,
+          "min_luma": 0.368093,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_e_ink_microcapsule_stipple",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/05_e_ink_microcapsule_stipple.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/electronics_qa/05_e_ink_microcapsule_stipple_grazing.png",
+        "render_ms": 92.84,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.831923,
+          "mean_luma": 0.419837,
+          "min_luma": 0.089378,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_e_ink_microcapsule_stipple",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/05_e_ink_microcapsule_stipple.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/electronics_qa/05_e_ink_microcapsule_stipple_backlit.png",
+        "render_ms": 105.2,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.902527,
+          "mean_luma": 0.611416,
+          "min_luma": 0.046508,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_e_ink_microcapsule_stipple",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/05_e_ink_microcapsule_stipple.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/electronics_qa/05_e_ink_microcapsule_stipple_grayscale.png",
+        "render_ms": 77.17,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.941176,
+          "mean_luma": 0.743848,
+          "min_luma": 0.105882,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_e_ink_microcapsule_stipple",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/05_e_ink_microcapsule_stipple.wgsl",
+        "mode": "anim",
+        "png": "/tmp/electronics_qa/05_e_ink_microcapsule_stipple_anim.png",
+        "render_ms": 114.13,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.944532,
+          "mean_luma": 0.743728,
+          "min_luma": 0.105615,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_e_ink_microcapsule_stipple",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.0782,
+      "pct": 0.037
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "05_e_ink_microcapsule_stipple",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1170.98,
+      "total": 1206.81,
+      "validate": 4.62
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/electronics/wgsl/05_e_ink_microcapsule_stipple.wgsl"
+  },
+  {
+    "collection": "electronics",
+    "glsl": "/root/work/glsl-studies/electronics/lib/06_nixie_tube_stacked_cathode_glow.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/06_nixie_tube_stacked_cathode_glow.wgsl",
+        "mode": "hero",
+        "png": "/tmp/electronics_qa/06_nixie_tube_stacked_cathode_glow_hero.png",
+        "render_ms": 239.75,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.313492,
+          "min_luma": 0.074793,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_nixie_tube_stacked_cathode_glow",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/06_nixie_tube_stacked_cathode_glow.wgsl",
+        "mode": "macro",
+        "png": "/tmp/electronics_qa/06_nixie_tube_stacked_cathode_glow_macro.png",
+        "render_ms": 92.79,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.349589,
+          "min_luma": 0.115357,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_nixie_tube_stacked_cathode_glow",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/06_nixie_tube_stacked_cathode_glow.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/electronics_qa/06_nixie_tube_stacked_cathode_glow_grazing.png",
+        "render_ms": 57.95,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.27615,
+          "min_luma": 0.07451,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_nixie_tube_stacked_cathode_glow",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/06_nixie_tube_stacked_cathode_glow.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/electronics_qa/06_nixie_tube_stacked_cathode_glow_backlit.png",
+        "render_ms": 69.91,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.366308,
+          "min_luma": 0.07451,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_nixie_tube_stacked_cathode_glow",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/06_nixie_tube_stacked_cathode_glow.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/electronics_qa/06_nixie_tube_stacked_cathode_glow_grayscale.png",
+        "render_ms": 42.09,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.419129,
+          "min_luma": 0.098039,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_nixie_tube_stacked_cathode_glow",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/06_nixie_tube_stacked_cathode_glow.wgsl",
+        "mode": "anim",
+        "png": "/tmp/electronics_qa/06_nixie_tube_stacked_cathode_glow_anim.png",
+        "render_ms": 59.79,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.313489,
+          "min_luma": 0.06695,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_nixie_tube_stacked_cathode_glow",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.064,
+      "pct": 0.002
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "06_nixie_tube_stacked_cathode_glow",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1467.58,
+      "total": 1502.19,
+      "validate": 4.44
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/electronics/wgsl/06_nixie_tube_stacked_cathode_glow.wgsl"
+  },
+  {
+    "collection": "electronics",
+    "glsl": "/root/work/glsl-studies/electronics/lib/07_monocrystalline_solar_cell_grid.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/07_monocrystalline_solar_cell_grid.wgsl",
+        "mode": "hero",
+        "png": "/tmp/electronics_qa/07_monocrystalline_solar_cell_grid_hero.png",
+        "render_ms": 76.43,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941176,
+          "mean_luma": 0.596082,
+          "min_luma": 0.105631,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_monocrystalline_solar_cell_grid",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/07_monocrystalline_solar_cell_grid.wgsl",
+        "mode": "macro",
+        "png": "/tmp/electronics_qa/07_monocrystalline_solar_cell_grid_macro.png",
+        "render_ms": 84.54,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941176,
+          "mean_luma": 0.461782,
+          "min_luma": 0.117096,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_monocrystalline_solar_cell_grid",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/07_monocrystalline_solar_cell_grid.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/electronics_qa/07_monocrystalline_solar_cell_grid_grazing.png",
+        "render_ms": 72.64,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.933333,
+          "mean_luma": 0.387399,
+          "min_luma": 0.10226,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_monocrystalline_solar_cell_grid",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/07_monocrystalline_solar_cell_grid.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/electronics_qa/07_monocrystalline_solar_cell_grid_backlit.png",
+        "render_ms": 72.62,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.945098,
+          "mean_luma": 0.536376,
+          "min_luma": 0.101426,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_monocrystalline_solar_cell_grid",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/07_monocrystalline_solar_cell_grid.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/electronics_qa/07_monocrystalline_solar_cell_grid_grayscale.png",
+        "render_ms": 48.24,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.941176,
+          "mean_luma": 0.594674,
+          "min_luma": 0.105882,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_monocrystalline_solar_cell_grid",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/07_monocrystalline_solar_cell_grid.wgsl",
+        "mode": "anim",
+        "png": "/tmp/electronics_qa/07_monocrystalline_solar_cell_grid_anim.png",
+        "render_ms": 70.57,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941176,
+          "mean_luma": 0.596082,
+          "min_luma": 0.105631,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_monocrystalline_solar_cell_grid",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.1665,
+      "pct": 0.287
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "07_monocrystalline_solar_cell_grid",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 828.93,
+      "total": 861.25,
+      "validate": 4.54
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/electronics/wgsl/07_monocrystalline_solar_cell_grid.wgsl"
+  },
+  {
+    "collection": "electronics",
+    "glsl": "/root/work/glsl-studies/electronics/lib/08_braided_tinned_copper_shielding.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/08_braided_tinned_copper_shielding.wgsl",
+        "mode": "hero",
+        "png": "/tmp/electronics_qa/08_braided_tinned_copper_shielding_hero.png",
+        "render_ms": 92.77,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.948736,
+          "mean_luma": 0.453488,
+          "min_luma": 0.039499,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_braided_tinned_copper_shielding",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/08_braided_tinned_copper_shielding.wgsl",
+        "mode": "macro",
+        "png": "/tmp/electronics_qa/08_braided_tinned_copper_shielding_macro.png",
+        "render_ms": 116.74,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.94201,
+          "mean_luma": 0.571356,
+          "min_luma": 0.086558,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_braided_tinned_copper_shielding",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/08_braided_tinned_copper_shielding.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/electronics_qa/08_braided_tinned_copper_shielding_grazing.png",
+        "render_ms": 93.18,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.949853,
+          "mean_luma": 0.305447,
+          "min_luma": 0.039499,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_braided_tinned_copper_shielding",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/08_braided_tinned_copper_shielding.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/electronics_qa/08_braided_tinned_copper_shielding_backlit.png",
+        "render_ms": 84.66,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.956863,
+          "mean_luma": 0.584789,
+          "min_luma": 0.027734,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_braided_tinned_copper_shielding",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/08_braided_tinned_copper_shielding.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/electronics_qa/08_braided_tinned_copper_shielding_grayscale.png",
+        "render_ms": 55.67,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.94902,
+          "mean_luma": 0.457584,
+          "min_luma": 0.039216,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_braided_tinned_copper_shielding",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/08_braided_tinned_copper_shielding.wgsl",
+        "mode": "anim",
+        "png": "/tmp/electronics_qa/08_braided_tinned_copper_shielding_anim.png",
+        "render_ms": 95.95,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.948736,
+          "mean_luma": 0.453488,
+          "min_luma": 0.039499,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_braided_tinned_copper_shielding",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.125,
+      "pct": 0.208
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_braided_tinned_copper_shielding",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 939.2,
+      "total": 974.65,
+      "validate": 3.78
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/electronics/wgsl/08_braided_tinned_copper_shielding.wgsl"
+  },
+  {
+    "collection": "electronics",
+    "glsl": "/root/work/glsl-studies/electronics/lib/09_vfd_vacuum_fluorescent_segments.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/09_vfd_vacuum_fluorescent_segments.wgsl",
+        "mode": "hero",
+        "png": "/tmp/electronics_qa/09_vfd_vacuum_fluorescent_segments_hero.png",
+        "render_ms": 108.62,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.847845,
+          "mean_luma": 0.281003,
+          "min_luma": 0.090196,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_vfd_vacuum_fluorescent_segments",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/09_vfd_vacuum_fluorescent_segments.wgsl",
+        "mode": "macro",
+        "png": "/tmp/electronics_qa/09_vfd_vacuum_fluorescent_segments_macro.png",
+        "render_ms": 91.14,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.851484,
+          "mean_luma": 0.354181,
+          "min_luma": 0.147918,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_vfd_vacuum_fluorescent_segments",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/09_vfd_vacuum_fluorescent_segments.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/electronics_qa/09_vfd_vacuum_fluorescent_segments_grazing.png",
+        "render_ms": 93.49,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.925758,
+          "mean_luma": 0.213595,
+          "min_luma": 0.086275,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_vfd_vacuum_fluorescent_segments",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/09_vfd_vacuum_fluorescent_segments.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/electronics_qa/09_vfd_vacuum_fluorescent_segments_backlit.png",
+        "render_ms": 89.09,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.944547,
+          "mean_luma": 0.607043,
+          "min_luma": 0.086275,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_vfd_vacuum_fluorescent_segments",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/09_vfd_vacuum_fluorescent_segments.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/electronics_qa/09_vfd_vacuum_fluorescent_segments_grayscale.png",
+        "render_ms": 60.12,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.807843,
+          "mean_luma": 0.382154,
+          "min_luma": 0.094118,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_vfd_vacuum_fluorescent_segments",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/09_vfd_vacuum_fluorescent_segments.wgsl",
+        "mode": "anim",
+        "png": "/tmp/electronics_qa/09_vfd_vacuum_fluorescent_segments_anim.png",
+        "render_ms": 96.85,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.847845,
+          "mean_luma": 0.281125,
+          "min_luma": 0.090196,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_vfd_vacuum_fluorescent_segments",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.5753,
+      "pct": 0.489
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "09_vfd_vacuum_fluorescent_segments",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 873.18,
+      "total": 906.3,
+      "validate": 4.26
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/electronics/wgsl/09_vfd_vacuum_fluorescent_segments.wgsl"
+  },
+  {
+    "collection": "electronics",
+    "glsl": "/root/work/glsl-studies/electronics/lib/10_fiber_optic_faceplate_bundle.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/10_fiber_optic_faceplate_bundle.wgsl",
+        "mode": "hero",
+        "png": "/tmp/electronics_qa/10_fiber_optic_faceplate_bundle_hero.png",
+        "render_ms": 126.3,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941727,
+          "mean_luma": 0.60793,
+          "min_luma": 0.035577,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_fiber_optic_faceplate_bundle",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/10_fiber_optic_faceplate_bundle.wgsl",
+        "mode": "macro",
+        "png": "/tmp/electronics_qa/10_fiber_optic_faceplate_bundle_macro.png",
+        "render_ms": 117.19,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.896922,
+          "mean_luma": 0.535313,
+          "min_luma": 0.039499,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_fiber_optic_faceplate_bundle",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/10_fiber_optic_faceplate_bundle.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/electronics_qa/10_fiber_optic_faceplate_bundle_grazing.png",
+        "render_ms": 118.44,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.870856,
+          "mean_luma": 0.529708,
+          "min_luma": 0.031656,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_fiber_optic_faceplate_bundle",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/10_fiber_optic_faceplate_bundle.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/electronics_qa/10_fiber_optic_faceplate_bundle_backlit.png",
+        "render_ms": 110.66,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.9325,
+          "mean_luma": 0.662758,
+          "min_luma": 0.035577,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_fiber_optic_faceplate_bundle",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/10_fiber_optic_faceplate_bundle.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/electronics_qa/10_fiber_optic_faceplate_bundle_grayscale.png",
+        "render_ms": 73.14,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.941176,
+          "mean_luma": 0.614591,
+          "min_luma": 0.035294,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_fiber_optic_faceplate_bundle",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "electronics",
+        "file": "/root/work/glsl-studies/electronics/wgsl/10_fiber_optic_faceplate_bundle.wgsl",
+        "mode": "anim",
+        "png": "/tmp/electronics_qa/10_fiber_optic_faceplate_bundle_anim.png",
+        "render_ms": 119.31,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941727,
+          "mean_luma": 0.60793,
+          "min_luma": 0.035577,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_fiber_optic_faceplate_bundle",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.0712,
+      "pct": 0.055
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "10_fiber_optic_faceplate_bundle",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1161.15,
+      "total": 1194.14,
+      "validate": 4.8
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/electronics/wgsl/10_fiber_optic_faceplate_bundle.wgsl"
+  }
+]

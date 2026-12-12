@@ -25,7 +25,7 @@ import numpy as np
 import wgpu
 from PIL import Image
 
-from study_uniforms import load_for_source
+from study_uniforms import UNIFORM_ALIASES, load_for_source
 from validate import get_device, validate_source
 
 # mode name -> (time, light_mode, cam_mode)
@@ -89,9 +89,14 @@ CLIP_LEVEL = 255
 #   144  dilation         f32
 #   148  dew              f32
 #   152  wind_strength    f32
-#   160  wind_dir         vec3f (156-159 pad)
-#   176  total size (16-byte multiple)
-UNIFORM_SIZE = 176
+#   160  wind_dir         vec3f
+#   172  slide            f32 (vec3f occupies 12 bytes, so the next f32 lands
+#                              at 172; bytes 172-175 were tail padding before)
+#   176  reference        i32 (bool as 0/1)
+#   180  tide             f32
+#   184  pad              (implicit to 192: struct align is 16 because of vec3f)
+#   192  total size (16-byte multiple)
+UNIFORM_SIZE = 192
 
 _EXTRA_FIELDS = (
     (32, "cam_pos", "vec3"),
@@ -113,11 +118,21 @@ _EXTRA_FIELDS = (
     (148, "dew", "f32"),
     (152, "wind_strength", "f32"),
     (160, "wind_dir", "vec3"),
+    (172, "slide", "f32"),
+    (176, "reference", "i32"),
+    (180, "tide", "f32"),
 )
 
 _EXTRA_ALIASES = {
     "winddirection": "winddir",
 }
+
+# Fields in the original 32-byte block. The harness owns them: HTML aliases that
+# point here (uView -> cam_mode, uLight -> light_mode, uTime -> time, ...) are
+# documented in study_uniforms.UNIFORM_ALIASES but never override the caller's
+# width/height, mode time and light/camera modes. This keeps the existing
+# behaviour for the five core names.
+_CORE_FIELDS = frozenset({"time", "open", "light_mode", "cam_mode"})
 
 
 def _extra_key(name):
@@ -140,7 +155,14 @@ def _extra_scalar(value):
 
 
 def pack_uniforms(width, height, t, light_mode, cam_mode, extras=None):
-    """Pack the original 32-byte block plus the study-uniform extension."""
+    """Pack the original 32-byte block plus the study-uniform extension.
+
+    ``extras`` maps a study's own HTML uniform names (``uEye``, ``uSlide``, ...)
+    to values. Names resolve directly to a field (``uCamPos``) or through
+    ``study_uniforms.UNIFORM_ALIASES`` (``uEye`` -> ``cam_pos``). Extension
+    fields absent from ``extras`` stay zero; the five core names never override
+    the harness-supplied block.
+    """
     extras = extras or {}
     buf = np.zeros(UNIFORM_SIZE // 4, dtype=np.float32)
     buf[0] = float(width)
@@ -153,9 +175,11 @@ def pack_uniforms(width, height, t, light_mode, cam_mode, extras=None):
 
     values = {}
     for raw_name, value in extras.items():
-        field = _EXTRA_KEYS.get(_extra_key(str(raw_name)))
-        if field is not None:
-            values[field] = value
+        key = _extra_key(str(raw_name))
+        field = _EXTRA_KEYS.get(key) or UNIFORM_ALIASES.get(key)
+        if field is None or field in _CORE_FIELDS:
+            continue
+        values[field] = value
 
     for offset, name, kind in _EXTRA_FIELDS:
         if name not in values:
@@ -167,6 +191,9 @@ def pack_uniforms(width, height, t, light_mode, cam_mode, extras=None):
                 comps = [float(v) for v in value[:3]]
             else:
                 comps = [float(value)] * 3
+            # uWindHeading is a vec2 heading: place it on xz with y = 0.
+            if name == "wind_dir" and len(comps) == 2:
+                comps = [comps[0], 0.0, comps[1]]
             comps.extend([0.0] * (3 - len(comps)))
             buf[word : word + 3] = comps
         elif kind == "i32":

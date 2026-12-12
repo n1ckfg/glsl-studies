@@ -1,0 +1,1372 @@
+[
+  {
+    "collection": "vfx_animated",
+    "glsl": "/root/work/glsl-studies/vfx_animated/lib/01_charge_and_release_energy_nova.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/01_charge_and_release_energy_nova.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_animated_qa/01_charge_and_release_energy_nova_hero.png",
+        "render_ms": 513.29,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.986017,
+          "mean_luma": 0.395052,
+          "min_luma": 0.058866,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_charge_and_release_energy_nova",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/01_charge_and_release_energy_nova.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_animated_qa/01_charge_and_release_energy_nova_macro.png",
+        "render_ms": 143.35,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.9863,
+          "mean_luma": 0.758463,
+          "min_luma": 0.306061,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_charge_and_release_energy_nova",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/01_charge_and_release_energy_nova.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_animated_qa/01_charge_and_release_energy_nova_grazing.png",
+        "render_ms": 134.04,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.975369,
+          "mean_luma": 0.381713,
+          "min_luma": 0.058866,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_charge_and_release_energy_nova",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/01_charge_and_release_energy_nova.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_animated_qa/01_charge_and_release_energy_nova_backlit.png",
+        "render_ms": 141.03,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.983213,
+          "mean_luma": 0.449227,
+          "min_luma": 0.076256,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_charge_and_release_energy_nova",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/01_charge_and_release_energy_nova.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_animated_qa/01_charge_and_release_energy_nova_grayscale.png",
+        "render_ms": 32.77,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.882353,
+          "mean_luma": 0.540704,
+          "min_luma": 0.298039,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_charge_and_release_energy_nova",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/01_charge_and_release_energy_nova.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_animated_qa/01_charge_and_release_energy_nova_anim.png",
+        "render_ms": 121.23,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.91493,
+          "mean_luma": 0.364469,
+          "min_luma": 0.062504,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_charge_and_release_energy_nova",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "01_charge_and_release_energy_nova",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1668.84,
+      "total": 1748.95,
+      "validate": 47.53
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_animated/wgsl/01_charge_and_release_energy_nova.wgsl"
+  },
+  {
+    "collection": "vfx_animated",
+    "glsl": "/root/work/glsl-studies/vfx_animated/lib/02_orbiting_elemental_trinity_rings.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/02_orbiting_elemental_trinity_rings.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_animated_qa/02_orbiting_elemental_trinity_rings_hero.png",
+        "render_ms": 125.29,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.967243,
+          "mean_luma": 0.311265,
+          "min_luma": 0.058005,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_orbiting_elemental_trinity_rings",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/02_orbiting_elemental_trinity_rings.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_animated_qa/02_orbiting_elemental_trinity_rings_macro.png",
+        "render_ms": 117.23,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.975637,
+          "mean_luma": 0.376071,
+          "min_luma": 0.062226,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_orbiting_elemental_trinity_rings",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/02_orbiting_elemental_trinity_rings.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_animated_qa/02_orbiting_elemental_trinity_rings_grazing.png",
+        "render_ms": 112.9,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.951274,
+          "mean_luma": 0.272666,
+          "min_luma": 0.058005,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_orbiting_elemental_trinity_rings",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/02_orbiting_elemental_trinity_rings.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_animated_qa/02_orbiting_elemental_trinity_rings_backlit.png",
+        "render_ms": 119.31,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.958304,
+          "mean_luma": 0.427904,
+          "min_luma": 0.058005,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_orbiting_elemental_trinity_rings",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/02_orbiting_elemental_trinity_rings.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_animated_qa/02_orbiting_elemental_trinity_rings_grayscale.png",
+        "render_ms": 35.61,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.901961,
+          "mean_luma": 0.690766,
+          "min_luma": 0.109804,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_orbiting_elemental_trinity_rings",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/02_orbiting_elemental_trinity_rings.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_animated_qa/02_orbiting_elemental_trinity_rings_anim.png",
+        "render_ms": 116.86,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.9594,
+          "mean_luma": 0.317639,
+          "min_luma": 0.058005,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_orbiting_elemental_trinity_rings",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "02_orbiting_elemental_trinity_rings",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1397.14,
+      "total": 1433.58,
+      "validate": 4.98
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_animated/wgsl/02_orbiting_elemental_trinity_rings.wgsl"
+  },
+  {
+    "collection": "vfx_animated",
+    "glsl": "/root/work/glsl-studies/vfx_animated/lib/03_propagating_flame_wave_corridor.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/03_propagating_flame_wave_corridor.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_animated_qa/03_propagating_flame_wave_corridor_hero.png",
+        "render_ms": 97.36,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.915424,
+          "mean_luma": 0.226559,
+          "min_luma": 0.051814,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_propagating_flame_wave_corridor",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/03_propagating_flame_wave_corridor.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_animated_qa/03_propagating_flame_wave_corridor_macro.png",
+        "render_ms": 72.43,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.906998,
+          "mean_luma": 0.200912,
+          "min_luma": 0.055453,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_propagating_flame_wave_corridor",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/03_propagating_flame_wave_corridor.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_animated_qa/03_propagating_flame_wave_corridor_grazing.png",
+        "render_ms": 91.84,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.862933,
+          "mean_luma": 0.2237,
+          "min_luma": 0.051814,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_propagating_flame_wave_corridor",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/03_propagating_flame_wave_corridor.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_animated_qa/03_propagating_flame_wave_corridor_backlit.png",
+        "render_ms": 90.78,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.927797,
+          "mean_luma": 0.242413,
+          "min_luma": 0.051814,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_propagating_flame_wave_corridor",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/03_propagating_flame_wave_corridor.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_animated_qa/03_propagating_flame_wave_corridor_grayscale.png",
+        "render_ms": 51.3,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.741176,
+          "mean_luma": 0.469488,
+          "min_luma": 0.133333,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_propagating_flame_wave_corridor",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/03_propagating_flame_wave_corridor.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_animated_qa/03_propagating_flame_wave_corridor_anim.png",
+        "render_ms": 77.35,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.916587,
+          "mean_luma": 0.1826,
+          "min_luma": 0.051814,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_propagating_flame_wave_corridor",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "03_propagating_flame_wave_corridor",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3437.16,
+      "total": 3471.05,
+      "validate": 4.79
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_animated/wgsl/03_propagating_flame_wave_corridor.wgsl"
+  },
+  {
+    "collection": "vfx_animated",
+    "glsl": "/root/work/glsl-studies/vfx_animated/lib/04_breathing_nebula_magic_sphere.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/04_breathing_nebula_magic_sphere.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_animated_qa/04_breathing_nebula_magic_sphere_hero.png",
+        "render_ms": 98.41,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.977021,
+          "mean_luma": 0.213456,
+          "min_luma": 0.027467,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_breathing_nebula_magic_sphere",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/04_breathing_nebula_magic_sphere.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_animated_qa/04_breathing_nebula_magic_sphere_macro.png",
+        "render_ms": 150.3,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.961618,
+          "mean_luma": 0.432362,
+          "min_luma": 0.028599,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_breathing_nebula_magic_sphere",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/04_breathing_nebula_magic_sphere.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_animated_qa/04_breathing_nebula_magic_sphere_grazing.png",
+        "render_ms": 89.22,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.977021,
+          "mean_luma": 0.210473,
+          "min_luma": 0.027467,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_breathing_nebula_magic_sphere",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/04_breathing_nebula_magic_sphere.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_animated_qa/04_breathing_nebula_magic_sphere_backlit.png",
+        "render_ms": 88.44,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.977021,
+          "mean_luma": 0.223903,
+          "min_luma": 0.027467,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_breathing_nebula_magic_sphere",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/04_breathing_nebula_magic_sphere.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_animated_qa/04_breathing_nebula_magic_sphere_grayscale.png",
+        "render_ms": 50.66,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.945098,
+          "mean_luma": 0.25552,
+          "min_luma": 0.043137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_breathing_nebula_magic_sphere",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/04_breathing_nebula_magic_sphere.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_animated_qa/04_breathing_nebula_magic_sphere_anim.png",
+        "render_ms": 82.63,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.980109,
+          "mean_luma": 0.177706,
+          "min_luma": 0.027467,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_breathing_nebula_magic_sphere",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "04_breathing_nebula_magic_sphere",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1065.51,
+      "total": 1123.82,
+      "validate": 6.07
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_animated/wgsl/04_breathing_nebula_magic_sphere.wgsl"
+  },
+  {
+    "collection": "vfx_animated",
+    "glsl": "/root/work/glsl-studies/vfx_animated/lib/05_rapid_combo_slash_flurry.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/05_rapid_combo_slash_flurry.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_animated_qa/05_rapid_combo_slash_flurry_hero.png",
+        "render_ms": 113.24,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.958283,
+          "mean_luma": 0.321355,
+          "min_luma": 0.051562,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_rapid_combo_slash_flurry",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/05_rapid_combo_slash_flurry.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_animated_qa/05_rapid_combo_slash_flurry_macro.png",
+        "render_ms": 109.5,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.940893,
+          "mean_luma": 0.444899,
+          "min_luma": 0.05465,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_rapid_combo_slash_flurry",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/05_rapid_combo_slash_flurry.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_animated_qa/05_rapid_combo_slash_flurry_grazing.png",
+        "render_ms": 99.42,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.958283,
+          "mean_luma": 0.316887,
+          "min_luma": 0.055484,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_rapid_combo_slash_flurry",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/05_rapid_combo_slash_flurry.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_animated_qa/05_rapid_combo_slash_flurry_backlit.png",
+        "render_ms": 108.64,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.958283,
+          "mean_luma": 0.375917,
+          "min_luma": 0.055484,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_rapid_combo_slash_flurry",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/05_rapid_combo_slash_flurry.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_animated_qa/05_rapid_combo_slash_flurry_grayscale.png",
+        "render_ms": 46.81,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.85098,
+          "mean_luma": 0.196791,
+          "min_luma": 0.086275,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_rapid_combo_slash_flurry",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/05_rapid_combo_slash_flurry.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_animated_qa/05_rapid_combo_slash_flurry_anim.png",
+        "render_ms": 90.46,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.954325,
+          "mean_luma": 0.289036,
+          "min_luma": 0.051562,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_rapid_combo_slash_flurry",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "05_rapid_combo_slash_flurry",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1434.76,
+      "total": 1468.15,
+      "validate": 4.79
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_animated/wgsl/05_rapid_combo_slash_flurry.wgsl"
+  },
+  {
+    "collection": "vfx_animated",
+    "glsl": "/root/work/glsl-studies/vfx_animated/lib/06_rising_phoenix_wing_flare.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/06_rising_phoenix_wing_flare.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_animated_qa/06_rising_phoenix_wing_flare_hero.png",
+        "render_ms": 270.69,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.976439,
+          "mean_luma": 0.305426,
+          "min_luma": 0.076224,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_rising_phoenix_wing_flare",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/06_rising_phoenix_wing_flare.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_animated_qa/06_rising_phoenix_wing_flare_macro.png",
+        "render_ms": 125.24,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.976722,
+          "mean_luma": 0.48904,
+          "min_luma": 0.087969,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_rising_phoenix_wing_flare",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/06_rising_phoenix_wing_flare.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_animated_qa/06_rising_phoenix_wing_flare_grazing.png",
+        "render_ms": 97.78,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.956816,
+          "mean_luma": 0.281786,
+          "min_luma": 0.078175,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_rising_phoenix_wing_flare",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/06_rising_phoenix_wing_flare.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_animated_qa/06_rising_phoenix_wing_flare_backlit.png",
+        "render_ms": 109.82,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.987936,
+          "mean_luma": 0.403722,
+          "min_luma": 0.081546,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_rising_phoenix_wing_flare",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/06_rising_phoenix_wing_flare.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_animated_qa/06_rising_phoenix_wing_flare_grayscale.png",
+        "render_ms": 52.51,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.886275,
+          "mean_luma": 0.516817,
+          "min_luma": 0.25098,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_rising_phoenix_wing_flare",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/06_rising_phoenix_wing_flare.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_animated_qa/06_rising_phoenix_wing_flare_anim.png",
+        "render_ms": 85.59,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.969147,
+          "mean_luma": 0.270499,
+          "min_luma": 0.076224,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_rising_phoenix_wing_flare",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "06_rising_phoenix_wing_flare",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1316.55,
+      "total": 1351.64,
+      "validate": 5.39
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_animated/wgsl/06_rising_phoenix_wing_flare.wgsl"
+  },
+  {
+    "collection": "vfx_animated",
+    "glsl": "/root/work/glsl-studies/vfx_animated/lib/07_pulsing_emp_electromagnetic_grid.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/07_pulsing_emp_electromagnetic_grid.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_animated_qa/07_pulsing_emp_electromagnetic_grid_hero.png",
+        "render_ms": 118.0,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.001,
+          "max_luma": 0.999166,
+          "mean_luma": 0.369253,
+          "min_luma": 0.049612,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_pulsing_emp_electromagnetic_grid",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/07_pulsing_emp_electromagnetic_grid.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_animated_qa/07_pulsing_emp_electromagnetic_grid_macro.png",
+        "render_ms": 119.38,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.989939,
+          "mean_luma": 0.528454,
+          "min_luma": 0.091736,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_pulsing_emp_electromagnetic_grid",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/07_pulsing_emp_electromagnetic_grid.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_animated_qa/07_pulsing_emp_electromagnetic_grid_grazing.png",
+        "render_ms": 111.72,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.001,
+          "max_luma": 0.999166,
+          "mean_luma": 0.378447,
+          "min_luma": 0.049612,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_pulsing_emp_electromagnetic_grid",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/07_pulsing_emp_electromagnetic_grid.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_animated_qa/07_pulsing_emp_electromagnetic_grid_backlit.png",
+        "render_ms": 104.55,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0013,
+          "max_luma": 0.999166,
+          "mean_luma": 0.43438,
+          "min_luma": 0.049612,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_pulsing_emp_electromagnetic_grid",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/07_pulsing_emp_electromagnetic_grid.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_animated_qa/07_pulsing_emp_electromagnetic_grid_grayscale.png",
+        "render_ms": 85.66,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.980392,
+          "mean_luma": 0.536083,
+          "min_luma": 0.196078,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_pulsing_emp_electromagnetic_grid",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/07_pulsing_emp_electromagnetic_grid.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_animated_qa/07_pulsing_emp_electromagnetic_grid_anim.png",
+        "render_ms": 124.13,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0015,
+          "max_luma": 1.0,
+          "mean_luma": 0.439457,
+          "min_luma": 0.049612,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_pulsing_emp_electromagnetic_grid",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "07_pulsing_emp_electromagnetic_grid",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1053.39,
+      "total": 1085.78,
+      "validate": 5.04
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_animated/wgsl/07_pulsing_emp_electromagnetic_grid.wgsl"
+  },
+  {
+    "collection": "vfx_animated",
+    "glsl": "/root/work/glsl-studies/vfx_animated/lib/08_spiraling_water_dragon_vortex.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/08_spiraling_water_dragon_vortex.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_animated_qa/08_spiraling_water_dragon_vortex_hero.png",
+        "render_ms": 100.4,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.953811,
+          "mean_luma": 0.301503,
+          "min_luma": 0.034476,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_spiraling_water_dragon_vortex",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/08_spiraling_water_dragon_vortex.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_animated_qa/08_spiraling_water_dragon_vortex_macro.png",
+        "render_ms": 84.02,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.96696,
+          "mean_luma": 0.385685,
+          "min_luma": 0.055787,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_spiraling_water_dragon_vortex",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/08_spiraling_water_dragon_vortex.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_animated_qa/08_spiraling_water_dragon_vortex_grazing.png",
+        "render_ms": 85.71,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.972266,
+          "mean_luma": 0.274164,
+          "min_luma": 0.034476,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_spiraling_water_dragon_vortex",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/08_spiraling_water_dragon_vortex.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_animated_qa/08_spiraling_water_dragon_vortex_backlit.png",
+        "render_ms": 92.48,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.966126,
+          "mean_luma": 0.335275,
+          "min_luma": 0.034476,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_spiraling_water_dragon_vortex",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/08_spiraling_water_dragon_vortex.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_animated_qa/08_spiraling_water_dragon_vortex_grayscale.png",
+        "render_ms": 41.67,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.921569,
+          "mean_luma": 0.287303,
+          "min_luma": 0.086275,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_spiraling_water_dragon_vortex",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/08_spiraling_water_dragon_vortex.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_animated_qa/08_spiraling_water_dragon_vortex_anim.png",
+        "render_ms": 93.25,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964155,
+          "mean_luma": 0.315995,
+          "min_luma": 0.034476,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_spiraling_water_dragon_vortex",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_spiraling_water_dragon_vortex",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1343.24,
+      "total": 1378.73,
+      "validate": 5.8
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_animated/wgsl/08_spiraling_water_dragon_vortex.wgsl"
+  },
+  {
+    "collection": "vfx_animated",
+    "glsl": "/root/work/glsl-studies/vfx_animated/lib/09_morphing_liquid_mercury_singularity.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/09_morphing_liquid_mercury_singularity.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_animated_qa/09_morphing_liquid_mercury_singularity_hero.png",
+        "render_ms": 97.8,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.97592,
+          "mean_luma": 0.266675,
+          "min_luma": 0.019891,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_morphing_liquid_mercury_singularity",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/09_morphing_liquid_mercury_singularity.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_animated_qa/09_morphing_liquid_mercury_singularity_macro.png",
+        "render_ms": 102.05,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.968627,
+          "mean_luma": 0.412838,
+          "min_luma": 0.027446,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_morphing_liquid_mercury_singularity",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/09_morphing_liquid_mercury_singularity.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_animated_qa/09_morphing_liquid_mercury_singularity_grazing.png",
+        "render_ms": 64.09,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.984314,
+          "mean_luma": 0.127433,
+          "min_luma": 0.019891,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_morphing_liquid_mercury_singularity",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/09_morphing_liquid_mercury_singularity.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_animated_qa/09_morphing_liquid_mercury_singularity_backlit.png",
+        "render_ms": 102.81,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.968169,
+          "mean_luma": 0.547984,
+          "min_luma": 0.022979,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_morphing_liquid_mercury_singularity",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/09_morphing_liquid_mercury_singularity.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_animated_qa/09_morphing_liquid_mercury_singularity_grayscale.png",
+        "render_ms": 58.99,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.976471,
+          "mean_luma": 0.26735,
+          "min_luma": 0.027451,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_morphing_liquid_mercury_singularity",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/09_morphing_liquid_mercury_singularity.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_animated_qa/09_morphing_liquid_mercury_singularity_anim.png",
+        "render_ms": 88.02,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.978725,
+          "mean_luma": 0.263766,
+          "min_luma": 0.021291,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_morphing_liquid_mercury_singularity",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "09_morphing_liquid_mercury_singularity",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1420.43,
+      "total": 1457.07,
+      "validate": 5.14
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_animated/wgsl/09_morphing_liquid_mercury_singularity.wgsl"
+  },
+  {
+    "collection": "vfx_animated",
+    "glsl": "/root/work/glsl-studies/vfx_animated/lib/10_summoning_circle_ascension_pillar.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/10_summoning_circle_ascension_pillar.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_animated_qa/10_summoning_circle_ascension_pillar_hero.png",
+        "render_ms": 122.44,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.98348,
+          "mean_luma": 0.427481,
+          "min_luma": 0.037831,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_summoning_circle_ascension_pillar",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/10_summoning_circle_ascension_pillar.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_animated_qa/10_summoning_circle_ascension_pillar_macro.png",
+        "render_ms": 122.41,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.978725,
+          "mean_luma": 0.588105,
+          "min_luma": 0.097354,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_summoning_circle_ascension_pillar",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/10_summoning_circle_ascension_pillar.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_animated_qa/10_summoning_circle_ascension_pillar_grazing.png",
+        "render_ms": 113.19,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.972853,
+          "mean_luma": 0.367606,
+          "min_luma": 0.027451,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_summoning_circle_ascension_pillar",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/10_summoning_circle_ascension_pillar.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_animated_qa/10_summoning_circle_ascension_pillar_backlit.png",
+        "render_ms": 112.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.973969,
+          "mean_luma": 0.449867,
+          "min_luma": 0.031089,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_summoning_circle_ascension_pillar",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/10_summoning_circle_ascension_pillar.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_animated_qa/10_summoning_circle_ascension_pillar_grayscale.png",
+        "render_ms": 81.63,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.913725,
+          "mean_luma": 0.595707,
+          "min_luma": 0.243137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_summoning_circle_ascension_pillar",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_animated",
+        "file": "/root/work/glsl-studies/vfx_animated/wgsl/10_summoning_circle_ascension_pillar.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_animated_qa/10_summoning_circle_ascension_pillar_anim.png",
+        "render_ms": 111.9,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.973686,
+          "mean_luma": 0.427052,
+          "min_luma": 0.040636,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_summoning_circle_ascension_pillar",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "10_summoning_circle_ascension_pillar",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1115.51,
+      "total": 1152.65,
+      "validate": 5.43
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_animated/wgsl/10_summoning_circle_ascension_pillar.wgsl"
+  }
+]

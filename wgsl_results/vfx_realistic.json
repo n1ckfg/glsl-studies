@@ -1,0 +1,1372 @@
+[
+  {
+    "collection": "vfx_realistic",
+    "glsl": "/root/work/glsl-studies/vfx_realistic/lib/01_fuel_air_fireball_explosion.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/01_fuel_air_fireball_explosion.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_realistic_qa/01_fuel_air_fireball_explosion_hero.png",
+        "render_ms": 643.9,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.9459,
+          "mean_luma": 0.181455,
+          "min_luma": 0.039499,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_fuel_air_fireball_explosion",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/01_fuel_air_fireball_explosion.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_realistic_qa/01_fuel_air_fireball_explosion_macro.png",
+        "render_ms": 172.73,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.945633,
+          "mean_luma": 0.232192,
+          "min_luma": 0.039499,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_fuel_air_fireball_explosion",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/01_fuel_air_fireball_explosion.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_realistic_qa/01_fuel_air_fireball_explosion_grazing.png",
+        "render_ms": 134.58,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.9459,
+          "mean_luma": 0.21424,
+          "min_luma": 0.039216,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_fuel_air_fireball_explosion",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/01_fuel_air_fireball_explosion.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_realistic_qa/01_fuel_air_fireball_explosion_backlit.png",
+        "render_ms": 127.06,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.9459,
+          "mean_luma": 0.220258,
+          "min_luma": 0.039216,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_fuel_air_fireball_explosion",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/01_fuel_air_fireball_explosion.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_realistic_qa/01_fuel_air_fireball_explosion_grayscale.png",
+        "render_ms": 75.57,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.898039,
+          "mean_luma": 0.416881,
+          "min_luma": 0.094118,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_fuel_air_fireball_explosion",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/01_fuel_air_fireball_explosion.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_realistic_qa/01_fuel_air_fireball_explosion_anim.png",
+        "render_ms": 134.72,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.919493,
+          "mean_luma": 0.182726,
+          "min_luma": 0.039499,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_fuel_air_fireball_explosion",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "01_fuel_air_fireball_explosion",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2065.02,
+      "total": 2160.77,
+      "validate": 61.82
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_realistic/wgsl/01_fuel_air_fireball_explosion.wgsl"
+  },
+  {
+    "collection": "vfx_realistic",
+    "glsl": "/root/work/glsl-studies/vfx_realistic/lib/02_muzzle_flash_supersonic_blast.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/02_muzzle_flash_supersonic_blast.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_realistic_qa/02_muzzle_flash_supersonic_blast_hero.png",
+        "render_ms": 139.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.98822,
+          "mean_luma": 0.363866,
+          "min_luma": 0.047059,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_muzzle_flash_supersonic_blast",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/02_muzzle_flash_supersonic_blast.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_realistic_qa/02_muzzle_flash_supersonic_blast_macro.png",
+        "render_ms": 121.31,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.985132,
+          "mean_luma": 0.484978,
+          "min_luma": 0.04956,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_muzzle_flash_supersonic_blast",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/02_muzzle_flash_supersonic_blast.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_realistic_qa/02_muzzle_flash_supersonic_blast_grazing.png",
+        "render_ms": 126.55,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.98822,
+          "mean_luma": 0.351511,
+          "min_luma": 0.047059,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_muzzle_flash_supersonic_blast",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/02_muzzle_flash_supersonic_blast.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_realistic_qa/02_muzzle_flash_supersonic_blast_backlit.png",
+        "render_ms": 120.47,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.99244,
+          "mean_luma": 0.451267,
+          "min_luma": 0.047059,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_muzzle_flash_supersonic_blast",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/02_muzzle_flash_supersonic_blast.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_realistic_qa/02_muzzle_flash_supersonic_blast_grayscale.png",
+        "render_ms": 56.41,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.980392,
+          "mean_luma": 0.453014,
+          "min_luma": 0.047059,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_muzzle_flash_supersonic_blast",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/02_muzzle_flash_supersonic_blast.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_realistic_qa/02_muzzle_flash_supersonic_blast_anim.png",
+        "render_ms": 115.83,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.984565,
+          "mean_luma": 0.329838,
+          "min_luma": 0.047059,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_muzzle_flash_supersonic_blast",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "02_muzzle_flash_supersonic_blast",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 859.94,
+      "total": 901.99,
+      "validate": 7.29
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_realistic/wgsl/02_muzzle_flash_supersonic_blast.wgsl"
+  },
+  {
+    "collection": "vfx_realistic",
+    "glsl": "/root/work/glsl-studies/vfx_realistic/lib/03_c4_shockwave_condensation_dome.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/03_c4_shockwave_condensation_dome.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_realistic_qa/03_c4_shockwave_condensation_dome_hero.png",
+        "render_ms": 116.23,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.922533,
+          "mean_luma": 0.206929,
+          "min_luma": 0.034193,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_c4_shockwave_condensation_dome",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/03_c4_shockwave_condensation_dome.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_realistic_qa/03_c4_shockwave_condensation_dome_macro.png",
+        "render_ms": 175.37,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.914675,
+          "mean_luma": 0.574828,
+          "min_luma": 0.047075,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_c4_shockwave_condensation_dome",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/03_c4_shockwave_condensation_dome.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_realistic_qa/03_c4_shockwave_condensation_dome_grazing.png",
+        "render_ms": 112.25,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.911739,
+          "mean_luma": 0.234479,
+          "min_luma": 0.035577,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_c4_shockwave_condensation_dome",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/03_c4_shockwave_condensation_dome.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_realistic_qa/03_c4_shockwave_condensation_dome_backlit.png",
+        "render_ms": 128.16,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941743,
+          "mean_luma": 0.444466,
+          "min_luma": 0.031656,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_c4_shockwave_condensation_dome",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/03_c4_shockwave_condensation_dome.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_realistic_qa/03_c4_shockwave_condensation_dome_grayscale.png",
+        "render_ms": 72.59,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.905882,
+          "mean_luma": 0.262007,
+          "min_luma": 0.070588,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_c4_shockwave_condensation_dome",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/03_c4_shockwave_condensation_dome.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_realistic_qa/03_c4_shockwave_condensation_dome_anim.png",
+        "render_ms": 112.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.918313,
+          "mean_luma": 0.225248,
+          "min_luma": 0.034193,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_c4_shockwave_condensation_dome",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "03_c4_shockwave_condensation_dome",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 899.29,
+      "total": 938.28,
+      "validate": 6.63
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_realistic/wgsl/03_c4_shockwave_condensation_dome.wgsl"
+  },
+  {
+    "collection": "vfx_realistic",
+    "glsl": "/root/work/glsl-studies/vfx_realistic/lib/04_napalm_ground_fire_wall.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/04_napalm_ground_fire_wall.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_realistic_qa/04_napalm_ground_fire_wall_hero.png",
+        "render_ms": 143.29,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.945098,
+          "mean_luma": 0.249479,
+          "min_luma": 0.027451,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_napalm_ground_fire_wall",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/04_napalm_ground_fire_wall.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_realistic_qa/04_napalm_ground_fire_wall_macro.png",
+        "render_ms": 198.86,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.884029,
+          "mean_luma": 0.576457,
+          "min_luma": 0.045052,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_napalm_ground_fire_wall",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/04_napalm_ground_fire_wall.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_realistic_qa/04_napalm_ground_fire_wall_grazing.png",
+        "render_ms": 150.44,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.901414,
+          "mean_luma": 0.288452,
+          "min_luma": 0.024363,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_napalm_ground_fire_wall",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/04_napalm_ground_fire_wall.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_realistic_qa/04_napalm_ground_fire_wall_backlit.png",
+        "render_ms": 148.67,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.470626,
+          "min_luma": 0.024646,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_napalm_ground_fire_wall",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/04_napalm_ground_fire_wall.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_realistic_qa/04_napalm_ground_fire_wall_grayscale.png",
+        "render_ms": 95.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.796078,
+          "mean_luma": 0.327904,
+          "min_luma": 0.027451,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_napalm_ground_fire_wall",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/04_napalm_ground_fire_wall.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_realistic_qa/04_napalm_ground_fire_wall_anim.png",
+        "render_ms": 138.26,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.259559,
+          "min_luma": 0.026031,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_napalm_ground_fire_wall",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "04_napalm_ground_fire_wall",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1058.01,
+      "total": 1123.31,
+      "validate": 7.72
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_realistic/wgsl/04_napalm_ground_fire_wall.wgsl"
+  },
+  {
+    "collection": "vfx_realistic",
+    "glsl": "/root/work/glsl-studies/vfx_realistic/lib/05_smoke_grenade_volumetric_plume.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/05_smoke_grenade_volumetric_plume.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_realistic_qa/05_smoke_grenade_volumetric_plume_hero.png",
+        "render_ms": 119.92,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.987103,
+          "mean_luma": 0.260384,
+          "min_luma": 0.015686,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_smoke_grenade_volumetric_plume",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/05_smoke_grenade_volumetric_plume.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_realistic_qa/05_smoke_grenade_volumetric_plume_macro.png",
+        "render_ms": 113.21,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.992157,
+          "mean_luma": 0.177146,
+          "min_luma": 0.015686,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_smoke_grenade_volumetric_plume",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/05_smoke_grenade_volumetric_plume.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_realistic_qa/05_smoke_grenade_volumetric_plume_grazing.png",
+        "render_ms": 107.23,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.988235,
+          "mean_luma": 0.286951,
+          "min_luma": 0.015686,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_smoke_grenade_volumetric_plume",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/05_smoke_grenade_volumetric_plume.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_realistic_qa/05_smoke_grenade_volumetric_plume_backlit.png",
+        "render_ms": 114.53,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.988235,
+          "mean_luma": 0.290494,
+          "min_luma": 0.015686,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_smoke_grenade_volumetric_plume",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/05_smoke_grenade_volumetric_plume.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_realistic_qa/05_smoke_grenade_volumetric_plume_grayscale.png",
+        "render_ms": 98.16,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.988235,
+          "mean_luma": 0.253867,
+          "min_luma": 0.015686,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_smoke_grenade_volumetric_plume",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/05_smoke_grenade_volumetric_plume.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_realistic_qa/05_smoke_grenade_volumetric_plume_anim.png",
+        "render_ms": 109.56,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.987103,
+          "mean_luma": 0.257564,
+          "min_luma": 0.015686,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_smoke_grenade_volumetric_plume",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "05_smoke_grenade_volumetric_plume",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 835.13,
+      "total": 877.16,
+      "validate": 7.65
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_realistic/wgsl/05_smoke_grenade_volumetric_plume.wgsl"
+  },
+  {
+    "collection": "vfx_realistic",
+    "glsl": "/root/work/glsl-studies/vfx_realistic/lib/06_thermite_molten_spark_shower.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/06_thermite_molten_spark_shower.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_realistic_qa/06_thermite_molten_spark_shower_hero.png",
+        "render_ms": 295.92,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.980392,
+          "mean_luma": 0.223071,
+          "min_luma": 0.054902,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_thermite_molten_spark_shower",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/06_thermite_molten_spark_shower.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_realistic_qa/06_thermite_molten_spark_shower_macro.png",
+        "render_ms": 146.53,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.988235,
+          "mean_luma": 0.500374,
+          "min_luma": 0.068334,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_thermite_molten_spark_shower",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/06_thermite_molten_spark_shower.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_realistic_qa/06_thermite_molten_spark_shower_grazing.png",
+        "render_ms": 136.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.980109,
+          "mean_luma": 0.233264,
+          "min_luma": 0.054902,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_thermite_molten_spark_shower",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/06_thermite_molten_spark_shower.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_realistic_qa/06_thermite_molten_spark_shower_backlit.png",
+        "render_ms": 153.53,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.981226,
+          "mean_luma": 0.436282,
+          "min_luma": 0.054902,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_thermite_molten_spark_shower",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/06_thermite_molten_spark_shower.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_realistic_qa/06_thermite_molten_spark_shower_grayscale.png",
+        "render_ms": 94.16,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.980392,
+          "mean_luma": 0.446264,
+          "min_luma": 0.101961,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_thermite_molten_spark_shower",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/06_thermite_molten_spark_shower.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_realistic_qa/06_thermite_molten_spark_shower_anim.png",
+        "render_ms": 130.02,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.982049,
+          "mean_luma": 0.224421,
+          "min_luma": 0.054902,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_thermite_molten_spark_shower",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "06_thermite_molten_spark_shower",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1155.03,
+      "total": 1199.61,
+      "validate": 8.73
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_realistic/wgsl/06_thermite_molten_spark_shower.wgsl"
+  },
+  {
+    "collection": "vfx_realistic",
+    "glsl": "/root/work/glsl-studies/vfx_realistic/lib/07_artillery_dirt_geyser_impact.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/07_artillery_dirt_geyser_impact.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_realistic_qa/07_artillery_dirt_geyser_impact_hero.png",
+        "render_ms": 410.73,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941444,
+          "mean_luma": 0.240781,
+          "min_luma": 0.03778,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_artillery_dirt_geyser_impact",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/07_artillery_dirt_geyser_impact.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_realistic_qa/07_artillery_dirt_geyser_impact_macro.png",
+        "render_ms": 1967.6,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.884524,
+          "mean_luma": 0.365678,
+          "min_luma": 0.051196,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_artillery_dirt_geyser_impact",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/07_artillery_dirt_geyser_impact.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_realistic_qa/07_artillery_dirt_geyser_impact_grazing.png",
+        "render_ms": 1685.42,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.882605,
+          "mean_luma": 0.236755,
+          "min_luma": 0.026031,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_artillery_dirt_geyser_impact",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/07_artillery_dirt_geyser_impact.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_realistic_qa/07_artillery_dirt_geyser_impact_backlit.png",
+        "render_ms": 176.99,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.937239,
+          "mean_luma": 0.422748,
+          "min_luma": 0.036946,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_artillery_dirt_geyser_impact",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/07_artillery_dirt_geyser_impact.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_realistic_qa/07_artillery_dirt_geyser_impact_grayscale.png",
+        "render_ms": 140.94,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.796078,
+          "mean_luma": 0.298918,
+          "min_luma": 0.031373,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_artillery_dirt_geyser_impact",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/07_artillery_dirt_geyser_impact.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_realistic_qa/07_artillery_dirt_geyser_impact_anim.png",
+        "render_ms": 175.93,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.945365,
+          "mean_luma": 0.244138,
+          "min_luma": 0.036946,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_artillery_dirt_geyser_impact",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "07_artillery_dirt_geyser_impact",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 5732.54,
+      "total": 5772.96,
+      "validate": 6.53
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_realistic/wgsl/07_artillery_dirt_geyser_impact.wgsl"
+  },
+  {
+    "collection": "vfx_realistic",
+    "glsl": "/root/work/glsl-studies/vfx_realistic/lib/08_underwater_depth_charge_plume.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/08_underwater_depth_charge_plume.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_realistic_qa/08_underwater_depth_charge_plume_hero.png",
+        "render_ms": 133.85,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.976187,
+          "mean_luma": 0.39761,
+          "min_luma": 0.025516,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_underwater_depth_charge_plume",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/08_underwater_depth_charge_plume.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_realistic_qa/08_underwater_depth_charge_plume_macro.png",
+        "render_ms": 133.96,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.967243,
+          "mean_luma": 0.580973,
+          "min_luma": 0.205105,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_underwater_depth_charge_plume",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/08_underwater_depth_charge_plume.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_realistic_qa/08_underwater_depth_charge_plume_grazing.png",
+        "render_ms": 111.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.971715,
+          "mean_luma": 0.317769,
+          "min_luma": 0.029721,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_underwater_depth_charge_plume",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/08_underwater_depth_charge_plume.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_realistic_qa/08_underwater_depth_charge_plume_backlit.png",
+        "render_ms": 130.47,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.987402,
+          "mean_luma": 0.567599,
+          "min_luma": 0.038115,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_underwater_depth_charge_plume",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/08_underwater_depth_charge_plume.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_realistic_qa/08_underwater_depth_charge_plume_grayscale.png",
+        "render_ms": 83.62,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.280925,
+          "min_luma": 0.05098,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_underwater_depth_charge_plume",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/08_underwater_depth_charge_plume.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_realistic_qa/08_underwater_depth_charge_plume_anim.png",
+        "render_ms": 120.73,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.972533,
+          "mean_luma": 0.376566,
+          "min_luma": 0.025516,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_underwater_depth_charge_plume",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_underwater_depth_charge_plume",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 902.09,
+      "total": 945.75,
+      "validate": 6.72
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_realistic/wgsl/08_underwater_depth_charge_plume.wgsl"
+  },
+  {
+    "collection": "vfx_realistic",
+    "glsl": "/root/work/glsl-studies/vfx_realistic/lib/09_jet_afterburner_mach_diamonds.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/09_jet_afterburner_mach_diamonds.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_realistic_qa/09_jet_afterburner_mach_diamonds_hero.png",
+        "render_ms": 131.66,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.976471,
+          "mean_luma": 0.189518,
+          "min_luma": 0.039216,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_jet_afterburner_mach_diamonds",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/09_jet_afterburner_mach_diamonds.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_realistic_qa/09_jet_afterburner_mach_diamonds_macro.png",
+        "render_ms": 130.55,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.981226,
+          "mean_luma": 0.376682,
+          "min_luma": 0.039216,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_jet_afterburner_mach_diamonds",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/09_jet_afterburner_mach_diamonds.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_realistic_qa/09_jet_afterburner_mach_diamonds_grazing.png",
+        "render_ms": 116.78,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.969445,
+          "mean_luma": 0.184241,
+          "min_luma": 0.039216,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_jet_afterburner_mach_diamonds",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/09_jet_afterburner_mach_diamonds.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_realistic_qa/09_jet_afterburner_mach_diamonds_backlit.png",
+        "render_ms": 138.13,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.92602,
+          "mean_luma": 0.200689,
+          "min_luma": 0.039216,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_jet_afterburner_mach_diamonds",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/09_jet_afterburner_mach_diamonds.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_realistic_qa/09_jet_afterburner_mach_diamonds_grayscale.png",
+        "render_ms": 84.13,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.322223,
+          "min_luma": 0.039216,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_jet_afterburner_mach_diamonds",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/09_jet_afterburner_mach_diamonds.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_realistic_qa/09_jet_afterburner_mach_diamonds_anim.png",
+        "render_ms": 167.21,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.976471,
+          "mean_luma": 0.188799,
+          "min_luma": 0.039216,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_jet_afterburner_mach_diamonds",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "09_jet_afterburner_mach_diamonds",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 971.89,
+      "total": 1020.88,
+      "validate": 7.94
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_realistic/wgsl/09_jet_afterburner_mach_diamonds.wgsl"
+  },
+  {
+    "collection": "vfx_realistic",
+    "glsl": "/root/work/glsl-studies/vfx_realistic/lib/10_phosphorus_airburst_tendrils.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/10_phosphorus_airburst_tendrils.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_realistic_qa/10_phosphorus_airburst_tendrils_hero.png",
+        "render_ms": 217.44,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.992157,
+          "mean_luma": 0.351821,
+          "min_luma": 0.045989,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_phosphorus_airburst_tendrils",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/10_phosphorus_airburst_tendrils.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_realistic_qa/10_phosphorus_airburst_tendrils_macro.png",
+        "render_ms": 227.9,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.992157,
+          "mean_luma": 0.519091,
+          "min_luma": 0.070867,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_phosphorus_airburst_tendrils",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/10_phosphorus_airburst_tendrils.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_realistic_qa/10_phosphorus_airburst_tendrils_grazing.png",
+        "render_ms": 205.99,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.991591,
+          "mean_luma": 0.334123,
+          "min_luma": 0.041733,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_phosphorus_airburst_tendrils",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/10_phosphorus_airburst_tendrils.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_realistic_qa/10_phosphorus_airburst_tendrils_backlit.png",
+        "render_ms": 214.21,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.991874,
+          "mean_luma": 0.446387,
+          "min_luma": 0.061057,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_phosphorus_airburst_tendrils",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/10_phosphorus_airburst_tendrils.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_realistic_qa/10_phosphorus_airburst_tendrils_grayscale.png",
+        "render_ms": 112.48,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.882353,
+          "mean_luma": 0.275945,
+          "min_luma": 0.086275,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_phosphorus_airburst_tendrils",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_realistic",
+        "file": "/root/work/glsl-studies/vfx_realistic/wgsl/10_phosphorus_airburst_tendrils.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_realistic_qa/10_phosphorus_airburst_tendrils_anim.png",
+        "render_ms": 195.88,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.992157,
+          "mean_luma": 0.352811,
+          "min_luma": 0.039247,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_phosphorus_airburst_tendrils",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "10_phosphorus_airburst_tendrils",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1397.05,
+      "total": 1440.38,
+      "validate": 6.77
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_realistic/wgsl/10_phosphorus_airburst_tendrils.wgsl"
+  }
+]

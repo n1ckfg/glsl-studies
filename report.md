@@ -1,4 +1,4 @@
-# WGSL port report: `animal`, `ceramics`, `construction`, `deformation`, `fibres`, `foams`, `fur`, `ice`, `leaves`, `liquids`, `mechanical`, `metals`, `minerals`, `optics`, `plants`, `print`, `skin`, `textiles`, `vfx_stylized`, `wear` collections
+# WGSL port report: `animal`, `ceramics`, `construction`, `deformation`, `electronics`, `fibres`, `foams`, `food`, `fungi_marine`, `fur`, `granular`, `ice`, `leaves`, `liquids`, `mechanical`, `metals`, `minerals`, `optics`, `plants`, `print`, `skin`, `terrain`, `textiles`, `thermal`, `urban`, `vfx_animated`, `vfx_palette`, `vfx_realistic`, `vfx_stylized`, `wear` collections
 
 Generated from the batch JSON by `tools/wgsl/make_report.py`.
 The title, collection names, summary rows and study names all come from
@@ -15,9 +15,13 @@ a sanity check, not part of the pass/fail gate.
 | `ceramics` | 10 | 10 | 10 | 10 | 10 |
 | `construction` | 15 | 15 | 15 | 15 | 15 |
 | `deformation` | 10 | 10 | 10 | 10 | 10 |
+| `electronics` | 10 | 10 | 10 | 10 | 10 |
 | `fibres` | 10 | 10 | 10 | 10 | 10 |
 | `foams` | 10 | 10 | 10 | 10 | 10 |
+| `food` | 10 | 10 | 10 | 10 | 10 |
+| `fungi_marine` | 10 | 10 | 10 | 10 | 10 |
 | `fur` | 10 | 10 | 10 | 10 | 10 |
+| `granular` | 10 | 10 | 10 | 10 | 10 |
 | `ice` | 11 | 11 | 11 | 11 | 11 |
 | `leaves` | 10 | 10 | 10 | 10 | 10 |
 | `liquids` | 15 | 15 | 15 | 15 | 15 |
@@ -28,17 +32,23 @@ a sanity check, not part of the pass/fail gate.
 | `plants` | 15 | 15 | 15 | 15 | 15 |
 | `print` | 11 | 11 | 11 | 11 | 11 |
 | `skin` | 10 | 10 | 10 | 10 | 10 |
+| `terrain` | 30 | 30 | 30 | 30 | 30 |
 | `textiles` | 15 | 15 | 15 | 15 | 15 |
+| `thermal` | 10 | 10 | 10 | 10 | 10 |
+| `urban` | 10 | 10 | 10 | 10 | 10 |
+| `vfx_animated` | 10 | 10 | 10 | 10 | 10 |
+| `vfx_palette` | 10 | 10 | 10 | 10 | 10 |
+| `vfx_realistic` | 10 | 10 | 10 | 10 | 10 |
 | `vfx_stylized` | 10 | 10 | 10 | 10 | 10 |
 | `wear` | 16 | 16 | 16 | 16 | 16 |
 
-`glslangValidator -S frag` passed on 237/237 original GLSL files, so every WGSL result below is compared against a valid GLSL baseline.
+`glslangValidator -S frag` passed on 357/357 original GLSL files, so every WGSL result below is compared against a valid GLSL baseline.
 
 At least one study exceeded the default 60 s per-study budget, so its batch must use `--max-seconds 0` to keep all six modes.
 
 ## Per-study failures
 
-No study failed. All 237 ports validated with naga, rendered all six
+No study failed. All 357 ports validated with naga, rendered all six
 modes without validation/pipeline/runtime errors, and produced strictly
 neutral grayscale pixels in `grayscale` mode.
 
@@ -94,6 +104,16 @@ neutral grayscale pixels in `grayscale` mode.
 | `deformation/08_torsion_bar_shear_wrinkles` | ok | ok | 6/6 | yes | 19416.42 | 0.0 | 0.0 | 0.503983 | 0 |
 | `deformation/09_hertzian_indentation_rim_pileup` | ok | ok | 6/6 | yes | 3153.4 | 0.0 | 0.0 | 0.437174 | 0 |
 | `deformation/10_miura_ori_origami_tessellation` | ok | ok | 6/6 | yes | 10996.55 | 0.0 | 0.0 | 0.581358 | 0 |
+| `electronics/01_rgb_oled_pentile_subpixel_matrix` | ok | ok | 6/6 | yes | 1828.15 | 0.0 | 0.0 | 0.317048 | 0 |
+| `electronics/02_crt_aperture_grille_phosphor_stripes` | ok | ok | 6/6 | yes | 987.14 | 0.0 | 0.0 | 0.381991 | 0 |
+| `electronics/03_pcb_solder_mask_and_copper_traces` | ok | ok | 6/6 | yes | 1546.84 | 0.0 | 0.0 | 0.520064 | 0 |
+| `electronics/04_silicon_wafer_die_diffraction` | ok | ok | 6/6 | yes | 1036.08 | 0.0 | 0.0 | 0.388408 | 0 |
+| `electronics/05_e_ink_microcapsule_stipple` | ok | ok | 6/6 | yes | 1206.81 | 0.0 | 0.0 | 0.743728 | 0 |
+| `electronics/06_nixie_tube_stacked_cathode_glow` | ok | ok | 6/6 | yes | 1502.19 | 0.0 | 0.0 | 0.313492 | 0 |
+| `electronics/07_monocrystalline_solar_cell_grid` | ok | ok | 6/6 | yes | 861.25 | 0.0 | 0.0 | 0.596082 | 0 |
+| `electronics/08_braided_tinned_copper_shielding` | ok | ok | 6/6 | yes | 974.65 | 0.0 | 0.0 | 0.453488 | 0 |
+| `electronics/09_vfd_vacuum_fluorescent_segments` | ok | ok | 6/6 | yes | 906.3 | 0.0 | 0.0 | 0.281003 | 0 |
+| `electronics/10_fiber_optic_faceplate_bundle` | ok | ok | 6/6 | yes | 1194.14 | 0.0 | 0.0 | 0.60793 | 0 |
 | `fibres/01_milkweed_seed` | ok | ok | 6/6 | yes | 90774.88 | 0.0 | 0.0 | 0.172515 | 0 |
 | `fibres/02_spider_web_dew` | ok | ok | 6/6 | yes | 8310.89 | 0.0 | 0.001 | 0.234011 | 0 |
 | `fibres/03_silk_membrane` | ok | ok | 6/6 | yes | 42058.11 | 0.0 | 0.0 | 0.311811 | 0 |
@@ -114,6 +134,26 @@ neutral grayscale pixels in `grayscale` mode.
 | `foams/08_oil_in_water_emulsion_droplets` | ok | ok | 6/6 | yes | 5471.24 | 0.0 | 0.0 | 0.486041 | 0 |
 | `foams/09_acoustic_wedge_micro_foam` | ok | ok | 6/6 | yes | 5874.75 | 0.0 | 0.0 | 0.599628 | 0 |
 | `foams/10_cappuccino_microfoam_drainage` | ok | ok | 6/6 | yes | 2759.19 | 0.0 | 0.0 | 0.533281 | 0 |
+| `food/01_sourdough_open_crumb_alveoli` | ok | ok | 6/6 | yes | 2272.33 | 0.0 | 0.0 | 0.53646 | 0 |
+| `food/02_laminated_croissant_pastry_layers` | ok | ok | 6/6 | yes | 927.64 | 0.0 | 0.0 | 0.406567 | 0 |
+| `food/03_marbled_beef_muscle_and_fat` | ok | ok | 6/6 | yes | 1239.13 | 0.0 | 0.0 | 0.48642 | 0 |
+| `food/04_tempered_chocolate_snap_fracture` | ok | ok | 6/6 | yes | 1016.56 | 0.0 | 0.0 | 0.492994 | 0 |
+| `food/05_bubbling_broiled_cheese_crust` | ok | ok | 6/6 | yes | 1168.34 | 0.0 | 0.0 | 0.435794 | 0 |
+| `food/06_espresso_crema_and_latte_art` | ok | ok | 6/6 | yes | 1201.71 | 0.0 | 0.2258 | 0.674488 | 0 |
+| `food/07_caramelized_creme_brulee_crack` | ok | ok | 6/6 | yes | 1387.59 | 0.0 | 0.0 | 0.632009 | 0 |
+| `food/08_whipped_meringue_ribbon_peaks` | ok | ok | 6/6 | yes | 1055.26 | 0.0 | 0.0 | 0.495588 | 0 |
+| `food/09_crystallized_rock_candy_stick` | ok | ok | 6/6 | yes | 1010.42 | 0.0 | 0.0 | 0.744553 | 0 |
+| `food/10_deep_fried_blistered_batter` | ok | ok | 6/6 | yes | 1236.02 | 0.0 | 0.0 | 0.521721 | 0 |
+| `fungi_marine/01_morel_mushroom_honeycomb_cap` | ok | ok | 6/6 | yes | 1775.88 | 0.0 | 0.0 | 0.729386 | 0 |
+| `fungi_marine/02_turkey_tail_bracket_fungi` | ok | ok | 6/6 | yes | 3432.76 | 0.0 | 0.0 | 0.598367 | 0 |
+| `fungi_marine/03_physarum_slime_mold_vein_network` | ok | ok | 6/6 | yes | 3079.98 | 0.0 | 0.0 | 0.588219 | 0 |
+| `fungi_marine/04_sphagnum_moss_star_carpet` | ok | ok | 6/6 | yes | 1725.66 | 0.0 | 0.0 | 0.670837 | 0 |
+| `fungi_marine/05_acorn_barnacle_cluster` | ok | ok | 6/6 | yes | 66403.72 | 0.0 | 0.0 | 0.577274 | 0 |
+| `fungi_marine/06_translucent_moon_jellyfish_bell` | ok | ok | 6/6 | yes | 1347.91 | 0.0 | 0.0 | 0.271335 | 0 |
+| `fungi_marine/07_sea_anemone_tentacle_crown` | ok | ok | 6/6 | yes | 2518.89 | 0.0 | 0.0 | 0.483651 | 0 |
+| `fungi_marine/08_bath_sponge_oscula_canals` | ok | ok | 6/6 | yes | 2914.52 | 0.0 | 0.0 | 0.687541 | 0 |
+| `fungi_marine/09_iridescent_wet_algal_biofilm` | ok | ok | 6/6 | yes | 6491.2 | 0.0 | 0.0 | 0.35205 | 0 |
+| `fungi_marine/10_bioluminescent_mycelial_rhizomorphs` | ok | ok | 6/6 | yes | 4985.91 | 0.0 | 0.0 | 0.372713 | 0 |
 | `fur/01_zebra_flank` | ok | ok | 6/6 | yes | 41754.53 | 0.0 | 0.0 | 0.510819 | 0 |
 | `fur/02_rex_rabbit_flank` | ok | ok | 6/6 | yes | 71685.59 | 0.0 | 0.0 | 0.510566 | 0 |
 | `fur/03_merino_sheep_fleece` | ok | ok | 6/6 | yes | 1523.79 | 0.0 | 0.0 | 0.616049 | 0 |
@@ -124,6 +164,16 @@ neutral grayscale pixels in `grayscale` mode.
 | `fur/08_sea_otter_coat` | ok | ok | 6/6 | yes | 37627.67 | 0.0 | 0.0 | 0.335894 | 0 |
 | `fur/09_polar_bear_coat` | ok | ok | 6/6 | yes | 255827.96 | 0.0 | 0.0 | 0.568969 | 0 |
 | `fur/10_porcupine_quills_fur` | ok | ok | 6/6 | yes | 1362.83 | 0.0 | 0.0 | 0.414403 | 0 |
+| `granular/01_dry_sand_avalanche_and_repose` | ok | ok | 6/6 | yes | 1793.98 | 0.0 | 0.0 | 0.640404 | 0 |
+| `granular/02_wet_to_dry_sand_capillary_fringe` | ok | ok | 6/6 | yes | 796.5 | 0.0 | 0.0 | 0.724327 | 0 |
+| `granular/03_sorted_shingle_and_pebble_bed` | ok | ok | 6/6 | yes | 871.02 | 0.0 | 0.0 | 0.52251 | 0 |
+| `granular/04_impact_crater_in_flour_powder` | ok | ok | 6/6 | yes | 7500.47 | 0.0 | 0.0 | 0.678122 | 0 |
+| `granular/05_soil_horizon_profile_cutaway` | ok | ok | 6/6 | yes | 838.38 | 0.0 | 0.0 | 0.540578 | 0 |
+| `granular/06_glowing_ash_and_charcoal_bed` | ok | ok | 6/6 | yes | 1094.63 | 0.0 | 0.0 | 0.641168 | 0 |
+| `granular/07_coarse_sea_salt_hopper_flakes` | ok | ok | 6/6 | yes | 832.81 | 0.0 | 0.0 | 0.322525 | 0 |
+| `granular/08_roasted_coffee_grounds_heap` | ok | ok | 6/6 | yes | 686.9 | 0.0 | 0.0 | 0.588592 | 0 |
+| `granular/09_wind_sorted_ripple_crests` | ok | ok | 6/6 | yes | 842.05 | 0.0 | 0.0 | 0.554626 | 0 |
+| `granular/10_crumbling_dried_clay_clods` | ok | ok | 6/6 | yes | 908.0 | 0.0 | 0.0 | 0.679286 | 0 |
 | `ice/01_ribbed_icicle_growth` | ok | ok | 6/6 | yes | 6156.76 | 0.0 | 0.8085 | 0.479186 | 0 |
 | `ice/02_windward_rime_accretion` | ok | ok | 6/6 | yes | 7142.12 | 0.0 | 0.0 | 0.572755 | 0 |
 | `ice/03_clear_glaze_around_a_wire` | ok | ok | 6/6 | yes | 2790.53 | 0.0 | 0.2223 | 0.444086 | 0 |
@@ -242,6 +292,36 @@ neutral grayscale pixels in `grayscale` mode.
 | `skin/08_wet_sweat_beads_on_skin` | ok | ok | 6/6 | yes | 8276.04 | 0.0 | 0.0 | 0.484888 | 0 |
 | `skin/09_healed_scar_and_callus_transition` | ok | ok | 6/6 | yes | 7356.88 | 0.0 | 0.0 | 0.476309 | 0 |
 | `skin/10_lip_vermilion_border_and_fissures` | ok | ok | 6/6 | yes | 4067.24 | 0.0 | 0.0 | 0.458115 | 0 |
+| `terrain/01_glacial_trough` | ok | ok | 6/6 | yes | 1267.74 | 0.0 | 0.0 | 0.347283 | 0 |
+| `terrain/02_dune_sea` | ok | ok | 6/6 | yes | 1315.76 | 0.0 | 0.0 | 0.529705 | 0 |
+| `terrain/03_bedded_canyon` | ok | ok | 6/6 | yes | 1237.45 | 0.0 | 0.0 | 0.424954 | 0 |
+| `terrain/04_clay_badlands` | ok | ok | 6/6 | yes | 1828.8 | 0.0 | 0.0 | 0.598852 | 0 |
+| `terrain/05_basalt_headland` | ok | ok | 6/6 | yes | 1144.16 | 0.0 | 0.0 | 0.498111 | 0 |
+| `terrain/06_tower_karst` | ok | ok | 6/6 | yes | 2092.14 | 0.0 | 0.0 | 0.406658 | 0 |
+| `terrain/07_braided_outwash` | ok | ok | 6/6 | yes | 1383.83 | 0.0 | 0.0 | 0.426117 | 0 |
+| `terrain/08_tidal_marsh` | ok | ok | 6/6 | yes | 1395.32 | 0.0 | 0.0 | 0.412124 | 0 |
+| `terrain/09_granite_tarn` | ok | ok | 6/6 | yes | 1697.54 | 0.0 | 0.0 | 0.458718 | 0 |
+| `terrain/10_polygon_tundra` | ok | ok | 6/6 | yes | 1499.5 | 0.0 | 0.0 | 0.455493 | 0 |
+| `terrain/11_impact_crater` | ok | ok | 6/6 | yes | 2143.48 | 0.0 | 0.0 | 0.564479 | 0 |
+| `terrain/12_folded_hogbacks` | ok | ok | 6/6 | yes | 2050.29 | 0.0 | 0.0 | 0.583036 | 0 |
+| `terrain/13_scoria_breach` | ok | ok | 6/6 | yes | 1656.12 | 0.0 | 0.0 | 0.451247 | 0 |
+| `terrain/14_reef_pass` | ok | ok | 6/6 | yes | 2436.08 | 0.0 | 0.0 | 0.58076 | 0 |
+| `terrain/15_evaporite_salar` | ok | ok | 6/6 | yes | 2372.91 | 0.0 | 0.0 | 0.655053 | 0 |
+| `terrain/16_yardang_corridor` | ok | ok | 6/6 | yes | 1927.8 | 0.0 | 0.0 | 0.549595 | 0 |
+| `terrain/17_sinter_steps` | ok | ok | 6/6 | yes | 1920.42 | 0.0 | 0.0 | 0.689061 | 0 |
+| `terrain/18_sulfide_vents` | ok | ok | 6/6 | yes | 1597.22 | 0.0 | 0.0 | 0.133158 | 0 |
+| `terrain/19_rift_front` | ok | ok | 6/6 | yes | 1807.04 | 0.0 | 0.0 | 0.585576 | 0 |
+| `terrain/20_avalanche_runout` | ok | ok | 6/6 | yes | 2724.43 | 0.0 | 0.0 | 0.553962 | 0 |
+| `terrain/21_chalk_coombes` | ok | ok | 6/6 | yes | 2527.38 | 0.0 | 0.0 | 0.561976 | 0 |
+| `terrain/22_prairie_potholes` | ok | ok | 6/6 | yes | 1802.99 | 0.0 | 0.0 | 0.554491 | 0 |
+| `terrain/23_redwood_ravine` | ok | ok | 6/6 | yes | 18238.23 | 0.0 | 0.0 | 0.291412 | 0 |
+| `terrain/24_tepui_cloud_forest` | ok | ok | 6/6 | yes | 10829.02 | 0.0 | 0.0 | 0.542081 | 0 |
+| `terrain/25_lateritic_savanna` | ok | ok | 6/6 | yes | 5262.58 | 0.0 | 0.0 | 0.550266 | 0 |
+| `terrain/26_autumn_drumlins` | ok | ok | 6/6 | yes | 10359.66 | 0.0 | 0.0 | 0.363581 | 0 |
+| `terrain/27_birch_peat_upland` | ok | ok | 6/6 | yes | 44943.17 | 0.0 | 0.0 | 0.491008 | 0 |
+| `terrain/28_corniced_ridge` | ok | ok | 6/6 | yes | 3975.67 | 0.0 | 0.0 | 0.523272 | 0 |
+| `terrain/29_spruce_ice_lake` | ok | ok | 6/6 | yes | 4741.35 | 0.0 | 0.0 | 0.569894 | 0 |
+| `terrain/30_pressure_ice` | ok | ok | 6/6 | yes | 1393.3 | 0.0 | 0.0 | 0.646549 | 0 |
 | `textiles/01_stockinette_knit_loops` | ok | ok | 6/6 | yes | 85492.27 | 0.0 | 0.0 | 0.307332 | 0 |
 | `textiles/02_cable_knit_crossings` | ok | ok | 6/6 | yes | 91637.66 | 0.0 | 0.0185 | 0.44551 | 0 |
 | `textiles/03_crochet_chain` | ok | ok | 6/6 | yes | 31908.23 | 0.0 | 0.0 | 0.544523 | 0 |
@@ -257,6 +337,56 @@ neutral grayscale pixels in `grayscale` mode.
 | `textiles/13_corduroy` | ok | ok | 6/6 | yes | 4137.41 | 0.0 | 0.1583 | 0.414535 | 0 |
 | `textiles/14_chainmail` | ok | ok | 6/6 | yes | 5432.73 | 0.0 | 0.4617 | 0.336478 | 0 |
 | `textiles/15_sequins` | ok | ok | 6/6 | yes | 5138.61 | 0.0 | 0.2431 | 0.255976 | 0 |
+| `thermal/01_pahoehoe_lava_crust_folding` | ok | ok | 6/6 | yes | 3648.57 | 0.0 | 0.0 | 0.26481 | 0 |
+| `thermal/02_steel_heat_tempering_oxide_band` | ok | ok | 6/6 | yes | 1307.48 | 0.0 | 0.0 | 0.473703 | 0 |
+| `thermal/03_lichtenberg_electrical_breakdown` | ok | ok | 6/6 | yes | 1333.46 | 0.0 | 0.0 | 0.269616 | 0 |
+| `thermal/04_laminar_to_turbulent_candle_flame` | ok | ok | 6/6 | yes | 1356.0 | 0.0 | 0.0 | 0.367809 | 0 |
+| `thermal/05_jacobs_ladder_plasma_arc` | ok | ok | 6/6 | yes | 1401.95 | 0.0 | 0.0 | 0.497843 | 0 |
+| `thermal/06_cooling_blackbody_ember_cracks` | ok | ok | 6/6 | yes | 3053.2 | 0.0 | 0.0 | 0.29831 | 0 |
+| `thermal/07_thermal_schlieren_mirage_plume` | ok | ok | 6/6 | yes | 1565.3 | 0.0 | 0.0 | 0.422259 | 0 |
+| `thermal/08_incandescent_coiled_tungsten_filament` | ok | ok | 6/6 | yes | 1097.97 | 0.0 | 0.0 | 0.344358 | 0 |
+| `thermal/09_welding_arc_and_molten_slag_pool` | ok | ok | 6/6 | yes | 1621.21 | 0.0 | 0.0 | 0.522218 | 0 |
+| `thermal/10_corona_discharge_on_high_voltage_tip` | ok | ok | 6/6 | yes | 1137.45 | 0.0 | 0.0 | 0.271932 | 0 |
+| `urban/01_asphalt_aggregate_and_tar_crack` | ok | ok | 6/6 | yes | 2227.63 | 0.0 | 0.0 | 0.325593 | 0 |
+| `urban/02_board_formed_architectural_concrete` | ok | ok | 6/6 | yes | 2010.13 | 0.0 | 0.0 | 0.65942 | 0 |
+| `urban/03_retroreflective_road_paint_beads` | ok | ok | 6/6 | yes | 3434.61 | 0.0 | 0.0 | 0.459343 | 0 |
+| `urban/04_wet_asphalt_puddle_and_oil_slick` | ok | ok | 6/6 | yes | 3504.91 | 0.0 | 0.0 | 0.4281 | 0 |
+| `urban/05_flaking_lime_plaster_over_lath` | ok | ok | 6/6 | yes | 7106.82 | 0.0 | 0.0 | 0.606633 | 0 |
+| `urban/06_exposed_aggregate_sidewalk_slab` | ok | ok | 6/6 | yes | 1940.3 | 0.0 | 0.0 | 0.5286 | 0 |
+| `urban/07_tactile_paving_truncated_domes` | ok | ok | 6/6 | yes | 1768.16 | 0.0 | 0.0 | 0.671487 | 0 |
+| `urban/08_cast_iron_manhole_tread_pattern` | ok | ok | 6/6 | yes | 1935.39 | 0.0 | 0.0025 | 0.668004 | 0 |
+| `urban/09_weathered_terracotta_stucco_wash` | ok | ok | 6/6 | yes | 2307.42 | 0.0 | 0.0 | 0.662736 | 0 |
+| `urban/10_expansion_joint_elastomeric_sealant` | ok | ok | 6/6 | yes | 1472.42 | 0.0 | 0.0 | 0.663605 | 0 |
+| `vfx_animated/01_charge_and_release_energy_nova` | ok | ok | 6/6 | yes | 1748.95 | 0.0 | 0.0 | 0.395052 | 0 |
+| `vfx_animated/02_orbiting_elemental_trinity_rings` | ok | ok | 6/6 | yes | 1433.58 | 0.0 | 0.0 | 0.311265 | 0 |
+| `vfx_animated/03_propagating_flame_wave_corridor` | ok | ok | 6/6 | yes | 3471.05 | 0.0 | 0.0 | 0.226559 | 0 |
+| `vfx_animated/04_breathing_nebula_magic_sphere` | ok | ok | 6/6 | yes | 1123.82 | 0.0 | 0.0 | 0.213456 | 0 |
+| `vfx_animated/05_rapid_combo_slash_flurry` | ok | ok | 6/6 | yes | 1468.15 | 0.0 | 0.0 | 0.321355 | 0 |
+| `vfx_animated/06_rising_phoenix_wing_flare` | ok | ok | 6/6 | yes | 1351.64 | 0.0 | 0.0 | 0.305426 | 0 |
+| `vfx_animated/07_pulsing_emp_electromagnetic_grid` | ok | ok | 6/6 | yes | 1085.78 | 0.0 | 0.001 | 0.369253 | 0 |
+| `vfx_animated/08_spiraling_water_dragon_vortex` | ok | ok | 6/6 | yes | 1378.73 | 0.0 | 0.0 | 0.301503 | 0 |
+| `vfx_animated/09_morphing_liquid_mercury_singularity` | ok | ok | 6/6 | yes | 1457.07 | 0.0 | 0.0 | 0.266675 | 0 |
+| `vfx_animated/10_summoning_circle_ascension_pillar` | ok | ok | 6/6 | yes | 1152.65 | 0.0 | 0.0 | 0.427481 | 0 |
+| `vfx_palette/01_arcane_slash_arc` | ok | ok | 6/6 | yes | 1036.73 | 0.0 | 0.011 | 0.280066 | 0 |
+| `vfx_palette/02_arcane_shield_hex_barrier` | ok | ok | 6/6 | yes | 560.79 | 0.0 | 0.0 | 0.363985 | 0 |
+| `vfx_palette/03_arcane_blink_teleport_burst` | ok | ok | 6/6 | yes | 607.81 | 0.0 | 0.0 | 0.360124 | 0 |
+| `vfx_palette/04_arcane_ground_slam_sigil` | ok | ok | 6/6 | yes | 978.99 | 0.0 | 0.0 | 0.35764 | 0 |
+| `vfx_palette/05_arcane_homing_orb_trail` | ok | ok | 6/6 | yes | 485.31 | 0.0 | 0.0 | 0.179561 | 0 |
+| `vfx_palette/06_arcane_channeling_beam` | ok | ok | 6/6 | yes | 691.6 | 0.0 | 0.1267 | 0.454912 | 0 |
+| `vfx_palette/07_arcane_buff_aura_vortex` | ok | ok | 6/6 | yes | 492.56 | 0.0 | 0.0 | 0.360043 | 0 |
+| `vfx_palette/08_arcane_meteor_impact_dome` | ok | ok | 6/6 | yes | 705.16 | 0.0 | 0.0035 | 0.499992 | 0 |
+| `vfx_palette/09_arcane_chain_lightning_arc` | ok | ok | 6/6 | yes | 483.93 | 0.0 | 0.0035 | 0.45172 | 0 |
+| `vfx_palette/10_arcane_portal_rift_vortex` | ok | ok | 6/6 | yes | 481.18 | 0.0 | 0.0 | 0.439977 | 0 |
+| `vfx_realistic/01_fuel_air_fireball_explosion` | ok | ok | 6/6 | yes | 2160.77 | 0.0 | 0.0 | 0.181455 | 0 |
+| `vfx_realistic/02_muzzle_flash_supersonic_blast` | ok | ok | 6/6 | yes | 901.99 | 0.0 | 0.0 | 0.363866 | 0 |
+| `vfx_realistic/03_c4_shockwave_condensation_dome` | ok | ok | 6/6 | yes | 938.28 | 0.0 | 0.0 | 0.206929 | 0 |
+| `vfx_realistic/04_napalm_ground_fire_wall` | ok | ok | 6/6 | yes | 1123.31 | 0.0 | 0.0 | 0.249479 | 0 |
+| `vfx_realistic/05_smoke_grenade_volumetric_plume` | ok | ok | 6/6 | yes | 877.16 | 0.0 | 0.0 | 0.260384 | 0 |
+| `vfx_realistic/06_thermite_molten_spark_shower` | ok | ok | 6/6 | yes | 1199.61 | 0.0 | 0.0 | 0.223071 | 0 |
+| `vfx_realistic/07_artillery_dirt_geyser_impact` | ok | ok | 6/6 | yes | 5772.96 | 0.0 | 0.0 | 0.240781 | 0 |
+| `vfx_realistic/08_underwater_depth_charge_plume` | ok | ok | 6/6 | yes | 945.75 | 0.0 | 0.0 | 0.39761 | 0 |
+| `vfx_realistic/09_jet_afterburner_mach_diamonds` | ok | ok | 6/6 | yes | 1020.88 | 0.0 | 0.0 | 0.189518 | 0 |
+| `vfx_realistic/10_phosphorus_airburst_tendrils` | ok | ok | 6/6 | yes | 1440.38 | 0.0 | 0.0 | 0.351821 | 0 |
 | `vfx_stylized/01_crimson_oni_blade_cleave` | ok | ok | 6/6 | yes | 2155.45 | 0.0 | 0.0 | 0.234686 | 0 |
 | `vfx_stylized/02_emerald_venom_acid_splash` | ok | ok | 6/6 | yes | 744.13 | 0.0 | 0.0 | 0.273297 | 0 |
 | `vfx_stylized/03_solar_gold_holy_smite_pillar` | ok | ok | 6/6 | yes | 1947.05 | 0.0 | 0.0 | 0.47783 | 0 |
@@ -341,6 +471,16 @@ check the low-frequency appearance and mean luminance as well.
 | `deformation/08_torsion_bar_shear_wrinkles` | 0.0301 | 0.013% |
 | `deformation/09_hertzian_indentation_rim_pileup` | 0.0552 | 0.009% |
 | `deformation/10_miura_ori_origami_tessellation` | 0.658 | 1.559% |
+| `electronics/01_rgb_oled_pentile_subpixel_matrix` | 0.1396 | 0.005% |
+| `electronics/02_crt_aperture_grille_phosphor_stripes` | 0.0394 | 0.02% |
+| `electronics/03_pcb_solder_mask_and_copper_traces` | 0.2549 | 0.071% |
+| `electronics/04_silicon_wafer_die_diffraction` | 1.8938 | 5.36% |
+| `electronics/05_e_ink_microcapsule_stipple` | 0.0782 | 0.037% |
+| `electronics/06_nixie_tube_stacked_cathode_glow` | 0.064 | 0.002% |
+| `electronics/07_monocrystalline_solar_cell_grid` | 0.1665 | 0.287% |
+| `electronics/08_braided_tinned_copper_shielding` | 0.125 | 0.208% |
+| `electronics/09_vfd_vacuum_fluorescent_segments` | 0.5753 | 0.489% |
+| `electronics/10_fiber_optic_faceplate_bundle` | 0.0712 | 0.055% |
 | `fibres/01_milkweed_seed` | 0.1192 | 0.275% |
 | `fibres/02_spider_web_dew` | 0.1735 | 0.305% |
 | `fibres/03_silk_membrane` | 0.0732 | 0.091% |
@@ -489,6 +629,36 @@ check the low-frequency appearance and mean luminance as well.
 | `skin/08_wet_sweat_beads_on_skin` | 0.0636 | 0.063% |
 | `skin/09_healed_scar_and_callus_transition` | 0.1899 | 0.009% |
 | `skin/10_lip_vermilion_border_and_fissures` | 0.166 | 0.001% |
+| `terrain/01_glacial_trough` | 0.4991 | 0.917% |
+| `terrain/02_dune_sea` | 0.4944 | 0.199% |
+| `terrain/03_bedded_canyon` | 0.2531 | 0.359% |
+| `terrain/04_clay_badlands` | 1.2891 | 2.406% |
+| `terrain/05_basalt_headland` | 0.2734 | 0.429% |
+| `terrain/06_tower_karst` | 0.7149 | 1.37% |
+| `terrain/07_braided_outwash` | 0.3113 | 0.358% |
+| `terrain/08_tidal_marsh` | 1.3096 | 2.712% |
+| `terrain/09_granite_tarn` | 0.7096 | 0.86% |
+| `terrain/10_polygon_tundra` | 0.8433 | 1.371% |
+| `terrain/11_impact_crater` | 0.6775 | 1.176% |
+| `terrain/12_folded_hogbacks` | 0.5 | 0.828% |
+| `terrain/13_scoria_breach` | 0.2426 | 0.273% |
+| `terrain/14_reef_pass` | 0.1284 | 0.098% |
+| `terrain/15_evaporite_salar` | 0.512 | 0.726% |
+| `terrain/16_yardang_corridor` | 0.3764 | 0.66% |
+| `terrain/17_sinter_steps` | 0.1215 | 0.093% |
+| `terrain/18_sulfide_vents` | 0.1117 | 0.091% |
+| `terrain/19_rift_front` | 0.2008 | 0.306% |
+| `terrain/20_avalanche_runout` | 0.2784 | 0.427% |
+| `terrain/21_chalk_coombes` | 0.7608 | 1.617% |
+| `terrain/22_prairie_potholes` | 0.7827 | 1.018% |
+| `terrain/23_redwood_ravine` | 1.2653 | 2.8% |
+| `terrain/24_tepui_cloud_forest` | 1.7938 | 5.603% |
+| `terrain/25_lateritic_savanna` | 0.7777 | 1.917% |
+| `terrain/26_autumn_drumlins` | 3.5069 | 8.148% |
+| `terrain/27_birch_peat_upland` | 2.7935 | 6.448% |
+| `terrain/28_corniced_ridge` | 2.8796 | 7.843% |
+| `terrain/29_spruce_ice_lake` | 2.1563 | 3.873% |
+| `terrain/30_pressure_ice` | 0.197 | 0.232% |
 | `textiles/01_stockinette_knit_loops` | 0.7702 | 0.025% |
 | `textiles/02_cable_knit_crossings` | 0.7687 | 0.011% |
 | `textiles/03_crochet_chain` | 0.7673 | 0.009% |
@@ -717,6 +887,32 @@ deformation/09_hertzian_indentation_rim_pileup: pass glsl_ok=True modes=6/6 tota
 deformation/10_miura_ori_origami_tessellation: pass glsl_ok=True modes=6/6 total=10996.55ms
 -- 10 studies, 10 fully green
 
+$ ~/venv/prose-render/bin/python3 tools/wgsl/validate.py electronics/wgsl/*.wgsl
+PASS electronics/wgsl/01_rgb_oled_pentile_subpixel_matrix.wgsl
+PASS electronics/wgsl/02_crt_aperture_grille_phosphor_stripes.wgsl
+PASS electronics/wgsl/03_pcb_solder_mask_and_copper_traces.wgsl
+PASS electronics/wgsl/04_silicon_wafer_die_diffraction.wgsl
+PASS electronics/wgsl/05_e_ink_microcapsule_stipple.wgsl
+PASS electronics/wgsl/06_nixie_tube_stacked_cathode_glow.wgsl
+PASS electronics/wgsl/07_monocrystalline_solar_cell_grid.wgsl
+PASS electronics/wgsl/08_braided_tinned_copper_shielding.wgsl
+PASS electronics/wgsl/09_vfd_vacuum_fluorescent_segments.wgsl
+PASS electronics/wgsl/10_fiber_optic_faceplate_bundle.wgsl
+-- 10 file(s), 0 failed
+
+$ ~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection electronics --out-dir /tmp/electronics_qa --json wgsl_results/electronics.json
+electronics/01_rgb_oled_pentile_subpixel_matrix: pass glsl_ok=True modes=6/6 total=1828.15ms
+electronics/02_crt_aperture_grille_phosphor_stripes: pass glsl_ok=True modes=6/6 total=987.14ms
+electronics/03_pcb_solder_mask_and_copper_traces: pass glsl_ok=True modes=6/6 total=1546.84ms
+electronics/04_silicon_wafer_die_diffraction: pass glsl_ok=True modes=6/6 total=1036.08ms
+electronics/05_e_ink_microcapsule_stipple: pass glsl_ok=True modes=6/6 total=1206.81ms
+electronics/06_nixie_tube_stacked_cathode_glow: pass glsl_ok=True modes=6/6 total=1502.19ms
+electronics/07_monocrystalline_solar_cell_grid: pass glsl_ok=True modes=6/6 total=861.25ms
+electronics/08_braided_tinned_copper_shielding: pass glsl_ok=True modes=6/6 total=974.65ms
+electronics/09_vfd_vacuum_fluorescent_segments: pass glsl_ok=True modes=6/6 total=906.3ms
+electronics/10_fiber_optic_faceplate_bundle: pass glsl_ok=True modes=6/6 total=1194.14ms
+-- 10 studies, 10 fully green
+
 $ ~/venv/prose-render/bin/python3 tools/wgsl/validate.py fibres/wgsl/*.wgsl
 PASS fibres/wgsl/01_milkweed_seed.wgsl
 PASS fibres/wgsl/02_spider_web_dew.wgsl
@@ -769,6 +965,58 @@ foams/09_acoustic_wedge_micro_foam: pass glsl_ok=True modes=6/6 total=5874.75ms
 foams/10_cappuccino_microfoam_drainage: pass glsl_ok=True modes=6/6 total=2759.19ms
 -- 10 studies, 10 fully green
 
+$ ~/venv/prose-render/bin/python3 tools/wgsl/validate.py food/wgsl/*.wgsl
+PASS food/wgsl/01_sourdough_open_crumb_alveoli.wgsl
+PASS food/wgsl/02_laminated_croissant_pastry_layers.wgsl
+PASS food/wgsl/03_marbled_beef_muscle_and_fat.wgsl
+PASS food/wgsl/04_tempered_chocolate_snap_fracture.wgsl
+PASS food/wgsl/05_bubbling_broiled_cheese_crust.wgsl
+PASS food/wgsl/06_espresso_crema_and_latte_art.wgsl
+PASS food/wgsl/07_caramelized_creme_brulee_crack.wgsl
+PASS food/wgsl/08_whipped_meringue_ribbon_peaks.wgsl
+PASS food/wgsl/09_crystallized_rock_candy_stick.wgsl
+PASS food/wgsl/10_deep_fried_blistered_batter.wgsl
+-- 10 file(s), 0 failed
+
+$ ~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection food --out-dir /tmp/food_qa --json wgsl_results/food.json
+food/01_sourdough_open_crumb_alveoli: pass glsl_ok=True modes=6/6 total=2272.33ms
+food/02_laminated_croissant_pastry_layers: pass glsl_ok=True modes=6/6 total=927.64ms
+food/03_marbled_beef_muscle_and_fat: pass glsl_ok=True modes=6/6 total=1239.13ms
+food/04_tempered_chocolate_snap_fracture: pass glsl_ok=True modes=6/6 total=1016.56ms
+food/05_bubbling_broiled_cheese_crust: pass glsl_ok=True modes=6/6 total=1168.34ms
+food/06_espresso_crema_and_latte_art: pass glsl_ok=True modes=6/6 total=1201.71ms
+food/07_caramelized_creme_brulee_crack: pass glsl_ok=True modes=6/6 total=1387.59ms
+food/08_whipped_meringue_ribbon_peaks: pass glsl_ok=True modes=6/6 total=1055.26ms
+food/09_crystallized_rock_candy_stick: pass glsl_ok=True modes=6/6 total=1010.42ms
+food/10_deep_fried_blistered_batter: pass glsl_ok=True modes=6/6 total=1236.02ms
+-- 10 studies, 10 fully green
+
+$ ~/venv/prose-render/bin/python3 tools/wgsl/validate.py fungi_marine/wgsl/*.wgsl
+PASS fungi_marine/wgsl/01_morel_mushroom_honeycomb_cap.wgsl
+PASS fungi_marine/wgsl/02_turkey_tail_bracket_fungi.wgsl
+PASS fungi_marine/wgsl/03_physarum_slime_mold_vein_network.wgsl
+PASS fungi_marine/wgsl/04_sphagnum_moss_star_carpet.wgsl
+PASS fungi_marine/wgsl/05_acorn_barnacle_cluster.wgsl
+PASS fungi_marine/wgsl/06_translucent_moon_jellyfish_bell.wgsl
+PASS fungi_marine/wgsl/07_sea_anemone_tentacle_crown.wgsl
+PASS fungi_marine/wgsl/08_bath_sponge_oscula_canals.wgsl
+PASS fungi_marine/wgsl/09_iridescent_wet_algal_biofilm.wgsl
+PASS fungi_marine/wgsl/10_bioluminescent_mycelial_rhizomorphs.wgsl
+-- 10 file(s), 0 failed
+
+$ ~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection fungi_marine --out-dir /tmp/fungi_marine_qa --json wgsl_results/fungi_marine.json
+fungi_marine/01_morel_mushroom_honeycomb_cap: pass glsl_ok=True modes=6/6 total=1775.88ms
+fungi_marine/02_turkey_tail_bracket_fungi: pass glsl_ok=True modes=6/6 total=3432.76ms
+fungi_marine/03_physarum_slime_mold_vein_network: pass glsl_ok=True modes=6/6 total=3079.98ms
+fungi_marine/04_sphagnum_moss_star_carpet: pass glsl_ok=True modes=6/6 total=1725.66ms
+fungi_marine/05_acorn_barnacle_cluster: pass glsl_ok=True modes=6/6 total=66403.72ms
+fungi_marine/06_translucent_moon_jellyfish_bell: pass glsl_ok=True modes=6/6 total=1347.91ms
+fungi_marine/07_sea_anemone_tentacle_crown: pass glsl_ok=True modes=6/6 total=2518.89ms
+fungi_marine/08_bath_sponge_oscula_canals: pass glsl_ok=True modes=6/6 total=2914.52ms
+fungi_marine/09_iridescent_wet_algal_biofilm: pass glsl_ok=True modes=6/6 total=6491.2ms
+fungi_marine/10_bioluminescent_mycelial_rhizomorphs: pass glsl_ok=True modes=6/6 total=4985.91ms
+-- 10 studies, 10 fully green
+
 $ ~/venv/prose-render/bin/python3 tools/wgsl/validate.py fur/wgsl/*.wgsl
 PASS fur/wgsl/01_zebra_flank.wgsl
 PASS fur/wgsl/02_rex_rabbit_flank.wgsl
@@ -793,6 +1041,32 @@ fur/07_wild_boar_shoulder: pass glsl_ok=True modes=6/6 total=158672.28ms
 fur/08_sea_otter_coat: pass glsl_ok=True modes=6/6 total=37627.67ms
 fur/09_polar_bear_coat: pass glsl_ok=True modes=6/6 total=255827.96ms
 fur/10_porcupine_quills_fur: pass glsl_ok=True modes=6/6 total=1362.83ms
+-- 10 studies, 10 fully green
+
+$ ~/venv/prose-render/bin/python3 tools/wgsl/validate.py granular/wgsl/*.wgsl
+PASS granular/wgsl/01_dry_sand_avalanche_and_repose.wgsl
+PASS granular/wgsl/02_wet_to_dry_sand_capillary_fringe.wgsl
+PASS granular/wgsl/03_sorted_shingle_and_pebble_bed.wgsl
+PASS granular/wgsl/04_impact_crater_in_flour_powder.wgsl
+PASS granular/wgsl/05_soil_horizon_profile_cutaway.wgsl
+PASS granular/wgsl/06_glowing_ash_and_charcoal_bed.wgsl
+PASS granular/wgsl/07_coarse_sea_salt_hopper_flakes.wgsl
+PASS granular/wgsl/08_roasted_coffee_grounds_heap.wgsl
+PASS granular/wgsl/09_wind_sorted_ripple_crests.wgsl
+PASS granular/wgsl/10_crumbling_dried_clay_clods.wgsl
+-- 10 file(s), 0 failed
+
+$ ~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection granular --out-dir /tmp/granular_qa --json wgsl_results/granular.json
+granular/01_dry_sand_avalanche_and_repose: pass glsl_ok=True modes=6/6 total=1793.98ms
+granular/02_wet_to_dry_sand_capillary_fringe: pass glsl_ok=True modes=6/6 total=796.5ms
+granular/03_sorted_shingle_and_pebble_bed: pass glsl_ok=True modes=6/6 total=871.02ms
+granular/04_impact_crater_in_flour_powder: pass glsl_ok=True modes=6/6 total=7500.47ms
+granular/05_soil_horizon_profile_cutaway: pass glsl_ok=True modes=6/6 total=838.38ms
+granular/06_glowing_ash_and_charcoal_bed: pass glsl_ok=True modes=6/6 total=1094.63ms
+granular/07_coarse_sea_salt_hopper_flakes: pass glsl_ok=True modes=6/6 total=832.81ms
+granular/08_roasted_coffee_grounds_heap: pass glsl_ok=True modes=6/6 total=686.9ms
+granular/09_wind_sorted_ripple_crests: pass glsl_ok=True modes=6/6 total=842.05ms
+granular/10_crumbling_dried_clay_clods: pass glsl_ok=True modes=6/6 total=908.0ms
 -- 10 studies, 10 fully green
 
 $ ~/venv/prose-render/bin/python3 tools/wgsl/validate.py ice/wgsl/*.wgsl
@@ -1091,6 +1365,72 @@ skin/09_healed_scar_and_callus_transition: pass glsl_ok=True modes=6/6 total=735
 skin/10_lip_vermilion_border_and_fissures: pass glsl_ok=True modes=6/6 total=4067.24ms
 -- 10 studies, 10 fully green
 
+$ ~/venv/prose-render/bin/python3 tools/wgsl/validate.py terrain/wgsl/*.wgsl
+PASS terrain/wgsl/01_glacial_trough.wgsl
+PASS terrain/wgsl/02_dune_sea.wgsl
+PASS terrain/wgsl/03_bedded_canyon.wgsl
+PASS terrain/wgsl/04_clay_badlands.wgsl
+PASS terrain/wgsl/05_basalt_headland.wgsl
+PASS terrain/wgsl/06_tower_karst.wgsl
+PASS terrain/wgsl/07_braided_outwash.wgsl
+PASS terrain/wgsl/08_tidal_marsh.wgsl
+PASS terrain/wgsl/09_granite_tarn.wgsl
+PASS terrain/wgsl/10_polygon_tundra.wgsl
+PASS terrain/wgsl/11_impact_crater.wgsl
+PASS terrain/wgsl/12_folded_hogbacks.wgsl
+PASS terrain/wgsl/13_scoria_breach.wgsl
+PASS terrain/wgsl/14_reef_pass.wgsl
+PASS terrain/wgsl/15_evaporite_salar.wgsl
+PASS terrain/wgsl/16_yardang_corridor.wgsl
+PASS terrain/wgsl/17_sinter_steps.wgsl
+PASS terrain/wgsl/18_sulfide_vents.wgsl
+PASS terrain/wgsl/19_rift_front.wgsl
+PASS terrain/wgsl/20_avalanche_runout.wgsl
+PASS terrain/wgsl/21_chalk_coombes.wgsl
+PASS terrain/wgsl/22_prairie_potholes.wgsl
+PASS terrain/wgsl/23_redwood_ravine.wgsl
+PASS terrain/wgsl/24_tepui_cloud_forest.wgsl
+PASS terrain/wgsl/25_lateritic_savanna.wgsl
+PASS terrain/wgsl/26_autumn_drumlins.wgsl
+PASS terrain/wgsl/27_birch_peat_upland.wgsl
+PASS terrain/wgsl/28_corniced_ridge.wgsl
+PASS terrain/wgsl/29_spruce_ice_lake.wgsl
+PASS terrain/wgsl/30_pressure_ice.wgsl
+-- 30 file(s), 0 failed
+
+$ ~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection terrain --out-dir /tmp/terrain_qa --json wgsl_results/terrain.json
+terrain/01_glacial_trough: pass glsl_ok=True modes=6/6 total=1267.74ms
+terrain/02_dune_sea: pass glsl_ok=True modes=6/6 total=1315.76ms
+terrain/03_bedded_canyon: pass glsl_ok=True modes=6/6 total=1237.45ms
+terrain/04_clay_badlands: pass glsl_ok=True modes=6/6 total=1828.8ms
+terrain/05_basalt_headland: pass glsl_ok=True modes=6/6 total=1144.16ms
+terrain/06_tower_karst: pass glsl_ok=True modes=6/6 total=2092.14ms
+terrain/07_braided_outwash: pass glsl_ok=True modes=6/6 total=1383.83ms
+terrain/08_tidal_marsh: pass glsl_ok=True modes=6/6 total=1395.32ms
+terrain/09_granite_tarn: pass glsl_ok=True modes=6/6 total=1697.54ms
+terrain/10_polygon_tundra: pass glsl_ok=True modes=6/6 total=1499.5ms
+terrain/11_impact_crater: pass glsl_ok=True modes=6/6 total=2143.48ms
+terrain/12_folded_hogbacks: pass glsl_ok=True modes=6/6 total=2050.29ms
+terrain/13_scoria_breach: pass glsl_ok=True modes=6/6 total=1656.12ms
+terrain/14_reef_pass: pass glsl_ok=True modes=6/6 total=2436.08ms
+terrain/15_evaporite_salar: pass glsl_ok=True modes=6/6 total=2372.91ms
+terrain/16_yardang_corridor: pass glsl_ok=True modes=6/6 total=1927.8ms
+terrain/17_sinter_steps: pass glsl_ok=True modes=6/6 total=1920.42ms
+terrain/18_sulfide_vents: pass glsl_ok=True modes=6/6 total=1597.22ms
+terrain/19_rift_front: pass glsl_ok=True modes=6/6 total=1807.04ms
+terrain/20_avalanche_runout: pass glsl_ok=True modes=6/6 total=2724.43ms
+terrain/21_chalk_coombes: pass glsl_ok=True modes=6/6 total=2527.38ms
+terrain/22_prairie_potholes: pass glsl_ok=True modes=6/6 total=1802.99ms
+terrain/23_redwood_ravine: pass glsl_ok=True modes=6/6 total=18238.23ms
+terrain/24_tepui_cloud_forest: pass glsl_ok=True modes=6/6 total=10829.02ms
+terrain/25_lateritic_savanna: pass glsl_ok=True modes=6/6 total=5262.58ms
+terrain/26_autumn_drumlins: pass glsl_ok=True modes=6/6 total=10359.66ms
+terrain/27_birch_peat_upland: pass glsl_ok=True modes=6/6 total=44943.17ms
+terrain/28_corniced_ridge: pass glsl_ok=True modes=6/6 total=3975.67ms
+terrain/29_spruce_ice_lake: pass glsl_ok=True modes=6/6 total=4741.35ms
+terrain/30_pressure_ice: pass glsl_ok=True modes=6/6 total=1393.3ms
+-- 30 studies, 30 fully green
+
 $ ~/venv/prose-render/bin/python3 tools/wgsl/validate.py textiles/wgsl/*.wgsl
 PASS textiles/wgsl/01_stockinette_knit_loops.wgsl
 PASS textiles/wgsl/02_cable_knit_crossings.wgsl
@@ -1126,6 +1466,136 @@ textiles/13_corduroy: pass glsl_ok=True modes=6/6 total=4137.41ms
 textiles/14_chainmail: pass glsl_ok=True modes=6/6 total=5432.73ms
 textiles/15_sequins: pass glsl_ok=True modes=6/6 total=5138.61ms
 -- 15 studies, 15 fully green
+
+$ ~/venv/prose-render/bin/python3 tools/wgsl/validate.py thermal/wgsl/*.wgsl
+PASS thermal/wgsl/01_pahoehoe_lava_crust_folding.wgsl
+PASS thermal/wgsl/02_steel_heat_tempering_oxide_band.wgsl
+PASS thermal/wgsl/03_lichtenberg_electrical_breakdown.wgsl
+PASS thermal/wgsl/04_laminar_to_turbulent_candle_flame.wgsl
+PASS thermal/wgsl/05_jacobs_ladder_plasma_arc.wgsl
+PASS thermal/wgsl/06_cooling_blackbody_ember_cracks.wgsl
+PASS thermal/wgsl/07_thermal_schlieren_mirage_plume.wgsl
+PASS thermal/wgsl/08_incandescent_coiled_tungsten_filament.wgsl
+PASS thermal/wgsl/09_welding_arc_and_molten_slag_pool.wgsl
+PASS thermal/wgsl/10_corona_discharge_on_high_voltage_tip.wgsl
+-- 10 file(s), 0 failed
+
+$ ~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection thermal --out-dir /tmp/thermal_qa --json wgsl_results/thermal.json
+thermal/01_pahoehoe_lava_crust_folding: pass glsl_ok=True modes=6/6 total=3648.57ms
+thermal/02_steel_heat_tempering_oxide_band: pass glsl_ok=True modes=6/6 total=1307.48ms
+thermal/03_lichtenberg_electrical_breakdown: pass glsl_ok=True modes=6/6 total=1333.46ms
+thermal/04_laminar_to_turbulent_candle_flame: pass glsl_ok=True modes=6/6 total=1356.0ms
+thermal/05_jacobs_ladder_plasma_arc: pass glsl_ok=True modes=6/6 total=1401.95ms
+thermal/06_cooling_blackbody_ember_cracks: pass glsl_ok=True modes=6/6 total=3053.2ms
+thermal/07_thermal_schlieren_mirage_plume: pass glsl_ok=True modes=6/6 total=1565.3ms
+thermal/08_incandescent_coiled_tungsten_filament: pass glsl_ok=True modes=6/6 total=1097.97ms
+thermal/09_welding_arc_and_molten_slag_pool: pass glsl_ok=True modes=6/6 total=1621.21ms
+thermal/10_corona_discharge_on_high_voltage_tip: pass glsl_ok=True modes=6/6 total=1137.45ms
+-- 10 studies, 10 fully green
+
+$ ~/venv/prose-render/bin/python3 tools/wgsl/validate.py urban/wgsl/*.wgsl
+PASS urban/wgsl/01_asphalt_aggregate_and_tar_crack.wgsl
+PASS urban/wgsl/02_board_formed_architectural_concrete.wgsl
+PASS urban/wgsl/03_retroreflective_road_paint_beads.wgsl
+PASS urban/wgsl/04_wet_asphalt_puddle_and_oil_slick.wgsl
+PASS urban/wgsl/05_flaking_lime_plaster_over_lath.wgsl
+PASS urban/wgsl/06_exposed_aggregate_sidewalk_slab.wgsl
+PASS urban/wgsl/07_tactile_paving_truncated_domes.wgsl
+PASS urban/wgsl/08_cast_iron_manhole_tread_pattern.wgsl
+PASS urban/wgsl/09_weathered_terracotta_stucco_wash.wgsl
+PASS urban/wgsl/10_expansion_joint_elastomeric_sealant.wgsl
+-- 10 file(s), 0 failed
+
+$ ~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection urban --out-dir /tmp/urban_qa --json wgsl_results/urban.json
+urban/01_asphalt_aggregate_and_tar_crack: pass glsl_ok=True modes=6/6 total=2227.63ms
+urban/02_board_formed_architectural_concrete: pass glsl_ok=True modes=6/6 total=2010.13ms
+urban/03_retroreflective_road_paint_beads: pass glsl_ok=True modes=6/6 total=3434.61ms
+urban/04_wet_asphalt_puddle_and_oil_slick: pass glsl_ok=True modes=6/6 total=3504.91ms
+urban/05_flaking_lime_plaster_over_lath: pass glsl_ok=True modes=6/6 total=7106.82ms
+urban/06_exposed_aggregate_sidewalk_slab: pass glsl_ok=True modes=6/6 total=1940.3ms
+urban/07_tactile_paving_truncated_domes: pass glsl_ok=True modes=6/6 total=1768.16ms
+urban/08_cast_iron_manhole_tread_pattern: pass glsl_ok=True modes=6/6 total=1935.39ms
+urban/09_weathered_terracotta_stucco_wash: pass glsl_ok=True modes=6/6 total=2307.42ms
+urban/10_expansion_joint_elastomeric_sealant: pass glsl_ok=True modes=6/6 total=1472.42ms
+-- 10 studies, 10 fully green
+
+$ ~/venv/prose-render/bin/python3 tools/wgsl/validate.py vfx_animated/wgsl/*.wgsl
+PASS vfx_animated/wgsl/01_charge_and_release_energy_nova.wgsl
+PASS vfx_animated/wgsl/02_orbiting_elemental_trinity_rings.wgsl
+PASS vfx_animated/wgsl/03_propagating_flame_wave_corridor.wgsl
+PASS vfx_animated/wgsl/04_breathing_nebula_magic_sphere.wgsl
+PASS vfx_animated/wgsl/05_rapid_combo_slash_flurry.wgsl
+PASS vfx_animated/wgsl/06_rising_phoenix_wing_flare.wgsl
+PASS vfx_animated/wgsl/07_pulsing_emp_electromagnetic_grid.wgsl
+PASS vfx_animated/wgsl/08_spiraling_water_dragon_vortex.wgsl
+PASS vfx_animated/wgsl/09_morphing_liquid_mercury_singularity.wgsl
+PASS vfx_animated/wgsl/10_summoning_circle_ascension_pillar.wgsl
+-- 10 file(s), 0 failed
+
+$ ~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection vfx_animated --out-dir /tmp/vfx_animated_qa --json wgsl_results/vfx_animated.json
+vfx_animated/01_charge_and_release_energy_nova: pass glsl_ok=True modes=6/6 total=1748.95ms
+vfx_animated/02_orbiting_elemental_trinity_rings: pass glsl_ok=True modes=6/6 total=1433.58ms
+vfx_animated/03_propagating_flame_wave_corridor: pass glsl_ok=True modes=6/6 total=3471.05ms
+vfx_animated/04_breathing_nebula_magic_sphere: pass glsl_ok=True modes=6/6 total=1123.82ms
+vfx_animated/05_rapid_combo_slash_flurry: pass glsl_ok=True modes=6/6 total=1468.15ms
+vfx_animated/06_rising_phoenix_wing_flare: pass glsl_ok=True modes=6/6 total=1351.64ms
+vfx_animated/07_pulsing_emp_electromagnetic_grid: pass glsl_ok=True modes=6/6 total=1085.78ms
+vfx_animated/08_spiraling_water_dragon_vortex: pass glsl_ok=True modes=6/6 total=1378.73ms
+vfx_animated/09_morphing_liquid_mercury_singularity: pass glsl_ok=True modes=6/6 total=1457.07ms
+vfx_animated/10_summoning_circle_ascension_pillar: pass glsl_ok=True modes=6/6 total=1152.65ms
+-- 10 studies, 10 fully green
+
+$ ~/venv/prose-render/bin/python3 tools/wgsl/validate.py vfx_palette/wgsl/*.wgsl
+PASS vfx_palette/wgsl/01_arcane_slash_arc.wgsl
+PASS vfx_palette/wgsl/02_arcane_shield_hex_barrier.wgsl
+PASS vfx_palette/wgsl/03_arcane_blink_teleport_burst.wgsl
+PASS vfx_palette/wgsl/04_arcane_ground_slam_sigil.wgsl
+PASS vfx_palette/wgsl/05_arcane_homing_orb_trail.wgsl
+PASS vfx_palette/wgsl/06_arcane_channeling_beam.wgsl
+PASS vfx_palette/wgsl/07_arcane_buff_aura_vortex.wgsl
+PASS vfx_palette/wgsl/08_arcane_meteor_impact_dome.wgsl
+PASS vfx_palette/wgsl/09_arcane_chain_lightning_arc.wgsl
+PASS vfx_palette/wgsl/10_arcane_portal_rift_vortex.wgsl
+-- 10 file(s), 0 failed
+
+$ ~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection vfx_palette --out-dir /tmp/vfx_palette_qa --json wgsl_results/vfx_palette.json
+vfx_palette/01_arcane_slash_arc: pass glsl_ok=True modes=6/6 total=1036.73ms
+vfx_palette/02_arcane_shield_hex_barrier: pass glsl_ok=True modes=6/6 total=560.79ms
+vfx_palette/03_arcane_blink_teleport_burst: pass glsl_ok=True modes=6/6 total=607.81ms
+vfx_palette/04_arcane_ground_slam_sigil: pass glsl_ok=True modes=6/6 total=978.99ms
+vfx_palette/05_arcane_homing_orb_trail: pass glsl_ok=True modes=6/6 total=485.31ms
+vfx_palette/06_arcane_channeling_beam: pass glsl_ok=True modes=6/6 total=691.6ms
+vfx_palette/07_arcane_buff_aura_vortex: pass glsl_ok=True modes=6/6 total=492.56ms
+vfx_palette/08_arcane_meteor_impact_dome: pass glsl_ok=True modes=6/6 total=705.16ms
+vfx_palette/09_arcane_chain_lightning_arc: pass glsl_ok=True modes=6/6 total=483.93ms
+vfx_palette/10_arcane_portal_rift_vortex: pass glsl_ok=True modes=6/6 total=481.18ms
+-- 10 studies, 10 fully green
+
+$ ~/venv/prose-render/bin/python3 tools/wgsl/validate.py vfx_realistic/wgsl/*.wgsl
+PASS vfx_realistic/wgsl/01_fuel_air_fireball_explosion.wgsl
+PASS vfx_realistic/wgsl/02_muzzle_flash_supersonic_blast.wgsl
+PASS vfx_realistic/wgsl/03_c4_shockwave_condensation_dome.wgsl
+PASS vfx_realistic/wgsl/04_napalm_ground_fire_wall.wgsl
+PASS vfx_realistic/wgsl/05_smoke_grenade_volumetric_plume.wgsl
+PASS vfx_realistic/wgsl/06_thermite_molten_spark_shower.wgsl
+PASS vfx_realistic/wgsl/07_artillery_dirt_geyser_impact.wgsl
+PASS vfx_realistic/wgsl/08_underwater_depth_charge_plume.wgsl
+PASS vfx_realistic/wgsl/09_jet_afterburner_mach_diamonds.wgsl
+PASS vfx_realistic/wgsl/10_phosphorus_airburst_tendrils.wgsl
+-- 10 file(s), 0 failed
+
+$ ~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection vfx_realistic --out-dir /tmp/vfx_realistic_qa --json wgsl_results/vfx_realistic.json
+vfx_realistic/01_fuel_air_fireball_explosion: pass glsl_ok=True modes=6/6 total=2160.77ms
+vfx_realistic/02_muzzle_flash_supersonic_blast: pass glsl_ok=True modes=6/6 total=901.99ms
+vfx_realistic/03_c4_shockwave_condensation_dome: pass glsl_ok=True modes=6/6 total=938.28ms
+vfx_realistic/04_napalm_ground_fire_wall: pass glsl_ok=True modes=6/6 total=1123.31ms
+vfx_realistic/05_smoke_grenade_volumetric_plume: pass glsl_ok=True modes=6/6 total=877.16ms
+vfx_realistic/06_thermite_molten_spark_shower: pass glsl_ok=True modes=6/6 total=1199.61ms
+vfx_realistic/07_artillery_dirt_geyser_impact: pass glsl_ok=True modes=6/6 total=5772.96ms
+vfx_realistic/08_underwater_depth_charge_plume: pass glsl_ok=True modes=6/6 total=945.75ms
+vfx_realistic/09_jet_afterburner_mach_diamonds: pass glsl_ok=True modes=6/6 total=1020.88ms
+vfx_realistic/10_phosphorus_airburst_tendrils: pass glsl_ok=True modes=6/6 total=1440.38ms
+-- 10 studies, 10 fully green
 
 $ ~/venv/prose-render/bin/python3 tools/wgsl/validate.py vfx_stylized/wgsl/*.wgsl
 PASS vfx_stylized/wgsl/01_crimson_oni_blade_cleave.wgsl
@@ -1201,9 +1671,13 @@ wear/16_water_staining: pass glsl_ok=True modes=6/6 total=4357.79ms
 ~/venv/prose-render/bin/python3 tools/wgsl/validate.py ceramics/wgsl/*.wgsl
 ~/venv/prose-render/bin/python3 tools/wgsl/validate.py construction/wgsl/*.wgsl
 ~/venv/prose-render/bin/python3 tools/wgsl/validate.py deformation/wgsl/*.wgsl
+~/venv/prose-render/bin/python3 tools/wgsl/validate.py electronics/wgsl/*.wgsl
 ~/venv/prose-render/bin/python3 tools/wgsl/validate.py fibres/wgsl/*.wgsl
 ~/venv/prose-render/bin/python3 tools/wgsl/validate.py foams/wgsl/*.wgsl
+~/venv/prose-render/bin/python3 tools/wgsl/validate.py food/wgsl/*.wgsl
+~/venv/prose-render/bin/python3 tools/wgsl/validate.py fungi_marine/wgsl/*.wgsl
 ~/venv/prose-render/bin/python3 tools/wgsl/validate.py fur/wgsl/*.wgsl
+~/venv/prose-render/bin/python3 tools/wgsl/validate.py granular/wgsl/*.wgsl
 ~/venv/prose-render/bin/python3 tools/wgsl/validate.py ice/wgsl/*.wgsl
 ~/venv/prose-render/bin/python3 tools/wgsl/validate.py leaves/wgsl/*.wgsl
 ~/venv/prose-render/bin/python3 tools/wgsl/validate.py liquids/wgsl/*.wgsl
@@ -1214,7 +1688,13 @@ wear/16_water_staining: pass glsl_ok=True modes=6/6 total=4357.79ms
 ~/venv/prose-render/bin/python3 tools/wgsl/validate.py plants/wgsl/*.wgsl
 ~/venv/prose-render/bin/python3 tools/wgsl/validate.py print/wgsl/*.wgsl
 ~/venv/prose-render/bin/python3 tools/wgsl/validate.py skin/wgsl/*.wgsl
+~/venv/prose-render/bin/python3 tools/wgsl/validate.py terrain/wgsl/*.wgsl
 ~/venv/prose-render/bin/python3 tools/wgsl/validate.py textiles/wgsl/*.wgsl
+~/venv/prose-render/bin/python3 tools/wgsl/validate.py thermal/wgsl/*.wgsl
+~/venv/prose-render/bin/python3 tools/wgsl/validate.py urban/wgsl/*.wgsl
+~/venv/prose-render/bin/python3 tools/wgsl/validate.py vfx_animated/wgsl/*.wgsl
+~/venv/prose-render/bin/python3 tools/wgsl/validate.py vfx_palette/wgsl/*.wgsl
+~/venv/prose-render/bin/python3 tools/wgsl/validate.py vfx_realistic/wgsl/*.wgsl
 ~/venv/prose-render/bin/python3 tools/wgsl/validate.py vfx_stylized/wgsl/*.wgsl
 ~/venv/prose-render/bin/python3 tools/wgsl/validate.py wear/wgsl/*.wgsl
 
@@ -1231,12 +1711,20 @@ wear/16_water_staining: pass glsl_ok=True modes=6/6 total=4357.79ms
   --out-dir /tmp/construction_qa --json wgsl_results/construction.json
 ~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection deformation \
   --out-dir /tmp/deformation_qa --json wgsl_results/deformation.json
+~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection electronics \
+  --out-dir /tmp/electronics_qa --json wgsl_results/electronics.json
 ~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection fibres \
   --out-dir /tmp/fibres_qa --json wgsl_results/fibres.json --max-seconds 0
 ~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection foams \
   --out-dir /tmp/foams_qa --json wgsl_results/foams.json --max-seconds 0
+~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection food \
+  --out-dir /tmp/food_qa --json wgsl_results/food.json
+~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection fungi_marine \
+  --out-dir /tmp/fungi_marine_qa --json wgsl_results/fungi_marine.json --max-seconds 0
 ~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection fur \
   --out-dir /tmp/fur_qa --json wgsl_results/fur.json --max-seconds 0
+~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection granular \
+  --out-dir /tmp/granular_qa --json wgsl_results/granular.json
 ~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection ice \
   --out-dir /tmp/ice_qa --json wgsl_results/ice.json --max-seconds 0
 ~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection leaves \
@@ -1257,8 +1745,20 @@ wear/16_water_staining: pass glsl_ok=True modes=6/6 total=4357.79ms
   --out-dir /tmp/print_qa --json wgsl_results/print.json
 ~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection skin \
   --out-dir /tmp/skin_qa --json wgsl_results/skin.json
+~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection terrain \
+  --out-dir /tmp/terrain_qa --json wgsl_results/terrain.json
 ~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection textiles \
   --out-dir /tmp/textiles_qa --json wgsl_results/textiles.json --max-seconds 0
+~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection thermal \
+  --out-dir /tmp/thermal_qa --json wgsl_results/thermal.json
+~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection urban \
+  --out-dir /tmp/urban_qa --json wgsl_results/urban.json
+~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection vfx_animated \
+  --out-dir /tmp/vfx_animated_qa --json wgsl_results/vfx_animated.json
+~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection vfx_palette \
+  --out-dir /tmp/vfx_palette_qa --json wgsl_results/vfx_palette.json
+~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection vfx_realistic \
+  --out-dir /tmp/vfx_realistic_qa --json wgsl_results/vfx_realistic.json
 ~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection vfx_stylized \
   --out-dir /tmp/vfx_stylized_qa --json wgsl_results/vfx_stylized.json
 ~/venv/prose-render/bin/python3 tools/wgsl/batch.py --collection wear \
@@ -1266,6 +1766,6 @@ wear/16_water_staining: pass glsl_ok=True modes=6/6 total=4357.79ms
 
 # Regenerate this report from the batch JSON.
 ~/venv/prose-render/bin/python3 tools/wgsl/make_report.py \
-  --json wgsl_results/animal.json wgsl_results/ceramics.json wgsl_results/construction.json wgsl_results/deformation.json wgsl_results/fibres.json wgsl_results/foams.json wgsl_results/fur.json wgsl_results/ice.json wgsl_results/leaves.json wgsl_results/liquids.json wgsl_results/mechanical.json wgsl_results/metals.json wgsl_results/minerals.json wgsl_results/optics.json wgsl_results/plants.json wgsl_results/print.json wgsl_results/skin.json wgsl_results/textiles.json wgsl_results/vfx_stylized.json wgsl_results/wear.json --out report.md
+  --json wgsl_results/animal.json wgsl_results/ceramics.json wgsl_results/construction.json wgsl_results/deformation.json wgsl_results/electronics.json wgsl_results/fibres.json wgsl_results/foams.json wgsl_results/food.json wgsl_results/fungi_marine.json wgsl_results/fur.json wgsl_results/granular.json wgsl_results/ice.json wgsl_results/leaves.json wgsl_results/liquids.json wgsl_results/mechanical.json wgsl_results/metals.json wgsl_results/minerals.json wgsl_results/optics.json wgsl_results/plants.json wgsl_results/print.json wgsl_results/skin.json wgsl_results/terrain.json wgsl_results/textiles.json wgsl_results/thermal.json wgsl_results/urban.json wgsl_results/vfx_animated.json wgsl_results/vfx_palette.json wgsl_results/vfx_realistic.json wgsl_results/vfx_stylized.json wgsl_results/wear.json --out report.md
 ```
 

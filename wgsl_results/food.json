@@ -1,0 +1,1372 @@
+[
+  {
+    "collection": "food",
+    "glsl": "/root/work/glsl-studies/food/lib/01_sourdough_open_crumb_alveoli.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/01_sourdough_open_crumb_alveoli.wgsl",
+        "mode": "hero",
+        "png": "/tmp/food_qa/01_sourdough_open_crumb_alveoli_hero.png",
+        "render_ms": 692.58,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.898574,
+          "mean_luma": 0.53646,
+          "min_luma": 0.087659,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_sourdough_open_crumb_alveoli",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/01_sourdough_open_crumb_alveoli.wgsl",
+        "mode": "macro",
+        "png": "/tmp/food_qa/01_sourdough_open_crumb_alveoli_macro.png",
+        "render_ms": 160.06,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.924924,
+          "mean_luma": 0.651986,
+          "min_luma": 0.089326,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_sourdough_open_crumb_alveoli",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/01_sourdough_open_crumb_alveoli.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/food_qa/01_sourdough_open_crumb_alveoli_grazing.png",
+        "render_ms": 107.96,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.910071,
+          "mean_luma": 0.444224,
+          "min_luma": 0.083737,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_sourdough_open_crumb_alveoli",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/01_sourdough_open_crumb_alveoli.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/food_qa/01_sourdough_open_crumb_alveoli_backlit.png",
+        "render_ms": 116.5,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.921553,
+          "mean_luma": 0.532968,
+          "min_luma": 0.083737,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_sourdough_open_crumb_alveoli",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/01_sourdough_open_crumb_alveoli.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/food_qa/01_sourdough_open_crumb_alveoli_grayscale.png",
+        "render_ms": 75.3,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.894118,
+          "mean_luma": 0.542595,
+          "min_luma": 0.090196,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_sourdough_open_crumb_alveoli",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/01_sourdough_open_crumb_alveoli.wgsl",
+        "mode": "anim",
+        "png": "/tmp/food_qa/01_sourdough_open_crumb_alveoli_anim.png",
+        "render_ms": 117.02,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.890983,
+          "mean_luma": 0.536301,
+          "min_luma": 0.087659,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_sourdough_open_crumb_alveoli",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "01_sourdough_open_crumb_alveoli",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2155.96,
+      "total": 2272.33,
+      "validate": 68.14
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/food/wgsl/01_sourdough_open_crumb_alveoli.wgsl"
+  },
+  {
+    "collection": "food",
+    "glsl": "/root/work/glsl-studies/food/lib/02_laminated_croissant_pastry_layers.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/02_laminated_croissant_pastry_layers.wgsl",
+        "mode": "hero",
+        "png": "/tmp/food_qa/02_laminated_croissant_pastry_layers_hero.png",
+        "render_ms": 118.99,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.913442,
+          "mean_luma": 0.406567,
+          "min_luma": 0.076712,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_laminated_croissant_pastry_layers",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/02_laminated_croissant_pastry_layers.wgsl",
+        "mode": "macro",
+        "png": "/tmp/food_qa/02_laminated_croissant_pastry_layers_macro.png",
+        "render_ms": 157.43,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.823703,
+          "mean_luma": 0.319515,
+          "min_luma": 0.080351,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_laminated_croissant_pastry_layers",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/02_laminated_croissant_pastry_layers.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/food_qa/02_laminated_croissant_pastry_layers_grazing.png",
+        "render_ms": 111.63,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.913725,
+          "mean_luma": 0.376321,
+          "min_luma": 0.079764,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_laminated_croissant_pastry_layers",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/02_laminated_croissant_pastry_layers.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/food_qa/02_laminated_croissant_pastry_layers_backlit.png",
+        "render_ms": 102.23,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.913725,
+          "mean_luma": 0.445363,
+          "min_luma": 0.089861,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_laminated_croissant_pastry_layers",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/02_laminated_croissant_pastry_layers.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/food_qa/02_laminated_croissant_pastry_layers_grayscale.png",
+        "render_ms": 72.89,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.909804,
+          "mean_luma": 0.426528,
+          "min_luma": 0.082353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_laminated_croissant_pastry_layers",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/02_laminated_croissant_pastry_layers.wgsl",
+        "mode": "anim",
+        "png": "/tmp/food_qa/02_laminated_croissant_pastry_layers_anim.png",
+        "render_ms": 107.66,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.913442,
+          "mean_luma": 0.406464,
+          "min_luma": 0.076712,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_laminated_croissant_pastry_layers",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "02_laminated_croissant_pastry_layers",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 869.19,
+      "total": 927.64,
+      "validate": 6.93
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/food/wgsl/02_laminated_croissant_pastry_layers.wgsl"
+  },
+  {
+    "collection": "food",
+    "glsl": "/root/work/glsl-studies/food/lib/03_marbled_beef_muscle_and_fat.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/03_marbled_beef_muscle_and_fat.wgsl",
+        "mode": "hero",
+        "png": "/tmp/food_qa/03_marbled_beef_muscle_and_fat_hero.png",
+        "render_ms": 181.37,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.878148,
+          "mean_luma": 0.48642,
+          "min_luma": 0.113504,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_marbled_beef_muscle_and_fat",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/03_marbled_beef_muscle_and_fat.wgsl",
+        "mode": "macro",
+        "png": "/tmp/food_qa/03_marbled_beef_muscle_and_fat_macro.png",
+        "render_ms": 189.27,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.871139,
+          "mean_luma": 0.477714,
+          "min_luma": 0.172657,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_marbled_beef_muscle_and_fat",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/03_marbled_beef_muscle_and_fat.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/food_qa/03_marbled_beef_muscle_and_fat_grazing.png",
+        "render_ms": 162.66,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.871689,
+          "mean_luma": 0.311224,
+          "min_luma": 0.083645,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_marbled_beef_muscle_and_fat",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/03_marbled_beef_muscle_and_fat.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/food_qa/03_marbled_beef_muscle_and_fat_backlit.png",
+        "render_ms": 150.09,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.905599,
+          "mean_luma": 0.47896,
+          "min_luma": 0.079723,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_marbled_beef_muscle_and_fat",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/03_marbled_beef_muscle_and_fat.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/food_qa/03_marbled_beef_muscle_and_fat_grayscale.png",
+        "render_ms": 103.38,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.87451,
+          "mean_luma": 0.527734,
+          "min_luma": 0.121569,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_marbled_beef_muscle_and_fat",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/03_marbled_beef_muscle_and_fat.wgsl",
+        "mode": "anim",
+        "png": "/tmp/food_qa/03_marbled_beef_muscle_and_fat_anim.png",
+        "render_ms": 172.79,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.878982,
+          "mean_luma": 0.483456,
+          "min_luma": 0.116345,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_marbled_beef_muscle_and_fat",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "03_marbled_beef_muscle_and_fat",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1183.01,
+      "total": 1239.13,
+      "validate": 8.15
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/food/wgsl/03_marbled_beef_muscle_and_fat.wgsl"
+  },
+  {
+    "collection": "food",
+    "glsl": "/root/work/glsl-studies/food/lib/04_tempered_chocolate_snap_fracture.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/04_tempered_chocolate_snap_fracture.wgsl",
+        "mode": "hero",
+        "png": "/tmp/food_qa/04_tempered_chocolate_snap_fracture_hero.png",
+        "render_ms": 150.5,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.882353,
+          "mean_luma": 0.492994,
+          "min_luma": 0.111188,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_tempered_chocolate_snap_fracture",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/04_tempered_chocolate_snap_fracture.wgsl",
+        "mode": "macro",
+        "png": "/tmp/food_qa/04_tempered_chocolate_snap_fracture_macro.png",
+        "render_ms": 105.11,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.894118,
+          "mean_luma": 0.425986,
+          "min_luma": 0.076728,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_tempered_chocolate_snap_fracture",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/04_tempered_chocolate_snap_fracture.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/food_qa/04_tempered_chocolate_snap_fracture_grazing.png",
+        "render_ms": 134.64,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.883187,
+          "mean_luma": 0.337901,
+          "min_luma": 0.112022,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_tempered_chocolate_snap_fracture",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/04_tempered_chocolate_snap_fracture.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/food_qa/04_tempered_chocolate_snap_fracture_backlit.png",
+        "render_ms": 131.91,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.894118,
+          "mean_luma": 0.402375,
+          "min_luma": 0.107267,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_tempered_chocolate_snap_fracture",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/04_tempered_chocolate_snap_fracture.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/food_qa/04_tempered_chocolate_snap_fracture_grayscale.png",
+        "render_ms": 78.25,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.882353,
+          "mean_luma": 0.51276,
+          "min_luma": 0.113725,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_tempered_chocolate_snap_fracture",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/04_tempered_chocolate_snap_fracture.wgsl",
+        "mode": "anim",
+        "png": "/tmp/food_qa/04_tempered_chocolate_snap_fracture_anim.png",
+        "render_ms": 138.13,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.88207,
+          "mean_luma": 0.49268,
+          "min_luma": 0.111188,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_tempered_chocolate_snap_fracture",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "04_tempered_chocolate_snap_fracture",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 939.76,
+      "total": 1016.56,
+      "validate": 7.3
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/food/wgsl/04_tempered_chocolate_snap_fracture.wgsl"
+  },
+  {
+    "collection": "food",
+    "glsl": "/root/work/glsl-studies/food/lib/05_bubbling_broiled_cheese_crust.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/05_bubbling_broiled_cheese_crust.wgsl",
+        "mode": "hero",
+        "png": "/tmp/food_qa/05_bubbling_broiled_cheese_crust_hero.png",
+        "render_ms": 171.03,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.913725,
+          "mean_luma": 0.435794,
+          "min_luma": 0.060722,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_bubbling_broiled_cheese_crust",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/05_bubbling_broiled_cheese_crust.wgsl",
+        "mode": "macro",
+        "png": "/tmp/food_qa/05_bubbling_broiled_cheese_crust_macro.png",
+        "render_ms": 132.8,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.913725,
+          "mean_luma": 0.599703,
+          "min_luma": 0.128418,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_bubbling_broiled_cheese_crust",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/05_bubbling_broiled_cheese_crust.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/food_qa/05_bubbling_broiled_cheese_crust_grazing.png",
+        "render_ms": 148.67,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.913725,
+          "mean_luma": 0.350984,
+          "min_luma": 0.048973,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_bubbling_broiled_cheese_crust",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/05_bubbling_broiled_cheese_crust.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/food_qa/05_bubbling_broiled_cheese_crust_backlit.png",
+        "render_ms": 193.52,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.913725,
+          "mean_luma": 0.527626,
+          "min_luma": 0.065725,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_bubbling_broiled_cheese_crust",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/05_bubbling_broiled_cheese_crust.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/food_qa/05_bubbling_broiled_cheese_crust_grayscale.png",
+        "render_ms": 96.72,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.913725,
+          "mean_luma": 0.444611,
+          "min_luma": 0.066667,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_bubbling_broiled_cheese_crust",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/05_bubbling_broiled_cheese_crust.wgsl",
+        "mode": "anim",
+        "png": "/tmp/food_qa/05_bubbling_broiled_cheese_crust_anim.png",
+        "render_ms": 159.05,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.913725,
+          "mean_luma": 0.436125,
+          "min_luma": 0.059585,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_bubbling_broiled_cheese_crust",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "05_bubbling_broiled_cheese_crust",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1114.7,
+      "total": 1168.34,
+      "validate": 7.39
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/food/wgsl/05_bubbling_broiled_cheese_crust.wgsl"
+  },
+  {
+    "collection": "food",
+    "glsl": "/root/work/glsl-studies/food/lib/06_espresso_crema_and_latte_art.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/06_espresso_crema_and_latte_art.wgsl",
+        "mode": "hero",
+        "png": "/tmp/food_qa/06_espresso_crema_and_latte_art_hero.png",
+        "render_ms": 292.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.2258,
+          "max_luma": 0.999717,
+          "mean_luma": 0.674488,
+          "min_luma": 0.131064,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_espresso_crema_and_latte_art",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/06_espresso_crema_and_latte_art.wgsl",
+        "mode": "macro",
+        "png": "/tmp/food_qa/06_espresso_crema_and_latte_art_macro.png",
+        "render_ms": 209.88,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.995795,
+          "mean_luma": 0.70402,
+          "min_luma": 0.368948,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_espresso_crema_and_latte_art",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/06_espresso_crema_and_latte_art.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/food_qa/06_espresso_crema_and_latte_art_grazing.png",
+        "render_ms": 115.68,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0808,
+          "max_luma": 1.0,
+          "mean_luma": 0.64447,
+          "min_luma": 0.1473,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_espresso_crema_and_latte_art",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/06_espresso_crema_and_latte_art.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/food_qa/06_espresso_crema_and_latte_art_backlit.png",
+        "render_ms": 126.0,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.992707,
+          "mean_luma": 0.67902,
+          "min_luma": 0.111739,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_espresso_crema_and_latte_art",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/06_espresso_crema_and_latte_art.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/food_qa/06_espresso_crema_and_latte_art_grayscale.png",
+        "render_ms": 74.52,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.992157,
+          "mean_luma": 0.673466,
+          "min_luma": 0.145098,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_espresso_crema_and_latte_art",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/06_espresso_crema_and_latte_art.wgsl",
+        "mode": "anim",
+        "png": "/tmp/food_qa/06_espresso_crema_and_latte_art_anim.png",
+        "render_ms": 119.3,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.2263,
+          "max_luma": 0.999717,
+          "mean_luma": 0.674489,
+          "min_luma": 0.131064,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_espresso_crema_and_latte_art",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "06_espresso_crema_and_latte_art",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1146.53,
+      "total": 1201.71,
+      "validate": 7.47
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/food/wgsl/06_espresso_crema_and_latte_art.wgsl"
+  },
+  {
+    "collection": "food",
+    "glsl": "/root/work/glsl-studies/food/lib/07_caramelized_creme_brulee_crack.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/07_caramelized_creme_brulee_crack.wgsl",
+        "mode": "hero",
+        "png": "/tmp/food_qa/07_caramelized_creme_brulee_crack_hero.png",
+        "render_ms": 204.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960501,
+          "mean_luma": 0.632009,
+          "min_luma": 0.126041,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_caramelized_creme_brulee_crack",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/07_caramelized_creme_brulee_crack.wgsl",
+        "mode": "macro",
+        "png": "/tmp/food_qa/07_caramelized_creme_brulee_crack_macro.png",
+        "render_ms": 204.01,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964423,
+          "mean_luma": 0.667402,
+          "min_luma": 0.168395,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_caramelized_creme_brulee_crack",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/07_caramelized_creme_brulee_crack.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/food_qa/07_caramelized_creme_brulee_crack_grazing.png",
+        "render_ms": 201.07,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.576026,
+          "min_luma": 0.117009,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_caramelized_creme_brulee_crack",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/07_caramelized_creme_brulee_crack.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/food_qa/07_caramelized_creme_brulee_crack_backlit.png",
+        "render_ms": 193.5,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.616261,
+          "min_luma": 0.105599,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_caramelized_creme_brulee_crack",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/07_caramelized_creme_brulee_crack.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/food_qa/07_caramelized_creme_brulee_crack_grayscale.png",
+        "render_ms": 116.16,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.658016,
+          "min_luma": 0.133333,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_caramelized_creme_brulee_crack",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/07_caramelized_creme_brulee_crack.wgsl",
+        "mode": "anim",
+        "png": "/tmp/food_qa/07_caramelized_creme_brulee_crack_anim.png",
+        "render_ms": 200.06,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.961335,
+          "mean_luma": 0.628064,
+          "min_luma": 0.126041,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_caramelized_creme_brulee_crack",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "07_caramelized_creme_brulee_crack",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1332.25,
+      "total": 1387.59,
+      "validate": 7.14
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/food/wgsl/07_caramelized_creme_brulee_crack.wgsl"
+  },
+  {
+    "collection": "food",
+    "glsl": "/root/work/glsl-studies/food/lib/08_whipped_meringue_ribbon_peaks.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/08_whipped_meringue_ribbon_peaks.wgsl",
+        "mode": "hero",
+        "png": "/tmp/food_qa/08_whipped_meringue_ribbon_peaks_hero.png",
+        "render_ms": 150.26,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.909521,
+          "mean_luma": 0.495588,
+          "min_luma": 0.094118,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_whipped_meringue_ribbon_peaks",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/08_whipped_meringue_ribbon_peaks.wgsl",
+        "mode": "macro",
+        "png": "/tmp/food_qa/08_whipped_meringue_ribbon_peaks_macro.png",
+        "render_ms": 142.52,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.913442,
+          "mean_luma": 0.630321,
+          "min_luma": 0.281818,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_whipped_meringue_ribbon_peaks",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/08_whipped_meringue_ribbon_peaks.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/food_qa/08_whipped_meringue_ribbon_peaks_grazing.png",
+        "render_ms": 128.55,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.913442,
+          "mean_luma": 0.36444,
+          "min_luma": 0.090196,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_whipped_meringue_ribbon_peaks",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/08_whipped_meringue_ribbon_peaks.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/food_qa/08_whipped_meringue_ribbon_peaks_backlit.png",
+        "render_ms": 140.18,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.921569,
+          "mean_luma": 0.441163,
+          "min_luma": 0.090196,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_whipped_meringue_ribbon_peaks",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/08_whipped_meringue_ribbon_peaks.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/food_qa/08_whipped_meringue_ribbon_peaks_grayscale.png",
+        "render_ms": 86.51,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.909804,
+          "mean_luma": 0.504151,
+          "min_luma": 0.094118,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_whipped_meringue_ribbon_peaks",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/08_whipped_meringue_ribbon_peaks.wgsl",
+        "mode": "anim",
+        "png": "/tmp/food_qa/08_whipped_meringue_ribbon_peaks_anim.png",
+        "render_ms": 140.87,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.909521,
+          "mean_luma": 0.494229,
+          "min_luma": 0.094118,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_whipped_meringue_ribbon_peaks",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_whipped_meringue_ribbon_peaks",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1001.36,
+      "total": 1055.26,
+      "validate": 5.71
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/food/wgsl/08_whipped_meringue_ribbon_peaks.wgsl"
+  },
+  {
+    "collection": "food",
+    "glsl": "/root/work/glsl-studies/food/lib/09_crystallized_rock_candy_stick.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/09_crystallized_rock_candy_stick.wgsl",
+        "mode": "hero",
+        "png": "/tmp/food_qa/09_crystallized_rock_candy_stick_hero.png",
+        "render_ms": 134.5,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.984314,
+          "mean_luma": 0.744553,
+          "min_luma": 0.192991,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_crystallized_rock_candy_stick",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/09_crystallized_rock_candy_stick.wgsl",
+        "mode": "macro",
+        "png": "/tmp/food_qa/09_crystallized_rock_candy_stick_macro.png",
+        "render_ms": 141.23,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.984314,
+          "mean_luma": 0.676063,
+          "min_luma": 0.169461,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_crystallized_rock_candy_stick",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/09_crystallized_rock_candy_stick.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/food_qa/09_crystallized_rock_candy_stick_grazing.png",
+        "render_ms": 114.07,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.969147,
+          "mean_luma": 0.596068,
+          "min_luma": 0.184864,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_crystallized_rock_candy_stick",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/09_crystallized_rock_candy_stick.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/food_qa/09_crystallized_rock_candy_stick_backlit.png",
+        "render_ms": 143.39,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.984314,
+          "mean_luma": 0.738654,
+          "min_luma": 0.189069,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_crystallized_rock_candy_stick",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/09_crystallized_rock_candy_stick.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/food_qa/09_crystallized_rock_candy_stick_grayscale.png",
+        "render_ms": 76.9,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.984314,
+          "mean_luma": 0.734071,
+          "min_luma": 0.192157,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_crystallized_rock_candy_stick",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/09_crystallized_rock_candy_stick.wgsl",
+        "mode": "anim",
+        "png": "/tmp/food_qa/09_crystallized_rock_candy_stick_anim.png",
+        "render_ms": 127.91,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.984314,
+          "mean_luma": 0.744743,
+          "min_luma": 0.192991,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_crystallized_rock_candy_stick",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "09_crystallized_rock_candy_stick",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 952.08,
+      "total": 1010.42,
+      "validate": 6.88
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/food/wgsl/09_crystallized_rock_candy_stick.wgsl"
+  },
+  {
+    "collection": "food",
+    "glsl": "/root/work/glsl-studies/food/lib/10_deep_fried_blistered_batter.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/10_deep_fried_blistered_batter.wgsl",
+        "mode": "hero",
+        "png": "/tmp/food_qa/10_deep_fried_blistered_batter_hero.png",
+        "render_ms": 180.34,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.926025,
+          "mean_luma": 0.521721,
+          "min_luma": 0.211965,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_deep_fried_blistered_batter",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/10_deep_fried_blistered_batter.wgsl",
+        "mode": "macro",
+        "png": "/tmp/food_qa/10_deep_fried_blistered_batter_macro.png",
+        "render_ms": 195.15,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.886762,
+          "mean_luma": 0.735547,
+          "min_luma": 0.192089,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_deep_fried_blistered_batter",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/10_deep_fried_blistered_batter.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/food_qa/10_deep_fried_blistered_batter_grazing.png",
+        "render_ms": 155.1,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.898842,
+          "mean_luma": 0.359522,
+          "min_luma": 0.132998,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_deep_fried_blistered_batter",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/10_deep_fried_blistered_batter.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/food_qa/10_deep_fried_blistered_batter_backlit.png",
+        "render_ms": 174.2,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.944815,
+          "mean_luma": 0.542283,
+          "min_luma": 0.175585,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_deep_fried_blistered_batter",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/10_deep_fried_blistered_batter.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/food_qa/10_deep_fried_blistered_batter_grayscale.png",
+        "render_ms": 102.55,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.921569,
+          "mean_luma": 0.546313,
+          "min_luma": 0.211765,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_deep_fried_blistered_batter",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "food",
+        "file": "/root/work/glsl-studies/food/wgsl/10_deep_fried_blistered_batter.wgsl",
+        "mode": "anim",
+        "png": "/tmp/food_qa/10_deep_fried_blistered_batter_anim.png",
+        "render_ms": 174.81,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.922104,
+          "mean_luma": 0.524136,
+          "min_luma": 0.211965,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_deep_fried_blistered_batter",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "10_deep_fried_blistered_batter",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1183.56,
+      "total": 1236.02,
+      "validate": 6.33
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/food/wgsl/10_deep_fried_blistered_batter.wgsl"
+  }
+]

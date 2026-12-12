@@ -1,0 +1,1372 @@
+[
+  {
+    "collection": "thermal",
+    "glsl": "/root/work/glsl-studies/thermal/lib/01_pahoehoe_lava_crust_folding.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/01_pahoehoe_lava_crust_folding.wgsl",
+        "mode": "hero",
+        "png": "/tmp/thermal_qa/01_pahoehoe_lava_crust_folding_hero.png",
+        "render_ms": 669.35,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.892267,
+          "mean_luma": 0.26481,
+          "min_luma": 0.05098,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_pahoehoe_lava_crust_folding",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/01_pahoehoe_lava_crust_folding.wgsl",
+        "mode": "macro",
+        "png": "/tmp/thermal_qa/01_pahoehoe_lava_crust_folding_macro.png",
+        "render_ms": 120.71,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.828971,
+          "mean_luma": 0.269176,
+          "min_luma": 0.114497,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_pahoehoe_lava_crust_folding",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/01_pahoehoe_lava_crust_folding.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/thermal_qa/01_pahoehoe_lava_crust_folding_grazing.png",
+        "render_ms": 163.5,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.892267,
+          "mean_luma": 0.196845,
+          "min_luma": 0.05098,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_pahoehoe_lava_crust_folding",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/01_pahoehoe_lava_crust_folding.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/thermal_qa/01_pahoehoe_lava_crust_folding_backlit.png",
+        "render_ms": 168.14,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.89255,
+          "mean_luma": 0.317428,
+          "min_luma": 0.05098,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_pahoehoe_lava_crust_folding",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/01_pahoehoe_lava_crust_folding.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/thermal_qa/01_pahoehoe_lava_crust_folding_grayscale.png",
+        "render_ms": 125.38,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.796078,
+          "mean_luma": 0.596814,
+          "min_luma": 0.05098,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_pahoehoe_lava_crust_folding",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/01_pahoehoe_lava_crust_folding.wgsl",
+        "mode": "anim",
+        "png": "/tmp/thermal_qa/01_pahoehoe_lava_crust_folding_anim.png",
+        "render_ms": 195.33,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.884664,
+          "mean_luma": 0.267786,
+          "min_luma": 0.05098,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_pahoehoe_lava_crust_folding",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "01_pahoehoe_lava_crust_folding",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3543.59,
+      "total": 3648.57,
+      "validate": 58.72
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/thermal/wgsl/01_pahoehoe_lava_crust_folding.wgsl"
+  },
+  {
+    "collection": "thermal",
+    "glsl": "/root/work/glsl-studies/thermal/lib/02_steel_heat_tempering_oxide_band.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/02_steel_heat_tempering_oxide_band.wgsl",
+        "mode": "hero",
+        "png": "/tmp/thermal_qa/02_steel_heat_tempering_oxide_band_hero.png",
+        "render_ms": 119.53,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.969461,
+          "mean_luma": 0.473703,
+          "min_luma": 0.07451,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_steel_heat_tempering_oxide_band",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/02_steel_heat_tempering_oxide_band.wgsl",
+        "mode": "macro",
+        "png": "/tmp/thermal_qa/02_steel_heat_tempering_oxide_band_macro.png",
+        "render_ms": 124.09,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.955998,
+          "mean_luma": 0.576753,
+          "min_luma": 0.14298,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_steel_heat_tempering_oxide_band",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/02_steel_heat_tempering_oxide_band.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/thermal_qa/02_steel_heat_tempering_oxide_band_grazing.png",
+        "render_ms": 98.44,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.953224,
+          "mean_luma": 0.396768,
+          "min_luma": 0.084283,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_steel_heat_tempering_oxide_band",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/02_steel_heat_tempering_oxide_band.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/thermal_qa/02_steel_heat_tempering_oxide_band_backlit.png",
+        "render_ms": 105.31,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.972549,
+          "mean_luma": 0.430764,
+          "min_luma": 0.082595,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_steel_heat_tempering_oxide_band",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/02_steel_heat_tempering_oxide_band.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/thermal_qa/02_steel_heat_tempering_oxide_band_grayscale.png",
+        "render_ms": 65.99,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.478431,
+          "min_luma": 0.086275,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_steel_heat_tempering_oxide_band",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/02_steel_heat_tempering_oxide_band.wgsl",
+        "mode": "anim",
+        "png": "/tmp/thermal_qa/02_steel_heat_tempering_oxide_band_anim.png",
+        "render_ms": 108.83,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.969461,
+          "mean_luma": 0.473703,
+          "min_luma": 0.07451,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_steel_heat_tempering_oxide_band",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "02_steel_heat_tempering_oxide_band",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1256.33,
+      "total": 1307.48,
+      "validate": 4.19
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/thermal/wgsl/02_steel_heat_tempering_oxide_band.wgsl"
+  },
+  {
+    "collection": "thermal",
+    "glsl": "/root/work/glsl-studies/thermal/lib/03_lichtenberg_electrical_breakdown.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/03_lichtenberg_electrical_breakdown.wgsl",
+        "mode": "hero",
+        "png": "/tmp/thermal_qa/03_lichtenberg_electrical_breakdown_hero.png",
+        "render_ms": 147.49,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.968627,
+          "mean_luma": 0.269616,
+          "min_luma": 0.129726,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_lichtenberg_electrical_breakdown",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/03_lichtenberg_electrical_breakdown.wgsl",
+        "mode": "macro",
+        "png": "/tmp/thermal_qa/03_lichtenberg_electrical_breakdown_macro.png",
+        "render_ms": 172.91,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.92918,
+          "mean_luma": 0.381367,
+          "min_luma": 0.132814,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_lichtenberg_electrical_breakdown",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/03_lichtenberg_electrical_breakdown.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/thermal_qa/03_lichtenberg_electrical_breakdown_grazing.png",
+        "render_ms": 118.75,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.944264,
+          "mean_luma": 0.226769,
+          "min_luma": 0.10226,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_lichtenberg_electrical_breakdown",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/03_lichtenberg_electrical_breakdown.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/thermal_qa/03_lichtenberg_electrical_breakdown_backlit.png",
+        "render_ms": 119.81,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.968627,
+          "mean_luma": 0.60447,
+          "min_luma": 0.144579,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_lichtenberg_electrical_breakdown",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/03_lichtenberg_electrical_breakdown.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/thermal_qa/03_lichtenberg_electrical_breakdown_grayscale.png",
+        "render_ms": 75.88,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.968627,
+          "mean_luma": 0.190158,
+          "min_luma": 0.098039,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_lichtenberg_electrical_breakdown",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/03_lichtenberg_electrical_breakdown.wgsl",
+        "mode": "anim",
+        "png": "/tmp/thermal_qa/03_lichtenberg_electrical_breakdown_anim.png",
+        "render_ms": 134.63,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.968627,
+          "mean_luma": 0.267453,
+          "min_luma": 0.129726,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_lichtenberg_electrical_breakdown",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "03_lichtenberg_electrical_breakdown",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1290.72,
+      "total": 1333.46,
+      "validate": 4.46
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/thermal/wgsl/03_lichtenberg_electrical_breakdown.wgsl"
+  },
+  {
+    "collection": "thermal",
+    "glsl": "/root/work/glsl-studies/thermal/lib/04_laminar_to_turbulent_candle_flame.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/04_laminar_to_turbulent_candle_flame.wgsl",
+        "mode": "hero",
+        "png": "/tmp/thermal_qa/04_laminar_to_turbulent_candle_flame_hero.png",
+        "render_ms": 97.24,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.972549,
+          "mean_luma": 0.367809,
+          "min_luma": 0.046472,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_laminar_to_turbulent_candle_flame",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/04_laminar_to_turbulent_candle_flame.wgsl",
+        "mode": "macro",
+        "png": "/tmp/thermal_qa/04_laminar_to_turbulent_candle_flame_macro.png",
+        "render_ms": 81.23,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.972266,
+          "mean_luma": 0.740087,
+          "min_luma": 0.208794,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_laminar_to_turbulent_candle_flame",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/04_laminar_to_turbulent_candle_flame.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/thermal_qa/04_laminar_to_turbulent_candle_flame_grazing.png",
+        "render_ms": 78.86,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.965524,
+          "mean_luma": 0.261224,
+          "min_luma": 0.057387,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_laminar_to_turbulent_candle_flame",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/04_laminar_to_turbulent_candle_flame.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/thermal_qa/04_laminar_to_turbulent_candle_flame_backlit.png",
+        "render_ms": 75.1,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.972549,
+          "mean_luma": 0.761446,
+          "min_luma": 0.29632,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_laminar_to_turbulent_candle_flame",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/04_laminar_to_turbulent_candle_flame.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/thermal_qa/04_laminar_to_turbulent_candle_flame_grayscale.png",
+        "render_ms": 40.61,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.972549,
+          "mean_luma": 0.359931,
+          "min_luma": 0.043137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_laminar_to_turbulent_candle_flame",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/04_laminar_to_turbulent_candle_flame.wgsl",
+        "mode": "anim",
+        "png": "/tmp/thermal_qa/04_laminar_to_turbulent_candle_flame_anim.png",
+        "render_ms": 83.1,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.972549,
+          "mean_luma": 0.368107,
+          "min_luma": 0.046472,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_laminar_to_turbulent_candle_flame",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "04_laminar_to_turbulent_candle_flame",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1286.66,
+      "total": 1356.0,
+      "validate": 5.03
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/thermal/wgsl/04_laminar_to_turbulent_candle_flame.wgsl"
+  },
+  {
+    "collection": "thermal",
+    "glsl": "/root/work/glsl-studies/thermal/lib/05_jacobs_ladder_plasma_arc.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/05_jacobs_ladder_plasma_arc.wgsl",
+        "mode": "hero",
+        "png": "/tmp/thermal_qa/05_jacobs_ladder_plasma_arc_hero.png",
+        "render_ms": 112.33,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.497843,
+          "min_luma": 0.043137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_jacobs_ladder_plasma_arc",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/05_jacobs_ladder_plasma_arc.wgsl",
+        "mode": "macro",
+        "png": "/tmp/thermal_qa/05_jacobs_ladder_plasma_arc_macro.png",
+        "render_ms": 117.81,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.937255,
+          "mean_luma": 0.613557,
+          "min_luma": 0.091335,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_jacobs_ladder_plasma_arc",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/05_jacobs_ladder_plasma_arc.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/thermal_qa/05_jacobs_ladder_plasma_arc_grazing.png",
+        "render_ms": 103.66,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.95658,
+          "mean_luma": 0.470382,
+          "min_luma": 0.043137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_jacobs_ladder_plasma_arc",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/05_jacobs_ladder_plasma_arc.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/thermal_qa/05_jacobs_ladder_plasma_arc_backlit.png",
+        "render_ms": 86.64,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.829878,
+          "min_luma": 0.043137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_jacobs_ladder_plasma_arc",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/05_jacobs_ladder_plasma_arc.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/thermal_qa/05_jacobs_ladder_plasma_arc_grayscale.png",
+        "render_ms": 55.33,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.945098,
+          "mean_luma": 0.62141,
+          "min_luma": 0.066667,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_jacobs_ladder_plasma_arc",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/05_jacobs_ladder_plasma_arc.wgsl",
+        "mode": "anim",
+        "png": "/tmp/thermal_qa/05_jacobs_ladder_plasma_arc_anim.png",
+        "render_ms": 100.78,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.948453,
+          "mean_luma": 0.498434,
+          "min_luma": 0.043137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_jacobs_ladder_plasma_arc",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "05_jacobs_ladder_plasma_arc",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1351.41,
+      "total": 1401.95,
+      "validate": 5.44
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/thermal/wgsl/05_jacobs_ladder_plasma_arc.wgsl"
+  },
+  {
+    "collection": "thermal",
+    "glsl": "/root/work/glsl-studies/thermal/lib/06_cooling_blackbody_ember_cracks.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/06_cooling_blackbody_ember_cracks.wgsl",
+        "mode": "hero",
+        "png": "/tmp/thermal_qa/06_cooling_blackbody_ember_cracks_hero.png",
+        "render_ms": 454.02,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.930617,
+          "mean_luma": 0.29831,
+          "min_luma": 0.047059,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_cooling_blackbody_ember_cracks",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/06_cooling_blackbody_ember_cracks.wgsl",
+        "mode": "macro",
+        "png": "/tmp/thermal_qa/06_cooling_blackbody_ember_cracks_macro.png",
+        "render_ms": 173.13,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.824615,
+          "mean_luma": 0.317022,
+          "min_luma": 0.047059,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_cooling_blackbody_ember_cracks",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/06_cooling_blackbody_ember_cracks.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/thermal_qa/06_cooling_blackbody_ember_cracks_grazing.png",
+        "render_ms": 163.26,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.930617,
+          "mean_luma": 0.285108,
+          "min_luma": 0.047059,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_cooling_blackbody_ember_cracks",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/06_cooling_blackbody_ember_cracks.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/thermal_qa/06_cooling_blackbody_ember_cracks_backlit.png",
+        "render_ms": 169.16,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.930334,
+          "mean_luma": 0.342061,
+          "min_luma": 0.047059,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_cooling_blackbody_ember_cracks",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/06_cooling_blackbody_ember_cracks.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/thermal_qa/06_cooling_blackbody_ember_cracks_grayscale.png",
+        "render_ms": 114.82,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.901961,
+          "mean_luma": 0.435961,
+          "min_luma": 0.05098,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_cooling_blackbody_ember_cracks",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/06_cooling_blackbody_ember_cracks.wgsl",
+        "mode": "anim",
+        "png": "/tmp/thermal_qa/06_cooling_blackbody_ember_cracks_anim.png",
+        "render_ms": 158.89,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.921327,
+          "mean_luma": 0.297735,
+          "min_luma": 0.047059,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_cooling_blackbody_ember_cracks",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "06_cooling_blackbody_ember_cracks",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3003.67,
+      "total": 3053.2,
+      "validate": 4.59
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/thermal/wgsl/06_cooling_blackbody_ember_cracks.wgsl"
+  },
+  {
+    "collection": "thermal",
+    "glsl": "/root/work/glsl-studies/thermal/lib/07_thermal_schlieren_mirage_plume.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/07_thermal_schlieren_mirage_plume.wgsl",
+        "mode": "hero",
+        "png": "/tmp/thermal_qa/07_thermal_schlieren_mirage_plume_hero.png",
+        "render_ms": 110.86,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.422259,
+          "min_luma": 0.096032,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_thermal_schlieren_mirage_plume",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/07_thermal_schlieren_mirage_plume.wgsl",
+        "mode": "macro",
+        "png": "/tmp/thermal_qa/07_thermal_schlieren_mirage_plume_macro.png",
+        "render_ms": 94.68,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.916117,
+          "mean_luma": 0.397856,
+          "min_luma": 0.088189,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_thermal_schlieren_mirage_plume",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/07_thermal_schlieren_mirage_plume.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/thermal_qa/07_thermal_schlieren_mirage_plume_grazing.png",
+        "render_ms": 98.39,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.340473,
+          "min_luma": 0.07451,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_thermal_schlieren_mirage_plume",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/07_thermal_schlieren_mirage_plume.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/thermal_qa/07_thermal_schlieren_mirage_plume_backlit.png",
+        "render_ms": 109.19,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.945098,
+          "mean_luma": 0.616419,
+          "min_luma": 0.070588,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_thermal_schlieren_mirage_plume",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/07_thermal_schlieren_mirage_plume.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/thermal_qa/07_thermal_schlieren_mirage_plume_grayscale.png",
+        "render_ms": 68.55,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.425492,
+          "min_luma": 0.098039,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_thermal_schlieren_mirage_plume",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/07_thermal_schlieren_mirage_plume.wgsl",
+        "mode": "anim",
+        "png": "/tmp/thermal_qa/07_thermal_schlieren_mirage_plume_anim.png",
+        "render_ms": 106.31,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.422656,
+          "min_luma": 0.096032,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_thermal_schlieren_mirage_plume",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "07_thermal_schlieren_mirage_plume",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1514.1,
+      "total": 1565.3,
+      "validate": 4.33
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/thermal/wgsl/07_thermal_schlieren_mirage_plume.wgsl"
+  },
+  {
+    "collection": "thermal",
+    "glsl": "/root/work/glsl-studies/thermal/lib/08_incandescent_coiled_tungsten_filament.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/08_incandescent_coiled_tungsten_filament.wgsl",
+        "mode": "hero",
+        "png": "/tmp/thermal_qa/08_incandescent_coiled_tungsten_filament_hero.png",
+        "render_ms": 99.51,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.972549,
+          "mean_luma": 0.344358,
+          "min_luma": 0.05098,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_incandescent_coiled_tungsten_filament",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/08_incandescent_coiled_tungsten_filament.wgsl",
+        "mode": "macro",
+        "png": "/tmp/thermal_qa/08_incandescent_coiled_tungsten_filament_macro.png",
+        "render_ms": 75.2,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.972549,
+          "mean_luma": 0.582521,
+          "min_luma": 0.189788,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_incandescent_coiled_tungsten_filament",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/08_incandescent_coiled_tungsten_filament.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/thermal_qa/08_incandescent_coiled_tungsten_filament_grazing.png",
+        "render_ms": 86.38,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.972549,
+          "mean_luma": 0.342114,
+          "min_luma": 0.05098,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_incandescent_coiled_tungsten_filament",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/08_incandescent_coiled_tungsten_filament.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/thermal_qa/08_incandescent_coiled_tungsten_filament_backlit.png",
+        "render_ms": 55.06,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.972549,
+          "mean_luma": 0.861689,
+          "min_luma": 0.05098,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_incandescent_coiled_tungsten_filament",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/08_incandescent_coiled_tungsten_filament.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/thermal_qa/08_incandescent_coiled_tungsten_filament_grayscale.png",
+        "render_ms": 47.6,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.929412,
+          "mean_luma": 0.59913,
+          "min_luma": 0.05098,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_incandescent_coiled_tungsten_filament",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/08_incandescent_coiled_tungsten_filament.wgsl",
+        "mode": "anim",
+        "png": "/tmp/thermal_qa/08_incandescent_coiled_tungsten_filament_anim.png",
+        "render_ms": 88.19,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.972549,
+          "mean_luma": 0.344253,
+          "min_luma": 0.05098,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_incandescent_coiled_tungsten_filament",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_incandescent_coiled_tungsten_filament",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1047.48,
+      "total": 1097.97,
+      "validate": 4.47
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/thermal/wgsl/08_incandescent_coiled_tungsten_filament.wgsl"
+  },
+  {
+    "collection": "thermal",
+    "glsl": "/root/work/glsl-studies/thermal/lib/09_welding_arc_and_molten_slag_pool.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/09_welding_arc_and_molten_slag_pool.wgsl",
+        "mode": "hero",
+        "png": "/tmp/thermal_qa/09_welding_arc_and_molten_slag_pool_hero.png",
+        "render_ms": 148.21,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.522218,
+          "min_luma": 0.082353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_welding_arc_and_molten_slag_pool",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/09_welding_arc_and_molten_slag_pool.wgsl",
+        "mode": "macro",
+        "png": "/tmp/thermal_qa/09_welding_arc_and_molten_slag_pool_macro.png",
+        "render_ms": 117.12,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.650151,
+          "min_luma": 0.082353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_welding_arc_and_molten_slag_pool",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/09_welding_arc_and_molten_slag_pool.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/thermal_qa/09_welding_arc_and_molten_slag_pool_grazing.png",
+        "render_ms": 139.94,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.387952,
+          "min_luma": 0.082353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_welding_arc_and_molten_slag_pool",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/09_welding_arc_and_molten_slag_pool.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/thermal_qa/09_welding_arc_and_molten_slag_pool_backlit.png",
+        "render_ms": 130.12,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.426651,
+          "min_luma": 0.082353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_welding_arc_and_molten_slag_pool",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/09_welding_arc_and_molten_slag_pool.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/thermal_qa/09_welding_arc_and_molten_slag_pool_grayscale.png",
+        "render_ms": 46.73,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.937255,
+          "mean_luma": 0.657916,
+          "min_luma": 0.082353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_welding_arc_and_molten_slag_pool",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/09_welding_arc_and_molten_slag_pool.wgsl",
+        "mode": "anim",
+        "png": "/tmp/thermal_qa/09_welding_arc_and_molten_slag_pool_anim.png",
+        "render_ms": 135.66,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.522232,
+          "min_luma": 0.082353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_welding_arc_and_molten_slag_pool",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "09_welding_arc_and_molten_slag_pool",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1570.14,
+      "total": 1621.21,
+      "validate": 5.79
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/thermal/wgsl/09_welding_arc_and_molten_slag_pool.wgsl"
+  },
+  {
+    "collection": "thermal",
+    "glsl": "/root/work/glsl-studies/thermal/lib/10_corona_discharge_on_high_voltage_tip.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/10_corona_discharge_on_high_voltage_tip.wgsl",
+        "mode": "hero",
+        "png": "/tmp/thermal_qa/10_corona_discharge_on_high_voltage_tip_hero.png",
+        "render_ms": 102.04,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.271932,
+          "min_luma": 0.070871,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_corona_discharge_on_high_voltage_tip",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/10_corona_discharge_on_high_voltage_tip.wgsl",
+        "mode": "macro",
+        "png": "/tmp/thermal_qa/10_corona_discharge_on_high_voltage_tip_macro.png",
+        "render_ms": 61.89,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.224626,
+          "min_luma": 0.129711,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_corona_discharge_on_high_voltage_tip",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/10_corona_discharge_on_high_voltage_tip.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/thermal_qa/10_corona_discharge_on_high_voltage_tip_grazing.png",
+        "render_ms": 92.75,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.242496,
+          "min_luma": 0.059107,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_corona_discharge_on_high_voltage_tip",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/10_corona_discharge_on_high_voltage_tip.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/thermal_qa/10_corona_discharge_on_high_voltage_tip_backlit.png",
+        "render_ms": 99.42,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.594455,
+          "min_luma": 0.063028,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_corona_discharge_on_high_voltage_tip",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/10_corona_discharge_on_high_voltage_tip.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/thermal_qa/10_corona_discharge_on_high_voltage_tip_grayscale.png",
+        "render_ms": 57.85,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.322855,
+          "min_luma": 0.078431,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_corona_discharge_on_high_voltage_tip",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "thermal",
+        "file": "/root/work/glsl-studies/thermal/wgsl/10_corona_discharge_on_high_voltage_tip.wgsl",
+        "mode": "anim",
+        "png": "/tmp/thermal_qa/10_corona_discharge_on_high_voltage_tip_anim.png",
+        "render_ms": 92.63,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.272207,
+          "min_luma": 0.070871,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_corona_discharge_on_high_voltage_tip",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "10_corona_discharge_on_high_voltage_tip",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1087.77,
+      "total": 1137.45,
+      "validate": 5.24
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/thermal/wgsl/10_corona_discharge_on_high_voltage_tip.wgsl"
+  }
+]

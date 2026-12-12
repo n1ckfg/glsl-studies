@@ -1,0 +1,1372 @@
+[
+  {
+    "collection": "vfx_palette",
+    "glsl": "/root/work/glsl-studies/vfx_palette/lib/01_arcane_slash_arc.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/01_arcane_slash_arc.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_palette_qa/01_arcane_slash_arc_hero.png",
+        "render_ms": 294.59,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.011,
+          "max_luma": 1.0,
+          "mean_luma": 0.280066,
+          "min_luma": 0.047389,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_arcane_slash_arc",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/01_arcane_slash_arc.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_palette_qa/01_arcane_slash_arc_macro.png",
+        "render_ms": 66.36,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0594,
+          "max_luma": 1.0,
+          "mean_luma": 0.629923,
+          "min_luma": 0.082431,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_arcane_slash_arc",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/01_arcane_slash_arc.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_palette_qa/01_arcane_slash_arc_grazing.png",
+        "render_ms": 78.01,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0106,
+          "max_luma": 1.0,
+          "mean_luma": 0.28883,
+          "min_luma": 0.051027,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_arcane_slash_arc",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/01_arcane_slash_arc.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_palette_qa/01_arcane_slash_arc_backlit.png",
+        "render_ms": 88.65,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0831,
+          "max_luma": 1.0,
+          "mean_luma": 0.383431,
+          "min_luma": 0.047106,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_arcane_slash_arc",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/01_arcane_slash_arc.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_palette_qa/01_arcane_slash_arc_grayscale.png",
+        "render_ms": 39.98,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.988235,
+          "mean_luma": 0.613054,
+          "min_luma": 0.203922,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_arcane_slash_arc",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/01_arcane_slash_arc.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_palette_qa/01_arcane_slash_arc_anim.png",
+        "render_ms": 75.85,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0073,
+          "max_luma": 1.0,
+          "mean_luma": 0.27774,
+          "min_luma": 0.047106,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_arcane_slash_arc",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "01_arcane_slash_arc",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 991.21,
+      "total": 1036.73,
+      "validate": 25.93
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_palette/wgsl/01_arcane_slash_arc.wgsl"
+  },
+  {
+    "collection": "vfx_palette",
+    "glsl": "/root/work/glsl-studies/vfx_palette/lib/02_arcane_shield_hex_barrier.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/02_arcane_shield_hex_barrier.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_palette_qa/02_arcane_shield_hex_barrier_hero.png",
+        "render_ms": 82.63,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.987155,
+          "mean_luma": 0.363985,
+          "min_luma": 0.045989,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_arcane_shield_hex_barrier",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/02_arcane_shield_hex_barrier.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_palette_qa/02_arcane_shield_hex_barrier_macro.png",
+        "render_ms": 82.12,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.971468,
+          "mean_luma": 0.687254,
+          "min_luma": 0.285747,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_arcane_shield_hex_barrier",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/02_arcane_shield_hex_barrier.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_palette_qa/02_arcane_shield_hex_barrier_grazing.png",
+        "render_ms": 76.45,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.987438,
+          "mean_luma": 0.361131,
+          "min_luma": 0.042618,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_arcane_shield_hex_barrier",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/02_arcane_shield_hex_barrier.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_palette_qa/02_arcane_shield_hex_barrier_backlit.png",
+        "render_ms": 82.96,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.988271,
+          "mean_luma": 0.387772,
+          "min_luma": 0.046823,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_arcane_shield_hex_barrier",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/02_arcane_shield_hex_barrier.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_palette_qa/02_arcane_shield_hex_barrier_grayscale.png",
+        "render_ms": 33.63,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.937255,
+          "mean_luma": 0.345658,
+          "min_luma": 0.105882,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_arcane_shield_hex_barrier",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/02_arcane_shield_hex_barrier.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_palette_qa/02_arcane_shield_hex_barrier_anim.png",
+        "render_ms": 76.43,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.983516,
+          "mean_luma": 0.367644,
+          "min_luma": 0.045989,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_arcane_shield_hex_barrier",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "02_arcane_shield_hex_barrier",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 540.65,
+      "total": 560.79,
+      "validate": 3.05
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_palette/wgsl/02_arcane_shield_hex_barrier.wgsl"
+  },
+  {
+    "collection": "vfx_palette",
+    "glsl": "/root/work/glsl-studies/vfx_palette/lib/03_arcane_blink_teleport_burst.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/03_arcane_blink_teleport_burst.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_palette_qa/03_arcane_blink_teleport_burst_hero.png",
+        "render_ms": 87.03,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.991606,
+          "mean_luma": 0.360124,
+          "min_luma": 0.030838,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_arcane_blink_teleport_burst",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/03_arcane_blink_teleport_burst.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_palette_qa/03_arcane_blink_teleport_burst_macro.png",
+        "render_ms": 81.25,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.991323,
+          "mean_luma": 0.723569,
+          "min_luma": 0.172273,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_arcane_blink_teleport_burst",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/03_arcane_blink_teleport_burst.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_palette_qa/03_arcane_blink_teleport_burst_grazing.png",
+        "render_ms": 84.59,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.991606,
+          "mean_luma": 0.357852,
+          "min_luma": 0.030838,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_arcane_blink_teleport_burst",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/03_arcane_blink_teleport_burst.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_palette_qa/03_arcane_blink_teleport_burst_backlit.png",
+        "render_ms": 95.52,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.991606,
+          "mean_luma": 0.431323,
+          "min_luma": 0.034759,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_arcane_blink_teleport_burst",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/03_arcane_blink_teleport_burst.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_palette_qa/03_arcane_blink_teleport_burst_grayscale.png",
+        "render_ms": 45.61,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.858824,
+          "mean_luma": 0.352069,
+          "min_luma": 0.101961,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_arcane_blink_teleport_burst",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/03_arcane_blink_teleport_burst.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_palette_qa/03_arcane_blink_teleport_burst_anim.png",
+        "render_ms": 81.64,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.987685,
+          "mean_luma": 0.360519,
+          "min_luma": 0.030838,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_arcane_blink_teleport_burst",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "03_arcane_blink_teleport_burst",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 585.75,
+      "total": 607.81,
+      "validate": 2.94
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_palette/wgsl/03_arcane_blink_teleport_burst.wgsl"
+  },
+  {
+    "collection": "vfx_palette",
+    "glsl": "/root/work/glsl-studies/vfx_palette/lib/04_arcane_ground_slam_sigil.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/04_arcane_ground_slam_sigil.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_palette_qa/04_arcane_ground_slam_sigil_hero.png",
+        "render_ms": 74.01,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.973686,
+          "mean_luma": 0.35764,
+          "min_luma": 0.051027,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_arcane_ground_slam_sigil",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/04_arcane_ground_slam_sigil.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_palette_qa/04_arcane_ground_slam_sigil_macro.png",
+        "render_ms": 69.3,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.974803,
+          "mean_luma": 0.618108,
+          "min_luma": 0.094237,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_arcane_ground_slam_sigil",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/04_arcane_ground_slam_sigil.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_palette_qa/04_arcane_ground_slam_sigil_grazing.png",
+        "render_ms": 74.66,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.984581,
+          "mean_luma": 0.344399,
+          "min_luma": 0.045706,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_arcane_ground_slam_sigil",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/04_arcane_ground_slam_sigil.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_palette_qa/04_arcane_ground_slam_sigil_backlit.png",
+        "render_ms": 86.39,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.98348,
+          "mean_luma": 0.471326,
+          "min_luma": 0.045706,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_arcane_ground_slam_sigil",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/04_arcane_ground_slam_sigil.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_palette_qa/04_arcane_ground_slam_sigil_grayscale.png",
+        "render_ms": 42.19,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.988235,
+          "mean_luma": 0.59518,
+          "min_luma": 0.113725,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_arcane_ground_slam_sigil",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/04_arcane_ground_slam_sigil.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_palette_qa/04_arcane_ground_slam_sigil_anim.png",
+        "render_ms": 71.29,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.973969,
+          "mean_luma": 0.359757,
+          "min_luma": 0.051027,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_arcane_ground_slam_sigil",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "04_arcane_ground_slam_sigil",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 931.04,
+      "total": 978.99,
+      "validate": 4.07
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_palette/wgsl/04_arcane_ground_slam_sigil.wgsl"
+  },
+  {
+    "collection": "vfx_palette",
+    "glsl": "/root/work/glsl-studies/vfx_palette/lib/05_arcane_homing_orb_trail.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/05_arcane_homing_orb_trail.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_palette_qa/05_arcane_homing_orb_trail_hero.png",
+        "render_ms": 55.26,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.968951,
+          "mean_luma": 0.179561,
+          "min_luma": 0.057738,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_arcane_homing_orb_trail",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/05_arcane_homing_orb_trail.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_palette_qa/05_arcane_homing_orb_trail_macro.png",
+        "render_ms": 99.12,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.962245,
+          "mean_luma": 0.515925,
+          "min_luma": 0.062808,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_arcane_homing_orb_trail",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/05_arcane_homing_orb_trail.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_palette_qa/05_arcane_homing_orb_trail_grazing.png",
+        "render_ms": 51.27,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0017,
+          "max_luma": 0.999717,
+          "mean_luma": 0.18253,
+          "min_luma": 0.057738,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_arcane_homing_orb_trail",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/05_arcane_homing_orb_trail.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_palette_qa/05_arcane_homing_orb_trail_backlit.png",
+        "render_ms": 72.72,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0075,
+          "max_luma": 1.0,
+          "mean_luma": 0.295758,
+          "min_luma": 0.057738,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_arcane_homing_orb_trail",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/05_arcane_homing_orb_trail.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_palette_qa/05_arcane_homing_orb_trail_grayscale.png",
+        "render_ms": 30.49,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.972549,
+          "mean_luma": 0.349262,
+          "min_luma": 0.188235,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_arcane_homing_orb_trail",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/05_arcane_homing_orb_trail.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_palette_qa/05_arcane_homing_orb_trail_anim.png",
+        "render_ms": 49.4,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.971149,
+          "mean_luma": 0.167793,
+          "min_luma": 0.057738,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_arcane_homing_orb_trail",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "05_arcane_homing_orb_trail",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 464.36,
+      "total": 485.31,
+      "validate": 2.64
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_palette/wgsl/05_arcane_homing_orb_trail.wgsl"
+  },
+  {
+    "collection": "vfx_palette",
+    "glsl": "/root/work/glsl-studies/vfx_palette/lib/06_arcane_channeling_beam.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/06_arcane_channeling_beam.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_palette_qa/06_arcane_channeling_beam_hero.png",
+        "render_ms": 197.32,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.1267,
+          "max_luma": 1.0,
+          "mean_luma": 0.454912,
+          "min_luma": 0.046272,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_arcane_channeling_beam",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/06_arcane_channeling_beam.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_palette_qa/06_arcane_channeling_beam_macro.png",
+        "render_ms": 86.54,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.2831,
+          "max_luma": 1.0,
+          "mean_luma": 0.739181,
+          "min_luma": 0.137401,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_arcane_channeling_beam",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/06_arcane_channeling_beam.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_palette_qa/06_arcane_channeling_beam_grazing.png",
+        "render_ms": 81.99,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0906,
+          "max_luma": 1.0,
+          "mean_luma": 0.44415,
+          "min_luma": 0.047106,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_arcane_channeling_beam",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/06_arcane_channeling_beam.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_palette_qa/06_arcane_channeling_beam_backlit.png",
+        "render_ms": 85.12,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.1871,
+          "max_luma": 1.0,
+          "mean_luma": 0.562685,
+          "min_luma": 0.047106,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_arcane_channeling_beam",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/06_arcane_channeling_beam.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_palette_qa/06_arcane_channeling_beam_grayscale.png",
+        "render_ms": 25.84,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.941176,
+          "mean_luma": 0.598164,
+          "min_luma": 0.372549,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_arcane_channeling_beam",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/06_arcane_channeling_beam.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_palette_qa/06_arcane_channeling_beam_anim.png",
+        "render_ms": 84.99,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.1092,
+          "max_luma": 1.0,
+          "mean_luma": 0.45632,
+          "min_luma": 0.046272,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_arcane_channeling_beam",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "06_arcane_channeling_beam",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 670.78,
+      "total": 691.6,
+      "validate": 2.67
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_palette/wgsl/06_arcane_channeling_beam.wgsl"
+  },
+  {
+    "collection": "vfx_palette",
+    "glsl": "/root/work/glsl-studies/vfx_palette/lib/07_arcane_buff_aura_vortex.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/07_arcane_buff_aura_vortex.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_palette_qa/07_arcane_buff_aura_vortex_hero.png",
+        "render_ms": 64.42,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.968344,
+          "mean_luma": 0.360043,
+          "min_luma": 0.063673,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_arcane_buff_aura_vortex",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/07_arcane_buff_aura_vortex.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_palette_qa/07_arcane_buff_aura_vortex_macro.png",
+        "render_ms": 79.98,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.968344,
+          "mean_luma": 0.69856,
+          "min_luma": 0.152411,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_arcane_buff_aura_vortex",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/07_arcane_buff_aura_vortex.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_palette_qa/07_arcane_buff_aura_vortex_grazing.png",
+        "render_ms": 62.34,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.972055,
+          "mean_luma": 0.336497,
+          "min_luma": 0.035624,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_arcane_buff_aura_vortex",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/07_arcane_buff_aura_vortex.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_palette_qa/07_arcane_buff_aura_vortex_backlit.png",
+        "render_ms": 57.56,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.971998,
+          "mean_luma": 0.432232,
+          "min_luma": 0.034775,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_arcane_buff_aura_vortex",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/07_arcane_buff_aura_vortex.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_palette_qa/07_arcane_buff_aura_vortex_grayscale.png",
+        "render_ms": 31.36,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.886275,
+          "mean_luma": 0.541162,
+          "min_luma": 0.082353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_arcane_buff_aura_vortex",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/07_arcane_buff_aura_vortex.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_palette_qa/07_arcane_buff_aura_vortex_anim.png",
+        "render_ms": 61.65,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.96872,
+          "mean_luma": 0.359814,
+          "min_luma": 0.06621,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_arcane_buff_aura_vortex",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "07_arcane_buff_aura_vortex",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 467.72,
+      "total": 492.56,
+      "validate": 3.82
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_palette/wgsl/07_arcane_buff_aura_vortex.wgsl"
+  },
+  {
+    "collection": "vfx_palette",
+    "glsl": "/root/work/glsl-studies/vfx_palette/lib/08_arcane_meteor_impact_dome.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/08_arcane_meteor_impact_dome.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_palette_qa/08_arcane_meteor_impact_dome_hero.png",
+        "render_ms": 103.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0035,
+          "max_luma": 0.996665,
+          "mean_luma": 0.499992,
+          "min_luma": 0.102653,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_arcane_meteor_impact_dome",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/08_arcane_meteor_impact_dome.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_palette_qa/08_arcane_meteor_impact_dome_macro.png",
+        "render_ms": 103.86,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.987438,
+          "mean_luma": 0.719117,
+          "min_luma": 0.141066,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_arcane_meteor_impact_dome",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/08_arcane_meteor_impact_dome.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_palette_qa/08_arcane_meteor_impact_dome_grazing.png",
+        "render_ms": 104.81,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0029,
+          "max_luma": 0.996665,
+          "mean_luma": 0.482691,
+          "min_luma": 0.079359,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_arcane_meteor_impact_dome",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/08_arcane_meteor_impact_dome.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_palette_qa/08_arcane_meteor_impact_dome_backlit.png",
+        "render_ms": 109.02,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0044,
+          "max_luma": 0.996665,
+          "mean_luma": 0.510552,
+          "min_luma": 0.086101,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_arcane_meteor_impact_dome",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/08_arcane_meteor_impact_dome.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_palette_qa/08_arcane_meteor_impact_dome_grayscale.png",
+        "render_ms": 56.56,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.909804,
+          "mean_luma": 0.514387,
+          "min_luma": 0.180392,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_arcane_meteor_impact_dome",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/08_arcane_meteor_impact_dome.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_palette_qa/08_arcane_meteor_impact_dome_anim.png",
+        "render_ms": 97.98,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0048,
+          "max_luma": 0.996665,
+          "mean_luma": 0.494763,
+          "min_luma": 0.102653,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_arcane_meteor_impact_dome",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_arcane_meteor_impact_dome",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 684.46,
+      "total": 705.16,
+      "validate": 3.02
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_palette/wgsl/08_arcane_meteor_impact_dome.wgsl"
+  },
+  {
+    "collection": "vfx_palette",
+    "glsl": "/root/work/glsl-studies/vfx_palette/lib/09_arcane_chain_lightning_arc.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/09_arcane_chain_lightning_arc.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_palette_qa/09_arcane_chain_lightning_arc_hero.png",
+        "render_ms": 68.22,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0035,
+          "max_luma": 0.998333,
+          "mean_luma": 0.45172,
+          "min_luma": 0.195788,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_arcane_chain_lightning_arc",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/09_arcane_chain_lightning_arc.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_palette_qa/09_arcane_chain_lightning_arc_macro.png",
+        "render_ms": 54.48,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.039,
+          "max_luma": 0.999166,
+          "mean_luma": 0.618762,
+          "min_luma": 0.346476,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_arcane_chain_lightning_arc",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/09_arcane_chain_lightning_arc.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_palette_qa/09_arcane_chain_lightning_arc_grazing.png",
+        "render_ms": 64.22,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0044,
+          "max_luma": 0.998333,
+          "mean_luma": 0.446037,
+          "min_luma": 0.188233,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_arcane_chain_lightning_arc",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/09_arcane_chain_lightning_arc.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_palette_qa/09_arcane_chain_lightning_arc_backlit.png",
+        "render_ms": 72.25,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0035,
+          "max_luma": 0.998333,
+          "mean_luma": 0.537006,
+          "min_luma": 0.180653,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_arcane_chain_lightning_arc",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/09_arcane_chain_lightning_arc.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_palette_qa/09_arcane_chain_lightning_arc_grayscale.png",
+        "render_ms": 25.61,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.937255,
+          "mean_luma": 0.533096,
+          "min_luma": 0.25098,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_arcane_chain_lightning_arc",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/09_arcane_chain_lightning_arc.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_palette_qa/09_arcane_chain_lightning_arc_anim.png",
+        "render_ms": 67.12,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0042,
+          "max_luma": 0.999166,
+          "mean_luma": 0.450107,
+          "min_luma": 0.188511,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_arcane_chain_lightning_arc",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "09_arcane_chain_lightning_arc",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 460.71,
+      "total": 483.93,
+      "validate": 3.22
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_palette/wgsl/09_arcane_chain_lightning_arc.wgsl"
+  },
+  {
+    "collection": "vfx_palette",
+    "glsl": "/root/work/glsl-studies/vfx_palette/lib/10_arcane_portal_rift_vortex.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/10_arcane_portal_rift_vortex.wgsl",
+        "mode": "hero",
+        "png": "/tmp/vfx_palette_qa/10_arcane_portal_rift_vortex_hero.png",
+        "render_ms": 63.93,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.968612,
+          "mean_luma": 0.439977,
+          "min_luma": 0.12558,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_arcane_portal_rift_vortex",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/10_arcane_portal_rift_vortex.wgsl",
+        "mode": "macro",
+        "png": "/tmp/vfx_palette_qa/10_arcane_portal_rift_vortex_macro.png",
+        "render_ms": 84.65,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964973,
+          "mean_luma": 0.683495,
+          "min_luma": 0.125296,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_arcane_portal_rift_vortex",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/10_arcane_portal_rift_vortex.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/vfx_palette_qa/10_arcane_portal_rift_vortex_grazing.png",
+        "render_ms": 61.97,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.968612,
+          "mean_luma": 0.435422,
+          "min_luma": 0.12558,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_arcane_portal_rift_vortex",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/10_arcane_portal_rift_vortex.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/vfx_palette_qa/10_arcane_portal_rift_vortex_backlit.png",
+        "render_ms": 65.72,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.972549,
+          "mean_luma": 0.673026,
+          "min_luma": 0.12558,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_arcane_portal_rift_vortex",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/10_arcane_portal_rift_vortex.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/vfx_palette_qa/10_arcane_portal_rift_vortex_grayscale.png",
+        "render_ms": 23.53,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.870588,
+          "mean_luma": 0.590961,
+          "min_luma": 0.333333,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_arcane_portal_rift_vortex",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "vfx_palette",
+        "file": "/root/work/glsl-studies/vfx_palette/wgsl/10_arcane_portal_rift_vortex.wgsl",
+        "mode": "anim",
+        "png": "/tmp/vfx_palette_qa/10_arcane_portal_rift_vortex_anim.png",
+        "render_ms": 58.18,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.968329,
+          "mean_luma": 0.440108,
+          "min_luma": 0.128384,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_arcane_portal_rift_vortex",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "10_arcane_portal_rift_vortex",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 460.22,
+      "total": 481.18,
+      "validate": 2.57
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/vfx_palette/wgsl/10_arcane_portal_rift_vortex.wgsl"
+  }
+]

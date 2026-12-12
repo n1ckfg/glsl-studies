@@ -24,8 +24,29 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f { ... }
 ```
 
 `tools/wgsl/render.py` supplies the full-screen-triangle vertex shader and the
-32-byte uniform buffer. A port must not declare the vertex stage or a bind
-group layout.
+uniform buffer. The first 32 bytes are the original core block above and stay
+byte-identical; a port that only needs those may keep declaring just the
+32-byte `Uniforms` struct, which binds the same 192-byte buffer. A port that
+needs study values (camera, exposure, family extras, terrain) declares the
+additional trailing members it uses, in this order:
+
+```wgsl
+    // 32  cam_pos        vec3f      172  slide          f32
+    // 48  cam_target     vec3f      176  reference      i32 (bool as 0/1)
+    // 64  light_dir      vec3f      180  tide           f32
+    // 76  cam_fov        f32        184..191 implicit pad (vec3f gives align 16)
+    // 80  internal_light f32        192  total size
+    // ... see tools/wgsl/render.py for the complete offset table
+```
+
+Because `vec3f` has size 12 (alignment 16), `slide` naturally follows
+`wind_dir` at 172, in bytes that were tail padding in the old 176-byte struct.
+
+`tools/wgsl/study_uniforms.py` maps a study's own HTML uniform names onto those
+fields (`uEye` -> `cam_pos`, `uSlide` -> `slide`, `uWindHeading` -> `wind_dir`
+x/z, ...). The harness's mode arguments still own the five core names, so an
+HTML alias never overrides `res`/`time`/`open`/`light_mode`/`cam_mode`. A port
+must not declare the vertex stage or a bind group layout.
 
 `light_mode == 1` must end in strict `R == G == B`. The ice ports use a shared
 `finish(vec3f)` helper that desaturates there. `cam_mode == 1` scales the scene

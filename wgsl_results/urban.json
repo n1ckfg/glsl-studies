@@ -1,0 +1,1372 @@
+[
+  {
+    "collection": "urban",
+    "glsl": "/root/work/glsl-studies/urban/lib/01_asphalt_aggregate_and_tar_crack.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/01_asphalt_aggregate_and_tar_crack.wgsl",
+        "mode": "hero",
+        "png": "/tmp/urban_qa/01_asphalt_aggregate_and_tar_crack_hero.png",
+        "render_ms": 650.54,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.325593,
+          "min_luma": 0.047059,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_asphalt_aggregate_and_tar_crack",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/01_asphalt_aggregate_and_tar_crack.wgsl",
+        "mode": "macro",
+        "png": "/tmp/urban_qa/01_asphalt_aggregate_and_tar_crack_macro.png",
+        "render_ms": 166.71,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.302696,
+          "min_luma": 0.054635,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_asphalt_aggregate_and_tar_crack",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/01_asphalt_aggregate_and_tar_crack.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/urban_qa/01_asphalt_aggregate_and_tar_crack_grazing.png",
+        "render_ms": 154.14,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.237733,
+          "min_luma": 0.047059,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_asphalt_aggregate_and_tar_crack",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/01_asphalt_aggregate_and_tar_crack.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/urban_qa/01_asphalt_aggregate_and_tar_crack_backlit.png",
+        "render_ms": 136.92,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.314545,
+          "min_luma": 0.047059,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_asphalt_aggregate_and_tar_crack",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/01_asphalt_aggregate_and_tar_crack.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/urban_qa/01_asphalt_aggregate_and_tar_crack_grayscale.png",
+        "render_ms": 102.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.510693,
+          "min_luma": 0.05098,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_asphalt_aggregate_and_tar_crack",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/01_asphalt_aggregate_and_tar_crack.wgsl",
+        "mode": "anim",
+        "png": "/tmp/urban_qa/01_asphalt_aggregate_and_tar_crack_anim.png",
+        "render_ms": 148.55,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.325593,
+          "min_luma": 0.047059,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_asphalt_aggregate_and_tar_crack",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "01_asphalt_aggregate_and_tar_crack",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2119.88,
+      "total": 2227.63,
+      "validate": 60.57
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/urban/wgsl/01_asphalt_aggregate_and_tar_crack.wgsl"
+  },
+  {
+    "collection": "urban",
+    "glsl": "/root/work/glsl-studies/urban/lib/02_board_formed_architectural_concrete.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/02_board_formed_architectural_concrete.wgsl",
+        "mode": "hero",
+        "png": "/tmp/urban_qa/02_board_formed_architectural_concrete_hero.png",
+        "render_ms": 151.54,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.913442,
+          "mean_luma": 0.65942,
+          "min_luma": 0.117096,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_board_formed_architectural_concrete",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/02_board_formed_architectural_concrete.wgsl",
+        "mode": "macro",
+        "png": "/tmp/urban_qa/02_board_formed_architectural_concrete_macro.png",
+        "render_ms": 124.59,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.909804,
+          "mean_luma": 0.690834,
+          "min_luma": 0.121018,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_board_formed_architectural_concrete",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/02_board_formed_architectural_concrete.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/urban_qa/02_board_formed_architectural_concrete_grazing.png",
+        "render_ms": 151.29,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.873944,
+          "mean_luma": 0.530156,
+          "min_luma": 0.075076,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_board_formed_architectural_concrete",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/02_board_formed_architectural_concrete.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/urban_qa/02_board_formed_architectural_concrete_backlit.png",
+        "render_ms": 135.76,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941176,
+          "mean_luma": 0.584658,
+          "min_luma": 0.113458,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_board_formed_architectural_concrete",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/02_board_formed_architectural_concrete.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/urban_qa/02_board_formed_architectural_concrete_grayscale.png",
+        "render_ms": 88.56,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.913725,
+          "mean_luma": 0.654642,
+          "min_luma": 0.117647,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_board_formed_architectural_concrete",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/02_board_formed_architectural_concrete.wgsl",
+        "mode": "anim",
+        "png": "/tmp/urban_qa/02_board_formed_architectural_concrete_anim.png",
+        "render_ms": 137.53,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.913442,
+          "mean_luma": 0.659157,
+          "min_luma": 0.105332,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_board_formed_architectural_concrete",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "02_board_formed_architectural_concrete",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1964.29,
+      "total": 2010.13,
+      "validate": 7.32
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/urban/wgsl/02_board_formed_architectural_concrete.wgsl"
+  },
+  {
+    "collection": "urban",
+    "glsl": "/root/work/glsl-studies/urban/lib/03_retroreflective_road_paint_beads.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/03_retroreflective_road_paint_beads.wgsl",
+        "mode": "hero",
+        "png": "/tmp/urban_qa/03_retroreflective_road_paint_beads_hero.png",
+        "render_ms": 144.84,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.882337,
+          "mean_luma": 0.459343,
+          "min_luma": 0.06695,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_retroreflective_road_paint_beads",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/03_retroreflective_road_paint_beads.wgsl",
+        "mode": "macro",
+        "png": "/tmp/urban_qa/03_retroreflective_road_paint_beads_macro.png",
+        "render_ms": 146.57,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.874211,
+          "mean_luma": 0.632026,
+          "min_luma": 0.070588,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_retroreflective_road_paint_beads",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/03_retroreflective_road_paint_beads.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/urban_qa/03_retroreflective_road_paint_beads_grazing.png",
+        "render_ms": 133.88,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.876151,
+          "mean_luma": 0.339705,
+          "min_luma": 0.066667,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_retroreflective_road_paint_beads",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/03_retroreflective_road_paint_beads.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/urban_qa/03_retroreflective_road_paint_beads_backlit.png",
+        "render_ms": 122.55,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.89103,
+          "mean_luma": 0.420749,
+          "min_luma": 0.066667,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_retroreflective_road_paint_beads",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/03_retroreflective_road_paint_beads.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/urban_qa/03_retroreflective_road_paint_beads_grayscale.png",
+        "render_ms": 117.33,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.886275,
+          "mean_luma": 0.46406,
+          "min_luma": 0.066667,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_retroreflective_road_paint_beads",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/03_retroreflective_road_paint_beads.wgsl",
+        "mode": "anim",
+        "png": "/tmp/urban_qa/03_retroreflective_road_paint_beads_anim.png",
+        "render_ms": 139.45,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.882337,
+          "mean_luma": 0.459136,
+          "min_luma": 0.06695,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_retroreflective_road_paint_beads",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "03_retroreflective_road_paint_beads",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3377.96,
+      "total": 3434.61,
+      "validate": 7.68
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/urban/wgsl/03_retroreflective_road_paint_beads.wgsl"
+  },
+  {
+    "collection": "urban",
+    "glsl": "/root/work/glsl-studies/urban/lib/04_wet_asphalt_puddle_and_oil_slick.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/04_wet_asphalt_puddle_and_oil_slick.wgsl",
+        "mode": "hero",
+        "png": "/tmp/urban_qa/04_wet_asphalt_puddle_and_oil_slick_hero.png",
+        "render_ms": 118.11,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.921569,
+          "mean_luma": 0.4281,
+          "min_luma": 0.090479,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_wet_asphalt_puddle_and_oil_slick",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/04_wet_asphalt_puddle_and_oil_slick.wgsl",
+        "mode": "macro",
+        "png": "/tmp/urban_qa/04_wet_asphalt_puddle_and_oil_slick_macro.png",
+        "render_ms": 155.35,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.921569,
+          "mean_luma": 0.49517,
+          "min_luma": 0.089362,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_wet_asphalt_puddle_and_oil_slick",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/04_wet_asphalt_puddle_and_oil_slick.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/urban_qa/04_wet_asphalt_puddle_and_oil_slick_grazing.png",
+        "render_ms": 117.02,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.916813,
+          "mean_luma": 0.398737,
+          "min_luma": 0.097772,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_wet_asphalt_puddle_and_oil_slick",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/04_wet_asphalt_puddle_and_oil_slick.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/urban_qa/04_wet_asphalt_puddle_and_oil_slick_backlit.png",
+        "render_ms": 108.86,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.92549,
+          "mean_luma": 0.444229,
+          "min_luma": 0.094401,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_wet_asphalt_puddle_and_oil_slick",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/04_wet_asphalt_puddle_and_oil_slick.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/urban_qa/04_wet_asphalt_puddle_and_oil_slick_grayscale.png",
+        "render_ms": 110.17,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.913725,
+          "mean_luma": 0.455513,
+          "min_luma": 0.113725,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_wet_asphalt_puddle_and_oil_slick",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/04_wet_asphalt_puddle_and_oil_slick.wgsl",
+        "mode": "anim",
+        "png": "/tmp/urban_qa/04_wet_asphalt_puddle_and_oil_slick_anim.png",
+        "render_ms": 110.54,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.921569,
+          "mean_luma": 0.428271,
+          "min_luma": 0.090479,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_wet_asphalt_puddle_and_oil_slick",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "04_wet_asphalt_puddle_and_oil_slick",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3428.11,
+      "total": 3504.91,
+      "validate": 8.45
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/urban/wgsl/04_wet_asphalt_puddle_and_oil_slick.wgsl"
+  },
+  {
+    "collection": "urban",
+    "glsl": "/root/work/glsl-studies/urban/lib/05_flaking_lime_plaster_over_lath.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/05_flaking_lime_plaster_over_lath.wgsl",
+        "mode": "hero",
+        "png": "/tmp/urban_qa/05_flaking_lime_plaster_over_lath_hero.png",
+        "render_ms": 183.88,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.925726,
+          "mean_luma": 0.606633,
+          "min_luma": 0.142545,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_flaking_lime_plaster_over_lath",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/05_flaking_lime_plaster_over_lath.wgsl",
+        "mode": "macro",
+        "png": "/tmp/urban_qa/05_flaking_lime_plaster_over_lath_macro.png",
+        "render_ms": 227.12,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.918166,
+          "mean_luma": 0.561201,
+          "min_luma": 0.123504,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_flaking_lime_plaster_over_lath",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/05_flaking_lime_plaster_over_lath.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/urban_qa/05_flaking_lime_plaster_over_lath_grazing.png",
+        "render_ms": 192.83,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.918434,
+          "mean_luma": 0.560353,
+          "min_luma": 0.141428,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_flaking_lime_plaster_over_lath",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/05_flaking_lime_plaster_over_lath.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/urban_qa/05_flaking_lime_plaster_over_lath_backlit.png",
+        "render_ms": 177.25,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.850933,
+          "mean_luma": 0.582667,
+          "min_luma": 0.134985,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_flaking_lime_plaster_over_lath",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/05_flaking_lime_plaster_over_lath.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/urban_qa/05_flaking_lime_plaster_over_lath_grayscale.png",
+        "render_ms": 148.27,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.92549,
+          "mean_luma": 0.607727,
+          "min_luma": 0.141176,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_flaking_lime_plaster_over_lath",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/05_flaking_lime_plaster_over_lath.wgsl",
+        "mode": "anim",
+        "png": "/tmp/urban_qa/05_flaking_lime_plaster_over_lath_anim.png",
+        "render_ms": 181.46,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.925726,
+          "mean_luma": 0.606633,
+          "min_luma": 0.142545,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_flaking_lime_plaster_over_lath",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "05_flaking_lime_plaster_over_lath",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 7049.27,
+      "total": 7106.82,
+      "validate": 9.46
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/urban/wgsl/05_flaking_lime_plaster_over_lath.wgsl"
+  },
+  {
+    "collection": "urban",
+    "glsl": "/root/work/glsl-studies/urban/lib/06_exposed_aggregate_sidewalk_slab.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/06_exposed_aggregate_sidewalk_slab.wgsl",
+        "mode": "hero",
+        "png": "/tmp/urban_qa/06_exposed_aggregate_sidewalk_slab_hero.png",
+        "render_ms": 378.98,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.886809,
+          "mean_luma": 0.5286,
+          "min_luma": 0.086007,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_exposed_aggregate_sidewalk_slab",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/06_exposed_aggregate_sidewalk_slab.wgsl",
+        "mode": "macro",
+        "png": "/tmp/urban_qa/06_exposed_aggregate_sidewalk_slab_macro.png",
+        "render_ms": 141.87,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.909788,
+          "mean_luma": 0.621093,
+          "min_luma": 0.148202,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_exposed_aggregate_sidewalk_slab",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/06_exposed_aggregate_sidewalk_slab.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/urban_qa/06_exposed_aggregate_sidewalk_slab_grazing.png",
+        "render_ms": 119.68,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.864963,
+          "mean_luma": 0.438326,
+          "min_luma": 0.059107,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_exposed_aggregate_sidewalk_slab",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/06_exposed_aggregate_sidewalk_slab.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/urban_qa/06_exposed_aggregate_sidewalk_slab_backlit.png",
+        "render_ms": 117.89,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.977021,
+          "mean_luma": 0.445076,
+          "min_luma": 0.085724,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_exposed_aggregate_sidewalk_slab",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/06_exposed_aggregate_sidewalk_slab.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/urban_qa/06_exposed_aggregate_sidewalk_slab_grayscale.png",
+        "render_ms": 84.62,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.878431,
+          "mean_luma": 0.565348,
+          "min_luma": 0.082353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_exposed_aggregate_sidewalk_slab",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/06_exposed_aggregate_sidewalk_slab.wgsl",
+        "mode": "anim",
+        "png": "/tmp/urban_qa/06_exposed_aggregate_sidewalk_slab_anim.png",
+        "render_ms": 122.2,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.886809,
+          "mean_luma": 0.5286,
+          "min_luma": 0.086007,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_exposed_aggregate_sidewalk_slab",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "06_exposed_aggregate_sidewalk_slab",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1895.07,
+      "total": 1940.3,
+      "validate": 7.56
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/urban/wgsl/06_exposed_aggregate_sidewalk_slab.wgsl"
+  },
+  {
+    "collection": "urban",
+    "glsl": "/root/work/glsl-studies/urban/lib/07_tactile_paving_truncated_domes.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/07_tactile_paving_truncated_domes.wgsl",
+        "mode": "hero",
+        "png": "/tmp/urban_qa/07_tactile_paving_truncated_domes_hero.png",
+        "render_ms": 211.27,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.852259,
+          "mean_luma": 0.671487,
+          "min_luma": 0.131778,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_tactile_paving_truncated_domes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/07_tactile_paving_truncated_domes.wgsl",
+        "mode": "macro",
+        "png": "/tmp/urban_qa/07_tactile_paving_truncated_domes_macro.png",
+        "render_ms": 181.79,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.85056,
+          "mean_luma": 0.748375,
+          "min_luma": 0.315704,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_tactile_paving_truncated_domes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/07_tactile_paving_truncated_domes.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/urban_qa/07_tactile_paving_truncated_domes_grazing.png",
+        "render_ms": 184.66,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.85056,
+          "mean_luma": 0.490095,
+          "min_luma": 0.17612,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_tactile_paving_truncated_domes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/07_tactile_paving_truncated_domes.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/urban_qa/07_tactile_paving_truncated_domes_backlit.png",
+        "render_ms": 184.0,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.897332,
+          "mean_luma": 0.625925,
+          "min_luma": 0.14997,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_tactile_paving_truncated_domes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/07_tactile_paving_truncated_domes.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/urban_qa/07_tactile_paving_truncated_domes_grayscale.png",
+        "render_ms": 121.3,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.870588,
+          "mean_luma": 0.678004,
+          "min_luma": 0.105882,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_tactile_paving_truncated_domes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/07_tactile_paving_truncated_domes.wgsl",
+        "mode": "anim",
+        "png": "/tmp/urban_qa/07_tactile_paving_truncated_domes_anim.png",
+        "render_ms": 195.34,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.852259,
+          "mean_luma": 0.671187,
+          "min_luma": 0.134583,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_tactile_paving_truncated_domes",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "07_tactile_paving_truncated_domes",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1723.49,
+      "total": 1768.16,
+      "validate": 6.22
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/urban/wgsl/07_tactile_paving_truncated_domes.wgsl"
+  },
+  {
+    "collection": "urban",
+    "glsl": "/root/work/glsl-studies/urban/lib/08_cast_iron_manhole_tread_pattern.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/08_cast_iron_manhole_tread_pattern.wgsl",
+        "mode": "hero",
+        "png": "/tmp/urban_qa/08_cast_iron_manhole_tread_pattern_hero.png",
+        "render_ms": 162.28,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0025,
+          "max_luma": 1.0,
+          "mean_luma": 0.668004,
+          "min_luma": 0.077881,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_cast_iron_manhole_tread_pattern",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/08_cast_iron_manhole_tread_pattern.wgsl",
+        "mode": "macro",
+        "png": "/tmp/urban_qa/08_cast_iron_manhole_tread_pattern_macro.png",
+        "render_ms": 150.9,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.006,
+          "max_luma": 1.0,
+          "mean_luma": 0.574751,
+          "min_luma": 0.074139,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_cast_iron_manhole_tread_pattern",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/08_cast_iron_manhole_tread_pattern.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/urban_qa/08_cast_iron_manhole_tread_pattern_grazing.png",
+        "render_ms": 152.26,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0008,
+          "max_luma": 0.999166,
+          "mean_luma": 0.520954,
+          "min_luma": 0.048176,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_cast_iron_manhole_tread_pattern",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/08_cast_iron_manhole_tread_pattern.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/urban_qa/08_cast_iron_manhole_tread_pattern_backlit.png",
+        "render_ms": 140.67,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0081,
+          "max_luma": 1.0,
+          "mean_luma": 0.639564,
+          "min_luma": 0.030539,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_cast_iron_manhole_tread_pattern",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/08_cast_iron_manhole_tread_pattern.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/urban_qa/08_cast_iron_manhole_tread_pattern_grayscale.png",
+        "render_ms": 100.82,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0008,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.664699,
+          "min_luma": 0.07451,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_cast_iron_manhole_tread_pattern",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/08_cast_iron_manhole_tread_pattern.wgsl",
+        "mode": "anim",
+        "png": "/tmp/urban_qa/08_cast_iron_manhole_tread_pattern_anim.png",
+        "render_ms": 150.56,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0048,
+          "max_luma": 1.0,
+          "mean_luma": 0.656613,
+          "min_luma": 0.077881,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_cast_iron_manhole_tread_pattern",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_cast_iron_manhole_tread_pattern",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1872.18,
+      "total": 1935.39,
+      "validate": 8.45
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/urban/wgsl/08_cast_iron_manhole_tread_pattern.wgsl"
+  },
+  {
+    "collection": "urban",
+    "glsl": "/root/work/glsl-studies/urban/lib/09_weathered_terracotta_stucco_wash.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/09_weathered_terracotta_stucco_wash.wgsl",
+        "mode": "hero",
+        "png": "/tmp/urban_qa/09_weathered_terracotta_stucco_wash_hero.png",
+        "render_ms": 135.4,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941995,
+          "mean_luma": 0.662736,
+          "min_luma": 0.066028,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_weathered_terracotta_stucco_wash",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/09_weathered_terracotta_stucco_wash.wgsl",
+        "mode": "macro",
+        "png": "/tmp/urban_qa/09_weathered_terracotta_stucco_wash_macro.png",
+        "render_ms": 161.34,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.824496,
+          "mean_luma": 0.614537,
+          "min_luma": 0.328351,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_weathered_terracotta_stucco_wash",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/09_weathered_terracotta_stucco_wash.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/urban_qa/09_weathered_terracotta_stucco_wash_grazing.png",
+        "render_ms": 123.09,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.901945,
+          "mean_luma": 0.588733,
+          "min_luma": 0.061273,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_weathered_terracotta_stucco_wash",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/09_weathered_terracotta_stucco_wash.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/urban_qa/09_weathered_terracotta_stucco_wash_backlit.png",
+        "render_ms": 124.97,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.945649,
+          "mean_luma": 0.678839,
+          "min_luma": 0.125634,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_weathered_terracotta_stucco_wash",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/09_weathered_terracotta_stucco_wash.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/urban_qa/09_weathered_terracotta_stucco_wash_grayscale.png",
+        "render_ms": 79.19,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.921569,
+          "mean_luma": 0.687944,
+          "min_luma": 0.098039,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_weathered_terracotta_stucco_wash",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/09_weathered_terracotta_stucco_wash.wgsl",
+        "mode": "anim",
+        "png": "/tmp/urban_qa/09_weathered_terracotta_stucco_wash_anim.png",
+        "render_ms": 122.28,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.933318,
+          "mean_luma": 0.661892,
+          "min_luma": 0.066028,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_weathered_terracotta_stucco_wash",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "09_weathered_terracotta_stucco_wash",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2253.19,
+      "total": 2307.42,
+      "validate": 7.63
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/urban/wgsl/09_weathered_terracotta_stucco_wash.wgsl"
+  },
+  {
+    "collection": "urban",
+    "glsl": "/root/work/glsl-studies/urban/lib/10_expansion_joint_elastomeric_sealant.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/10_expansion_joint_elastomeric_sealant.wgsl",
+        "mode": "hero",
+        "png": "/tmp/urban_qa/10_expansion_joint_elastomeric_sealant_hero.png",
+        "render_ms": 143.89,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.984314,
+          "mean_luma": 0.663605,
+          "min_luma": 0.121584,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_expansion_joint_elastomeric_sealant",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/10_expansion_joint_elastomeric_sealant.wgsl",
+        "mode": "macro",
+        "png": "/tmp/urban_qa/10_expansion_joint_elastomeric_sealant_macro.png",
+        "render_ms": 96.55,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.953775,
+          "mean_luma": 0.554079,
+          "min_luma": 0.210962,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_expansion_joint_elastomeric_sealant",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/10_expansion_joint_elastomeric_sealant.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/urban_qa/10_expansion_joint_elastomeric_sealant_grazing.png",
+        "render_ms": 134.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.977021,
+          "mean_luma": 0.589337,
+          "min_luma": 0.109536,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_expansion_joint_elastomeric_sealant",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/10_expansion_joint_elastomeric_sealant.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/urban_qa/10_expansion_joint_elastomeric_sealant_backlit.png",
+        "render_ms": 128.94,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.996078,
+          "mean_luma": 0.635006,
+          "min_luma": 0.147651,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_expansion_joint_elastomeric_sealant",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/10_expansion_joint_elastomeric_sealant.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/urban_qa/10_expansion_joint_elastomeric_sealant_grayscale.png",
+        "render_ms": 83.64,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.984314,
+          "mean_luma": 0.660758,
+          "min_luma": 0.105882,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_expansion_joint_elastomeric_sealant",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "urban",
+        "file": "/root/work/glsl-studies/urban/wgsl/10_expansion_joint_elastomeric_sealant.wgsl",
+        "mode": "anim",
+        "png": "/tmp/urban_qa/10_expansion_joint_elastomeric_sealant_anim.png",
+        "render_ms": 131.14,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.984314,
+          "mean_luma": 0.663605,
+          "min_luma": 0.121584,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_expansion_joint_elastomeric_sealant",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "10_expansion_joint_elastomeric_sealant",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1418.6,
+      "total": 1472.42,
+      "validate": 7.96
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/urban/wgsl/10_expansion_joint_elastomeric_sealant.wgsl"
+  }
+]

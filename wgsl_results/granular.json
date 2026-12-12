@@ -1,0 +1,1372 @@
+[
+  {
+    "collection": "granular",
+    "glsl": "/root/work/glsl-studies/granular/lib/01_dry_sand_avalanche_and_repose.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/01_dry_sand_avalanche_and_repose.wgsl",
+        "mode": "hero",
+        "png": "/tmp/granular_qa/01_dry_sand_avalanche_and_repose_hero.png",
+        "render_ms": 530.61,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.984864,
+          "mean_luma": 0.640404,
+          "min_luma": 0.10528,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_dry_sand_avalanche_and_repose",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/01_dry_sand_avalanche_and_repose.wgsl",
+        "mode": "macro",
+        "png": "/tmp/granular_qa/01_dry_sand_avalanche_and_repose_macro.png",
+        "render_ms": 155.75,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.984864,
+          "mean_luma": 0.703416,
+          "min_luma": 0.180839,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_dry_sand_avalanche_and_repose",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/01_dry_sand_avalanche_and_repose.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/granular_qa/01_dry_sand_avalanche_and_repose_grazing.png",
+        "render_ms": 109.2,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.984581,
+          "mean_luma": 0.480448,
+          "min_luma": 0.084288,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_dry_sand_avalanche_and_repose",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/01_dry_sand_avalanche_and_repose.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/granular_qa/01_dry_sand_avalanche_and_repose_backlit.png",
+        "render_ms": 106.54,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.946168,
+          "mean_luma": 0.610677,
+          "min_luma": 0.075292,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_dry_sand_avalanche_and_repose",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/01_dry_sand_avalanche_and_repose.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/granular_qa/01_dry_sand_avalanche_and_repose_grayscale.png",
+        "render_ms": 95.68,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.984314,
+          "mean_luma": 0.649886,
+          "min_luma": 0.113725,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_dry_sand_avalanche_and_repose",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/01_dry_sand_avalanche_and_repose.wgsl",
+        "mode": "anim",
+        "png": "/tmp/granular_qa/01_dry_sand_avalanche_and_repose_anim.png",
+        "render_ms": 115.35,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.984864,
+          "mean_luma": 0.640337,
+          "min_luma": 0.10528,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_dry_sand_avalanche_and_repose",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "01_dry_sand_avalanche_and_repose",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1716.8,
+      "total": 1793.98,
+      "validate": 45.92
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/granular/wgsl/01_dry_sand_avalanche_and_repose.wgsl"
+  },
+  {
+    "collection": "granular",
+    "glsl": "/root/work/glsl-studies/granular/lib/02_wet_to_dry_sand_capillary_fringe.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/02_wet_to_dry_sand_capillary_fringe.wgsl",
+        "mode": "hero",
+        "png": "/tmp/granular_qa/02_wet_to_dry_sand_capillary_fringe_hero.png",
+        "render_ms": 106.18,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.93305,
+          "mean_luma": 0.724327,
+          "min_luma": 0.063296,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_wet_to_dry_sand_capillary_fringe",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/02_wet_to_dry_sand_capillary_fringe.wgsl",
+        "mode": "macro",
+        "png": "/tmp/granular_qa/02_wet_to_dry_sand_capillary_fringe_macro.png",
+        "render_ms": 152.85,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.922119,
+          "mean_luma": 0.707144,
+          "min_luma": 0.194375,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_wet_to_dry_sand_capillary_fringe",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/02_wet_to_dry_sand_capillary_fringe.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/granular_qa/02_wet_to_dry_sand_capillary_fringe_grazing.png",
+        "render_ms": 92.09,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.949287,
+          "mean_luma": 0.662608,
+          "min_luma": 0.075627,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_wet_to_dry_sand_capillary_fringe",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/02_wet_to_dry_sand_capillary_fringe.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/granular_qa/02_wet_to_dry_sand_capillary_fringe_backlit.png",
+        "render_ms": 95.77,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.969178,
+          "mean_luma": 0.667068,
+          "min_luma": 0.055453,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_wet_to_dry_sand_capillary_fringe",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/02_wet_to_dry_sand_capillary_fringe.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/granular_qa/02_wet_to_dry_sand_capillary_fringe_grayscale.png",
+        "render_ms": 73.45,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.929412,
+          "mean_luma": 0.723709,
+          "min_luma": 0.05098,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_wet_to_dry_sand_capillary_fringe",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/02_wet_to_dry_sand_capillary_fringe.wgsl",
+        "mode": "anim",
+        "png": "/tmp/granular_qa/02_wet_to_dry_sand_capillary_fringe_anim.png",
+        "render_ms": 94.92,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.93305,
+          "mean_luma": 0.724326,
+          "min_luma": 0.063296,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_wet_to_dry_sand_capillary_fringe",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "02_wet_to_dry_sand_capillary_fringe",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 764.3,
+      "total": 796.5,
+      "validate": 3.96
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/granular/wgsl/02_wet_to_dry_sand_capillary_fringe.wgsl"
+  },
+  {
+    "collection": "granular",
+    "glsl": "/root/work/glsl-studies/granular/lib/03_sorted_shingle_and_pebble_bed.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/03_sorted_shingle_and_pebble_bed.wgsl",
+        "mode": "hero",
+        "png": "/tmp/granular_qa/03_sorted_shingle_and_pebble_bed_hero.png",
+        "render_ms": 132.93,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.863013,
+          "mean_luma": 0.52251,
+          "min_luma": 0.089609,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_sorted_shingle_and_pebble_bed",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/03_sorted_shingle_and_pebble_bed.wgsl",
+        "mode": "macro",
+        "png": "/tmp/granular_qa/03_sorted_shingle_and_pebble_bed_macro.png",
+        "render_ms": 109.73,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.855169,
+          "mean_luma": 0.5345,
+          "min_luma": 0.089645,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_sorted_shingle_and_pebble_bed",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/03_sorted_shingle_and_pebble_bed.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/granular_qa/03_sorted_shingle_and_pebble_bed_grazing.png",
+        "render_ms": 116.78,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.894385,
+          "mean_luma": 0.345307,
+          "min_luma": 0.078715,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_sorted_shingle_and_pebble_bed",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/03_sorted_shingle_and_pebble_bed.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/granular_qa/03_sorted_shingle_and_pebble_bed_backlit.png",
+        "render_ms": 118.8,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.913442,
+          "mean_luma": 0.421601,
+          "min_luma": 0.086558,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_sorted_shingle_and_pebble_bed",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/03_sorted_shingle_and_pebble_bed.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/granular_qa/03_sorted_shingle_and_pebble_bed_grayscale.png",
+        "render_ms": 80.6,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.878431,
+          "mean_luma": 0.578445,
+          "min_luma": 0.117647,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_sorted_shingle_and_pebble_bed",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/03_sorted_shingle_and_pebble_bed.wgsl",
+        "mode": "anim",
+        "png": "/tmp/granular_qa/03_sorted_shingle_and_pebble_bed_anim.png",
+        "render_ms": 124.54,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.863013,
+          "mean_luma": 0.52251,
+          "min_luma": 0.089609,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_sorted_shingle_and_pebble_bed",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "03_sorted_shingle_and_pebble_bed",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 835.4,
+      "total": 871.02,
+      "validate": 5.68
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/granular/wgsl/03_sorted_shingle_and_pebble_bed.wgsl"
+  },
+  {
+    "collection": "granular",
+    "glsl": "/root/work/glsl-studies/granular/lib/04_impact_crater_in_flour_powder.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/04_impact_crater_in_flour_powder.wgsl",
+        "mode": "hero",
+        "png": "/tmp/granular_qa/04_impact_crater_in_flour_powder_hero.png",
+        "render_ms": 521.15,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.890731,
+          "mean_luma": 0.678122,
+          "min_luma": 0.207591,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_impact_crater_in_flour_powder",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/04_impact_crater_in_flour_powder.wgsl",
+        "mode": "macro",
+        "png": "/tmp/granular_qa/04_impact_crater_in_flour_powder_macro.png",
+        "render_ms": 266.51,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.886526,
+          "mean_luma": 0.729963,
+          "min_luma": 0.125223,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_impact_crater_in_flour_powder",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/04_impact_crater_in_flour_powder.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/granular_qa/04_impact_crater_in_flour_powder_grazing.png",
+        "render_ms": 275.84,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.903329,
+          "mean_luma": 0.559512,
+          "min_luma": 0.124672,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_impact_crater_in_flour_powder",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/04_impact_crater_in_flour_powder.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/granular_qa/04_impact_crater_in_flour_powder_backlit.png",
+        "render_ms": 284.21,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.910622,
+          "mean_luma": 0.620511,
+          "min_luma": 0.159699,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_impact_crater_in_flour_powder",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/04_impact_crater_in_flour_powder.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/granular_qa/04_impact_crater_in_flour_powder_grayscale.png",
+        "render_ms": 212.38,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.890196,
+          "mean_luma": 0.679917,
+          "min_luma": 0.203922,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_impact_crater_in_flour_powder",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/04_impact_crater_in_flour_powder.wgsl",
+        "mode": "anim",
+        "png": "/tmp/granular_qa/04_impact_crater_in_flour_powder_anim.png",
+        "render_ms": 271.71,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.890731,
+          "mean_luma": 0.678066,
+          "min_luma": 0.20367,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_impact_crater_in_flour_powder",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "04_impact_crater_in_flour_powder",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 7451.85,
+      "total": 7500.47,
+      "validate": 4.29
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/granular/wgsl/04_impact_crater_in_flour_powder.wgsl"
+  },
+  {
+    "collection": "granular",
+    "glsl": "/root/work/glsl-studies/granular/lib/05_soil_horizon_profile_cutaway.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/05_soil_horizon_profile_cutaway.wgsl",
+        "mode": "hero",
+        "png": "/tmp/granular_qa/05_soil_horizon_profile_cutaway_hero.png",
+        "render_ms": 118.64,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.917867,
+          "mean_luma": 0.540578,
+          "min_luma": 0.035294,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_soil_horizon_profile_cutaway",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/05_soil_horizon_profile_cutaway.wgsl",
+        "mode": "macro",
+        "png": "/tmp/granular_qa/05_soil_horizon_profile_cutaway_macro.png",
+        "render_ms": 134.35,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.910024,
+          "mean_luma": 0.516367,
+          "min_luma": 0.052082,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_soil_horizon_profile_cutaway",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/05_soil_horizon_profile_cutaway.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/granular_qa/05_soil_horizon_profile_cutaway_grazing.png",
+        "render_ms": 119.11,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.901882,
+          "mean_luma": 0.460685,
+          "min_luma": 0.031089,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_soil_horizon_profile_cutaway",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/05_soil_horizon_profile_cutaway.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/granular_qa/05_soil_horizon_profile_cutaway_backlit.png",
+        "render_ms": 113.81,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.85098,
+          "mean_luma": 0.49007,
+          "min_luma": 0.028002,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_soil_horizon_profile_cutaway",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/05_soil_horizon_profile_cutaway.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/granular_qa/05_soil_horizon_profile_cutaway_grayscale.png",
+        "render_ms": 76.86,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.917647,
+          "mean_luma": 0.546896,
+          "min_luma": 0.035294,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_soil_horizon_profile_cutaway",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/05_soil_horizon_profile_cutaway.wgsl",
+        "mode": "anim",
+        "png": "/tmp/granular_qa/05_soil_horizon_profile_cutaway_anim.png",
+        "render_ms": 115.26,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.917867,
+          "mean_luma": 0.539501,
+          "min_luma": 0.031923,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_soil_horizon_profile_cutaway",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "05_soil_horizon_profile_cutaway",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 805.5,
+      "total": 838.38,
+      "validate": 4.43
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/granular/wgsl/05_soil_horizon_profile_cutaway.wgsl"
+  },
+  {
+    "collection": "granular",
+    "glsl": "/root/work/glsl-studies/granular/lib/06_glowing_ash_and_charcoal_bed.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/06_glowing_ash_and_charcoal_bed.wgsl",
+        "mode": "hero",
+        "png": "/tmp/granular_qa/06_glowing_ash_and_charcoal_bed_hero.png",
+        "render_ms": 290.41,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.955416,
+          "mean_luma": 0.641168,
+          "min_luma": 0.133333,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_glowing_ash_and_charcoal_bed",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/06_glowing_ash_and_charcoal_bed.wgsl",
+        "mode": "macro",
+        "png": "/tmp/granular_qa/06_glowing_ash_and_charcoal_bed_macro.png",
+        "render_ms": 143.06,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.955416,
+          "mean_luma": 0.598097,
+          "min_luma": 0.177871,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_glowing_ash_and_charcoal_bed",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/06_glowing_ash_and_charcoal_bed.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/granular_qa/06_glowing_ash_and_charcoal_bed_grazing.png",
+        "render_ms": 135.25,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.955416,
+          "mean_luma": 0.445264,
+          "min_luma": 0.133333,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_glowing_ash_and_charcoal_bed",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/06_glowing_ash_and_charcoal_bed.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/granular_qa/06_glowing_ash_and_charcoal_bed_backlit.png",
+        "render_ms": 140.98,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.955699,
+          "mean_luma": 0.622755,
+          "min_luma": 0.133333,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_glowing_ash_and_charcoal_bed",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/06_glowing_ash_and_charcoal_bed.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/granular_qa/06_glowing_ash_and_charcoal_bed_grayscale.png",
+        "render_ms": 82.71,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.901961,
+          "mean_luma": 0.754601,
+          "min_luma": 0.141176,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_glowing_ash_and_charcoal_bed",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/06_glowing_ash_and_charcoal_bed.wgsl",
+        "mode": "anim",
+        "png": "/tmp/granular_qa/06_glowing_ash_and_charcoal_bed_anim.png",
+        "render_ms": 132.38,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.955416,
+          "mean_luma": 0.639837,
+          "min_luma": 0.133333,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_glowing_ash_and_charcoal_bed",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "06_glowing_ash_and_charcoal_bed",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1061.69,
+      "total": 1094.63,
+      "validate": 4.87
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/granular/wgsl/06_glowing_ash_and_charcoal_bed.wgsl"
+  },
+  {
+    "collection": "granular",
+    "glsl": "/root/work/glsl-studies/granular/lib/07_coarse_sea_salt_hopper_flakes.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/07_coarse_sea_salt_hopper_flakes.wgsl",
+        "mode": "hero",
+        "png": "/tmp/granular_qa/07_coarse_sea_salt_hopper_flakes_hero.png",
+        "render_ms": 123.11,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.901961,
+          "mean_luma": 0.322525,
+          "min_luma": 0.097489,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_coarse_sea_salt_hopper_flakes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/07_coarse_sea_salt_hopper_flakes.wgsl",
+        "mode": "macro",
+        "png": "/tmp/granular_qa/07_coarse_sea_salt_hopper_flakes_macro.png",
+        "render_ms": 85.23,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.905882,
+          "mean_luma": 0.63137,
+          "min_luma": 0.282353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_coarse_sea_salt_hopper_flakes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/07_coarse_sea_salt_hopper_flakes.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/granular_qa/07_coarse_sea_salt_hopper_flakes_grazing.png",
+        "render_ms": 111.45,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.905599,
+          "mean_luma": 0.271499,
+          "min_luma": 0.086007,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_coarse_sea_salt_hopper_flakes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/07_coarse_sea_salt_hopper_flakes.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/granular_qa/07_coarse_sea_salt_hopper_flakes_backlit.png",
+        "render_ms": 158.07,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.921569,
+          "mean_luma": 0.516528,
+          "min_luma": 0.097489,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_coarse_sea_salt_hopper_flakes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/07_coarse_sea_salt_hopper_flakes.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/granular_qa/07_coarse_sea_salt_hopper_flakes_grayscale.png",
+        "render_ms": 75.06,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.901961,
+          "mean_luma": 0.320753,
+          "min_luma": 0.098039,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_coarse_sea_salt_hopper_flakes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/07_coarse_sea_salt_hopper_flakes.wgsl",
+        "mode": "anim",
+        "png": "/tmp/granular_qa/07_coarse_sea_salt_hopper_flakes_anim.png",
+        "render_ms": 117.27,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.901961,
+          "mean_luma": 0.322525,
+          "min_luma": 0.097489,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_coarse_sea_salt_hopper_flakes",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "07_coarse_sea_salt_hopper_flakes",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 797.43,
+      "total": 832.81,
+      "validate": 4.43
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/granular/wgsl/07_coarse_sea_salt_hopper_flakes.wgsl"
+  },
+  {
+    "collection": "granular",
+    "glsl": "/root/work/glsl-studies/granular/lib/08_roasted_coffee_grounds_heap.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/08_roasted_coffee_grounds_heap.wgsl",
+        "mode": "hero",
+        "png": "/tmp/granular_qa/08_roasted_coffee_grounds_heap_hero.png",
+        "render_ms": 72.75,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.938356,
+          "mean_luma": 0.588592,
+          "min_luma": 0.101857,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_roasted_coffee_grounds_heap",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/08_roasted_coffee_grounds_heap.wgsl",
+        "mode": "macro",
+        "png": "/tmp/granular_qa/08_roasted_coffee_grounds_heap_macro.png",
+        "render_ms": 176.79,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.926875,
+          "mean_luma": 0.315449,
+          "min_luma": 0.089542,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_roasted_coffee_grounds_heap",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/08_roasted_coffee_grounds_heap.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/granular_qa/08_roasted_coffee_grounds_heap_grazing.png",
+        "render_ms": 75.5,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.934151,
+          "mean_luma": 0.47973,
+          "min_luma": 0.089542,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_roasted_coffee_grounds_heap",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/08_roasted_coffee_grounds_heap.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/granular_qa/08_roasted_coffee_grounds_heap_backlit.png",
+        "render_ms": 77.83,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.969178,
+          "mean_luma": 0.612322,
+          "min_luma": 0.106613,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_roasted_coffee_grounds_heap",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/08_roasted_coffee_grounds_heap.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/granular_qa/08_roasted_coffee_grounds_heap_grayscale.png",
+        "render_ms": 58.69,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.929412,
+          "mean_luma": 0.589992,
+          "min_luma": 0.113725,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_roasted_coffee_grounds_heap",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/08_roasted_coffee_grounds_heap.wgsl",
+        "mode": "anim",
+        "png": "/tmp/granular_qa/08_roasted_coffee_grounds_heap_anim.png",
+        "render_ms": 67.25,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.946199,
+          "mean_luma": 0.591021,
+          "min_luma": 0.101857,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_roasted_coffee_grounds_heap",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_roasted_coffee_grounds_heap",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 654.93,
+      "total": 686.9,
+      "validate": 4.47
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/granular/wgsl/08_roasted_coffee_grounds_heap.wgsl"
+  },
+  {
+    "collection": "granular",
+    "glsl": "/root/work/glsl-studies/granular/lib/09_wind_sorted_ripple_crests.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/09_wind_sorted_ripple_crests.wgsl",
+        "mode": "hero",
+        "png": "/tmp/granular_qa/09_wind_sorted_ripple_crests_hero.png",
+        "render_ms": 120.91,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.981226,
+          "mean_luma": 0.554626,
+          "min_luma": 0.123169,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_wind_sorted_ripple_crests",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/09_wind_sorted_ripple_crests.wgsl",
+        "mode": "macro",
+        "png": "/tmp/granular_qa/09_wind_sorted_ripple_crests_macro.png",
+        "render_ms": 145.79,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.985147,
+          "mean_luma": 0.70448,
+          "min_luma": 0.16347,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_wind_sorted_ripple_crests",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/09_wind_sorted_ripple_crests.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/granular_qa/09_wind_sorted_ripple_crests_grazing.png",
+        "render_ms": 112.36,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.970562,
+          "mean_luma": 0.481319,
+          "min_luma": 0.087942,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_wind_sorted_ripple_crests",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/09_wind_sorted_ripple_crests.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/granular_qa/09_wind_sorted_ripple_crests_backlit.png",
+        "render_ms": 106.58,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.991874,
+          "mean_luma": 0.574254,
+          "min_luma": 0.122969,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_wind_sorted_ripple_crests",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/09_wind_sorted_ripple_crests.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/granular_qa/09_wind_sorted_ripple_crests_grayscale.png",
+        "render_ms": 87.62,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.976471,
+          "mean_luma": 0.56031,
+          "min_luma": 0.12549,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_wind_sorted_ripple_crests",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/09_wind_sorted_ripple_crests.wgsl",
+        "mode": "anim",
+        "png": "/tmp/granular_qa/09_wind_sorted_ripple_crests_anim.png",
+        "render_ms": 112.98,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.977304,
+          "mean_luma": 0.554105,
+          "min_luma": 0.126807,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_wind_sorted_ripple_crests",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "09_wind_sorted_ripple_crests",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 808.45,
+      "total": 842.05,
+      "validate": 3.94
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/granular/wgsl/09_wind_sorted_ripple_crests.wgsl"
+  },
+  {
+    "collection": "granular",
+    "glsl": "/root/work/glsl-studies/granular/lib/10_crumbling_dried_clay_clods.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/10_crumbling_dried_clay_clods.wgsl",
+        "mode": "hero",
+        "png": "/tmp/granular_qa/10_crumbling_dried_clay_clods_hero.png",
+        "render_ms": 129.11,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.880288,
+          "mean_luma": 0.679286,
+          "min_luma": 0.06186,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_crumbling_dried_clay_clods",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/10_crumbling_dried_clay_clods.wgsl",
+        "mode": "macro",
+        "png": "/tmp/granular_qa/10_crumbling_dried_clay_clods_macro.png",
+        "render_ms": 138.85,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.873813,
+          "mean_luma": 0.690612,
+          "min_luma": 0.057104,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_crumbling_dried_clay_clods",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/10_crumbling_dried_clay_clods.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/granular_qa/10_crumbling_dried_clay_clods_grazing.png",
+        "render_ms": 134.97,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.857844,
+          "mean_luma": 0.555901,
+          "min_luma": 0.045906,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_crumbling_dried_clay_clods",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/10_crumbling_dried_clay_clods.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/granular_qa/10_crumbling_dried_clay_clods_backlit.png",
+        "render_ms": 132.52,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.86597,
+          "mean_luma": 0.596089,
+          "min_luma": 0.048994,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_crumbling_dried_clay_clods",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/10_crumbling_dried_clay_clods.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/granular_qa/10_crumbling_dried_clay_clods_grayscale.png",
+        "render_ms": 82.79,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.886275,
+          "mean_luma": 0.692793,
+          "min_luma": 0.066667,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_crumbling_dried_clay_clods",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "granular",
+        "file": "/root/work/glsl-studies/granular/wgsl/10_crumbling_dried_clay_clods.wgsl",
+        "mode": "anim",
+        "png": "/tmp/granular_qa/10_crumbling_dried_clay_clods_anim.png",
+        "render_ms": 129.15,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.880854,
+          "mean_luma": 0.674041,
+          "min_luma": 0.064947,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_crumbling_dried_clay_clods",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "10_crumbling_dried_clay_clods",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 873.69,
+      "total": 908.0,
+      "validate": 4.8
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/granular/wgsl/10_crumbling_dried_clay_clods.wgsl"
+  }
+]

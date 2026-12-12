@@ -1,0 +1,4232 @@
+[
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/01_glacial_trough.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/01_glacial_trough.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/01_glacial_trough_hero.png",
+        "render_ms": 308.73,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.899408,
+          "mean_luma": 0.347283,
+          "min_luma": 0.129751,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_glacial_trough",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/01_glacial_trough.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/01_glacial_trough_macro.png",
+        "render_ms": 121.39,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.884838,
+          "mean_luma": 0.281305,
+          "min_luma": 0.097813,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_glacial_trough",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/01_glacial_trough.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/01_glacial_trough_grazing.png",
+        "render_ms": 121.29,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.829386,
+          "mean_luma": 0.334738,
+          "min_luma": 0.129751,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_glacial_trough",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/01_glacial_trough.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/01_glacial_trough_backlit.png",
+        "render_ms": 121.72,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.899408,
+          "mean_luma": 0.347283,
+          "min_luma": 0.129751,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_glacial_trough",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/01_glacial_trough.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/01_glacial_trough_grayscale.png",
+        "render_ms": 99.33,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.886275,
+          "mean_luma": 0.505659,
+          "min_luma": 0.133333,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_glacial_trough",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/01_glacial_trough.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/01_glacial_trough_anim.png",
+        "render_ms": 120.86,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.899408,
+          "mean_luma": 0.347283,
+          "min_luma": 0.129751,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_glacial_trough",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.4991,
+      "pct": 0.917
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "01_glacial_trough",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1224.93,
+      "total": 1267.74,
+      "validate": 25.35
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/01_glacial_trough.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/02_dune_sea.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/02_dune_sea.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/02_dune_sea_hero.png",
+        "render_ms": 61.51,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.802441,
+          "mean_luma": 0.529705,
+          "min_luma": 0.314352,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_dune_sea",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/02_dune_sea.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/02_dune_sea_macro.png",
+        "render_ms": 52.4,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.794865,
+          "mean_luma": 0.472682,
+          "min_luma": 0.316287,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_dune_sea",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/02_dune_sea.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/02_dune_sea_grazing.png",
+        "render_ms": 60.44,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.834699,
+          "mean_luma": 0.694631,
+          "min_luma": 0.311264,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_dune_sea",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/02_dune_sea.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/02_dune_sea_backlit.png",
+        "render_ms": 58.56,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.802441,
+          "mean_luma": 0.529705,
+          "min_luma": 0.314352,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_dune_sea",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/02_dune_sea.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/02_dune_sea_grayscale.png",
+        "render_ms": 35.39,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.862745,
+          "mean_luma": 0.702689,
+          "min_luma": 0.403922,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_dune_sea",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/02_dune_sea.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/02_dune_sea_anim.png",
+        "render_ms": 58.46,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.802441,
+          "mean_luma": 0.529705,
+          "min_luma": 0.314352,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_dune_sea",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.4944,
+      "pct": 0.199
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "02_dune_sea",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1297.85,
+      "total": 1315.76,
+      "validate": 1.32
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/02_dune_sea.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/03_bedded_canyon.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/03_bedded_canyon.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/03_bedded_canyon_hero.png",
+        "render_ms": 86.68,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.812333,
+          "mean_luma": 0.424954,
+          "min_luma": 0.100484,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_bedded_canyon",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/03_bedded_canyon.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/03_bedded_canyon_macro.png",
+        "render_ms": 56.03,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.790692,
+          "mean_luma": 0.416488,
+          "min_luma": 0.099918,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_bedded_canyon",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/03_bedded_canyon.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/03_bedded_canyon_grazing.png",
+        "render_ms": 90.48,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.849513,
+          "mean_luma": 0.406129,
+          "min_luma": 0.104956,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_bedded_canyon",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/03_bedded_canyon.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/03_bedded_canyon_backlit.png",
+        "render_ms": 86.58,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.812333,
+          "mean_luma": 0.424954,
+          "min_luma": 0.100484,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_bedded_canyon",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/03_bedded_canyon.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/03_bedded_canyon_grayscale.png",
+        "render_ms": 59.76,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.839216,
+          "mean_luma": 0.570332,
+          "min_luma": 0.12549,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_bedded_canyon",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/03_bedded_canyon.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/03_bedded_canyon_anim.png",
+        "render_ms": 85.5,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.812333,
+          "mean_luma": 0.424954,
+          "min_luma": 0.100484,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_bedded_canyon",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.2531,
+      "pct": 0.359
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "03_bedded_canyon",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1219.44,
+      "total": 1237.45,
+      "validate": 1.72
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/03_bedded_canyon.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/04_clay_badlands.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/04_clay_badlands.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/04_clay_badlands_hero.png",
+        "render_ms": 89.64,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.839285,
+          "mean_luma": 0.598852,
+          "min_luma": 0.207256,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_clay_badlands",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/04_clay_badlands.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/04_clay_badlands_macro.png",
+        "render_ms": 93.21,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.835647,
+          "mean_luma": 0.652092,
+          "min_luma": 0.204096,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_clay_badlands",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/04_clay_badlands.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/04_clay_badlands_grazing.png",
+        "render_ms": 92.31,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.861545,
+          "mean_luma": 0.496251,
+          "min_luma": 0.206031,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_clay_badlands",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/04_clay_badlands.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/04_clay_badlands_backlit.png",
+        "render_ms": 90.05,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.839285,
+          "mean_luma": 0.598852,
+          "min_luma": 0.207256,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_clay_badlands",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/04_clay_badlands.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/04_clay_badlands_grayscale.png",
+        "render_ms": 60.07,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.831373,
+          "mean_luma": 0.67159,
+          "min_luma": 0.282353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_clay_badlands",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/04_clay_badlands.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/04_clay_badlands_anim.png",
+        "render_ms": 90.12,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.839285,
+          "mean_luma": 0.598852,
+          "min_luma": 0.207256,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_clay_badlands",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 1.2891,
+      "pct": 2.406
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "04_clay_badlands",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1789.01,
+      "total": 1828.8,
+      "validate": 1.64
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/04_clay_badlands.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/05_basalt_headland.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/05_basalt_headland.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/05_basalt_headland_hero.png",
+        "render_ms": 73.91,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.827336,
+          "mean_luma": 0.498111,
+          "min_luma": 0.081535,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_basalt_headland",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/05_basalt_headland.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/05_basalt_headland_macro.png",
+        "render_ms": 70.75,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.714611,
+          "mean_luma": 0.396126,
+          "min_luma": 0.049045,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_basalt_headland",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/05_basalt_headland.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/05_basalt_headland_grazing.png",
+        "render_ms": 67.75,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.887344,
+          "mean_luma": 0.434958,
+          "min_luma": 0.085173,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_basalt_headland",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/05_basalt_headland.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/05_basalt_headland_backlit.png",
+        "render_ms": 73.74,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.827336,
+          "mean_luma": 0.498111,
+          "min_luma": 0.081535,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_basalt_headland",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/05_basalt_headland.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/05_basalt_headland_grayscale.png",
+        "render_ms": 49.31,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.803922,
+          "mean_luma": 0.455136,
+          "min_luma": 0.082353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_basalt_headland",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/05_basalt_headland.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/05_basalt_headland_anim.png",
+        "render_ms": 74.77,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.824249,
+          "mean_luma": 0.499013,
+          "min_luma": 0.081535,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_basalt_headland",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.2734,
+      "pct": 0.429
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "05_basalt_headland",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1125.6,
+      "total": 1144.16,
+      "validate": 1.48
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/05_basalt_headland.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/06_tower_karst.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/06_tower_karst.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/06_tower_karst_hero.png",
+        "render_ms": 189.99,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.804173,
+          "mean_luma": 0.406658,
+          "min_luma": 0.139792,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_tower_karst",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/06_tower_karst.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/06_tower_karst_macro.png",
+        "render_ms": 103.62,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.792409,
+          "mean_luma": 0.318581,
+          "min_luma": 0.035011,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_tower_karst",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/06_tower_karst.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/06_tower_karst_grazing.png",
+        "render_ms": 99.9,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.79987,
+          "mean_luma": 0.408506,
+          "min_luma": 0.098343,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_tower_karst",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/06_tower_karst.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/06_tower_karst_backlit.png",
+        "render_ms": 100.03,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.804173,
+          "mean_luma": 0.406658,
+          "min_luma": 0.139792,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_tower_karst",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/06_tower_karst.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/06_tower_karst_grayscale.png",
+        "render_ms": 67.59,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.803922,
+          "mean_luma": 0.448966,
+          "min_luma": 0.141176,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_tower_karst",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/06_tower_karst.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/06_tower_karst_anim.png",
+        "render_ms": 101.24,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.804173,
+          "mean_luma": 0.406658,
+          "min_luma": 0.139792,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_tower_karst",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.7149,
+      "pct": 1.37
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "06_tower_karst",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2074.12,
+      "total": 2092.14,
+      "validate": 2.11
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/06_tower_karst.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/07_braided_outwash.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/07_braided_outwash.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/07_braided_outwash_hero.png",
+        "render_ms": 87.21,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.775621,
+          "mean_luma": 0.426117,
+          "min_luma": 0.077063,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_braided_outwash",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/07_braided_outwash.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/07_braided_outwash_macro.png",
+        "render_ms": 76.3,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.775621,
+          "mean_luma": 0.470941,
+          "min_luma": 0.07733,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_braided_outwash",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/07_braided_outwash.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/07_braided_outwash_grazing.png",
+        "render_ms": 89.22,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.840285,
+          "mean_luma": 0.40187,
+          "min_luma": 0.081535,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_braided_outwash",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/07_braided_outwash.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/07_braided_outwash_backlit.png",
+        "render_ms": 87.2,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.775621,
+          "mean_luma": 0.426117,
+          "min_luma": 0.077063,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_braided_outwash",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/07_braided_outwash.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/07_braided_outwash_grayscale.png",
+        "render_ms": 65.46,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.776471,
+          "mean_luma": 0.556405,
+          "min_luma": 0.172549,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_braided_outwash",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/07_braided_outwash.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/07_braided_outwash_anim.png",
+        "render_ms": 86.47,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.775621,
+          "mean_luma": 0.426133,
+          "min_luma": 0.077063,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_braided_outwash",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.3113,
+      "pct": 0.358
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "07_braided_outwash",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1366.58,
+      "total": 1383.83,
+      "validate": 1.36
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/07_braided_outwash.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/08_tidal_marsh.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/08_tidal_marsh.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/08_tidal_marsh_hero.png",
+        "render_ms": 65.51,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.81045,
+          "mean_luma": 0.412124,
+          "min_luma": 0.061361,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_tidal_marsh",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/08_tidal_marsh.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/08_tidal_marsh_macro.png",
+        "render_ms": 53.91,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.839652,
+          "mean_luma": 0.488425,
+          "min_luma": 0.049864,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_tidal_marsh",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/08_tidal_marsh.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/08_tidal_marsh_grazing.png",
+        "render_ms": 65.99,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.853136,
+          "mean_luma": 0.424507,
+          "min_luma": 0.066384,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_tidal_marsh",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/08_tidal_marsh.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/08_tidal_marsh_backlit.png",
+        "render_ms": 65.02,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.81045,
+          "mean_luma": 0.412124,
+          "min_luma": 0.061361,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_tidal_marsh",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/08_tidal_marsh.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/08_tidal_marsh_grayscale.png",
+        "render_ms": 56.54,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.796078,
+          "mean_luma": 0.514184,
+          "min_luma": 0.078431,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_tidal_marsh",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/08_tidal_marsh.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/08_tidal_marsh_anim.png",
+        "render_ms": 64.49,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.81045,
+          "mean_luma": 0.412122,
+          "min_luma": 0.061361,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_tidal_marsh",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 1.3096,
+      "pct": 2.712
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_tidal_marsh",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1377.19,
+      "total": 1395.32,
+      "validate": 1.33
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/08_tidal_marsh.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/09_granite_tarn.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/09_granite_tarn.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/09_granite_tarn_hero.png",
+        "render_ms": 113.21,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.873624,
+          "mean_luma": 0.458718,
+          "min_luma": 0.089682,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_granite_tarn",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/09_granite_tarn.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/09_granite_tarn_macro.png",
+        "render_ms": 106.38,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.828217,
+          "mean_luma": 0.396973,
+          "min_luma": 0.061932,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_granite_tarn",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/09_granite_tarn.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/09_granite_tarn_grazing.png",
+        "render_ms": 110.11,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.807544,
+          "mean_luma": 0.277242,
+          "min_luma": 0.094154,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_granite_tarn",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/09_granite_tarn.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/09_granite_tarn_backlit.png",
+        "render_ms": 113.79,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.873624,
+          "mean_luma": 0.458718,
+          "min_luma": 0.089682,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_granite_tarn",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/09_granite_tarn.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/09_granite_tarn_grayscale.png",
+        "render_ms": 71.03,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.87451,
+          "mean_luma": 0.606812,
+          "min_luma": 0.188235,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_granite_tarn",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/09_granite_tarn.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/09_granite_tarn_anim.png",
+        "render_ms": 112.58,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.873624,
+          "mean_luma": 0.458786,
+          "min_luma": 0.089682,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_granite_tarn",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.7096,
+      "pct": 0.86
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "09_granite_tarn",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1679.36,
+      "total": 1697.54,
+      "validate": 1.42
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/09_granite_tarn.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/10_polygon_tundra.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/10_polygon_tundra.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/10_polygon_tundra_hero.png",
+        "render_ms": 94.1,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.957948,
+          "mean_luma": 0.455493,
+          "min_luma": 0.115429,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_polygon_tundra",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/10_polygon_tundra.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/10_polygon_tundra_macro.png",
+        "render_ms": 78.95,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.957948,
+          "mean_luma": 0.466882,
+          "min_luma": 0.087113,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_polygon_tundra",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/10_polygon_tundra.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/10_polygon_tundra_grazing.png",
+        "render_ms": 91.11,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.766625,
+          "mean_luma": 0.432985,
+          "min_luma": 0.103947,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_polygon_tundra",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/10_polygon_tundra.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/10_polygon_tundra_backlit.png",
+        "render_ms": 94.84,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.957948,
+          "mean_luma": 0.455493,
+          "min_luma": 0.115429,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_polygon_tundra",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/10_polygon_tundra.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/10_polygon_tundra_grayscale.png",
+        "render_ms": 66.18,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.784314,
+          "mean_luma": 0.570656,
+          "min_luma": 0.14902,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_polygon_tundra",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/10_polygon_tundra.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/10_polygon_tundra_anim.png",
+        "render_ms": 94.46,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.957948,
+          "mean_luma": 0.455512,
+          "min_luma": 0.115429,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_polygon_tundra",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.8433,
+      "pct": 1.371
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "10_polygon_tundra",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1481.91,
+      "total": 1499.5,
+      "validate": 1.67
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/10_polygon_tundra.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/11_impact_crater.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/11_impact_crater.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/11_impact_crater_hero.png",
+        "render_ms": 102.79,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.828622,
+          "mean_luma": 0.564479,
+          "min_luma": 0.216962,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_impact_crater",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/11_impact_crater.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/11_impact_crater_macro.png",
+        "render_ms": 91.62,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.83226,
+          "mean_luma": 0.494957,
+          "min_luma": 0.186444,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_impact_crater",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/11_impact_crater.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/11_impact_crater_grazing.png",
+        "render_ms": 128.88,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.798634,
+          "mean_luma": 0.380991,
+          "min_luma": 0.205517,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_impact_crater",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/11_impact_crater.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/11_impact_crater_backlit.png",
+        "render_ms": 103.35,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.828622,
+          "mean_luma": 0.564479,
+          "min_luma": 0.216962,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_impact_crater",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/11_impact_crater.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/11_impact_crater_grayscale.png",
+        "render_ms": 91.23,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.811765,
+          "mean_luma": 0.647729,
+          "min_luma": 0.239216,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_impact_crater",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/11_impact_crater.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/11_impact_crater_anim.png",
+        "render_ms": 103.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.828622,
+          "mean_luma": 0.564479,
+          "min_luma": 0.216962,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "11_impact_crater",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.6775,
+      "pct": 1.176
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "11_impact_crater",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2124.92,
+      "total": 2143.48,
+      "validate": 1.74
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/11_impact_crater.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/12_folded_hogbacks.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/12_folded_hogbacks.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/12_folded_hogbacks_hero.png",
+        "render_ms": 95.3,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.831427,
+          "mean_luma": 0.583036,
+          "min_luma": 0.190247,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_folded_hogbacks",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/12_folded_hogbacks.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/12_folded_hogbacks_macro.png",
+        "render_ms": 87.56,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.831427,
+          "mean_luma": 0.596423,
+          "min_luma": 0.159425,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_folded_hogbacks",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/12_folded_hogbacks.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/12_folded_hogbacks_grazing.png",
+        "render_ms": 111.5,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.880602,
+          "mean_luma": 0.462554,
+          "min_luma": 0.190247,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_folded_hogbacks",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/12_folded_hogbacks.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/12_folded_hogbacks_backlit.png",
+        "render_ms": 95.79,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.831427,
+          "mean_luma": 0.583036,
+          "min_luma": 0.190247,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_folded_hogbacks",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/12_folded_hogbacks.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/12_folded_hogbacks_grayscale.png",
+        "render_ms": 75.44,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.815686,
+          "mean_luma": 0.605282,
+          "min_luma": 0.223529,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_folded_hogbacks",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/12_folded_hogbacks.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/12_folded_hogbacks_anim.png",
+        "render_ms": 95.48,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.831427,
+          "mean_luma": 0.583036,
+          "min_luma": 0.190247,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "12_folded_hogbacks",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.5,
+      "pct": 0.828
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "12_folded_hogbacks",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2031.52,
+      "total": 2050.29,
+      "validate": 1.46
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/12_folded_hogbacks.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/13_scoria_breach.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/13_scoria_breach.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/13_scoria_breach_hero.png",
+        "render_ms": 96.1,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.788503,
+          "mean_luma": 0.451247,
+          "min_luma": 0.140358,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_scoria_breach",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/13_scoria_breach.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/13_scoria_breach_macro.png",
+        "render_ms": 77.03,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.800818,
+          "mean_luma": 0.455304,
+          "min_luma": 0.059107,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_scoria_breach",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/13_scoria_breach.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/13_scoria_breach_grazing.png",
+        "render_ms": 92.12,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.962153,
+          "mean_luma": 0.410822,
+          "min_luma": 0.128877,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_scoria_breach",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/13_scoria_breach.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/13_scoria_breach_backlit.png",
+        "render_ms": 96.15,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.788503,
+          "mean_luma": 0.451247,
+          "min_luma": 0.140358,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_scoria_breach",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/13_scoria_breach.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/13_scoria_breach_grayscale.png",
+        "render_ms": 62.44,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.8,
+          "mean_luma": 0.475762,
+          "min_luma": 0.133333,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_scoria_breach",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/13_scoria_breach.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/13_scoria_breach_anim.png",
+        "render_ms": 95.4,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.788503,
+          "mean_luma": 0.451247,
+          "min_luma": 0.140358,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "13_scoria_breach",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.2426,
+      "pct": 0.273
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "13_scoria_breach",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1638.86,
+      "total": 1656.12,
+      "validate": 1.39
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/13_scoria_breach.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/14_reef_pass.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/14_reef_pass.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/14_reef_pass_hero.png",
+        "render_ms": 104.78,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.901646,
+          "mean_luma": 0.58076,
+          "min_luma": 0.317929,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_reef_pass",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/14_reef_pass.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/14_reef_pass_macro.png",
+        "render_ms": 74.54,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.905285,
+          "mean_luma": 0.75115,
+          "min_luma": 0.467494,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_reef_pass",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/14_reef_pass.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/14_reef_pass_grazing.png",
+        "render_ms": 103.54,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.869707,
+          "mean_luma": 0.50421,
+          "min_luma": 0.249157,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_reef_pass",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/14_reef_pass.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/14_reef_pass_backlit.png",
+        "render_ms": 106.86,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.901646,
+          "mean_luma": 0.58076,
+          "min_luma": 0.317929,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_reef_pass",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/14_reef_pass.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/14_reef_pass_grayscale.png",
+        "render_ms": 62.41,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.886275,
+          "mean_luma": 0.574691,
+          "min_luma": 0.337255,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_reef_pass",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/14_reef_pass.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/14_reef_pass_anim.png",
+        "render_ms": 104.66,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.901646,
+          "mean_luma": 0.580757,
+          "min_luma": 0.317929,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "14_reef_pass",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.1284,
+      "pct": 0.098
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "14_reef_pass",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2417.02,
+      "total": 2436.08,
+      "validate": 1.5
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/14_reef_pass.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/15_evaporite_salar.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/15_evaporite_salar.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/15_evaporite_salar_hero.png",
+        "render_ms": 93.07,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.962153,
+          "mean_luma": 0.655053,
+          "min_luma": 0.287371,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "15_evaporite_salar",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/15_evaporite_salar.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/15_evaporite_salar_macro.png",
+        "render_ms": 85.79,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.894318,
+          "mean_luma": 0.528102,
+          "min_luma": 0.297468,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "15_evaporite_salar",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/15_evaporite_salar.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/15_evaporite_salar_grazing.png",
+        "render_ms": 98.6,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.913925,
+          "mean_luma": 0.6452,
+          "min_luma": 0.273671,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "15_evaporite_salar",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/15_evaporite_salar.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/15_evaporite_salar_backlit.png",
+        "render_ms": 93.02,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.962153,
+          "mean_luma": 0.655053,
+          "min_luma": 0.287371,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "15_evaporite_salar",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/15_evaporite_salar.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/15_evaporite_salar_grayscale.png",
+        "render_ms": 57.07,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.909804,
+          "mean_luma": 0.747262,
+          "min_luma": 0.309804,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "15_evaporite_salar",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/15_evaporite_salar.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/15_evaporite_salar_anim.png",
+        "render_ms": 93.39,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.962153,
+          "mean_luma": 0.655053,
+          "min_luma": 0.287371,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "15_evaporite_salar",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.512,
+      "pct": 0.726
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "15_evaporite_salar",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2354.62,
+      "total": 2372.91,
+      "validate": 1.62
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/15_evaporite_salar.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/16_yardang_corridor.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/16_yardang_corridor.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/16_yardang_corridor_hero.png",
+        "render_ms": 306.14,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.865467,
+          "mean_luma": 0.549595,
+          "min_luma": 0.18421,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "16_yardang_corridor",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/16_yardang_corridor.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/16_yardang_corridor_macro.png",
+        "render_ms": 84.53,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.961036,
+          "mean_luma": 0.565111,
+          "min_luma": 0.185147,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "16_yardang_corridor",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/16_yardang_corridor.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/16_yardang_corridor_grazing.png",
+        "render_ms": 91.56,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.827238,
+          "mean_luma": 0.501795,
+          "min_luma": 0.155993,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "16_yardang_corridor",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/16_yardang_corridor.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/16_yardang_corridor_backlit.png",
+        "render_ms": 95.51,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.865467,
+          "mean_luma": 0.549595,
+          "min_luma": 0.18421,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "16_yardang_corridor",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/16_yardang_corridor.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/16_yardang_corridor_grayscale.png",
+        "render_ms": 56.38,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.823529,
+          "mean_luma": 0.585772,
+          "min_luma": 0.156863,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "16_yardang_corridor",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/16_yardang_corridor.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/16_yardang_corridor_anim.png",
+        "render_ms": 96.02,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.865467,
+          "mean_luma": 0.549595,
+          "min_luma": 0.18421,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "16_yardang_corridor",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.3764,
+      "pct": 0.66
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "16_yardang_corridor",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1909.32,
+      "total": 1927.8,
+      "validate": 1.17
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/16_yardang_corridor.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/17_sinter_steps.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/17_sinter_steps.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/17_sinter_steps_hero.png",
+        "render_ms": 102.81,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.910874,
+          "mean_luma": 0.689061,
+          "min_luma": 0.293336,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "17_sinter_steps",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/17_sinter_steps.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/17_sinter_steps_macro.png",
+        "render_ms": 77.38,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.915078,
+          "mean_luma": 0.760993,
+          "min_luma": 0.449162,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "17_sinter_steps",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/17_sinter_steps.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/17_sinter_steps_grazing.png",
+        "render_ms": 99.69,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.868287,
+          "mean_luma": 0.564471,
+          "min_luma": 0.262797,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "17_sinter_steps",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/17_sinter_steps.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/17_sinter_steps_backlit.png",
+        "render_ms": 102.29,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.910874,
+          "mean_luma": 0.689061,
+          "min_luma": 0.293336,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "17_sinter_steps",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/17_sinter_steps.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/17_sinter_steps_grayscale.png",
+        "render_ms": 58.56,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.882353,
+          "mean_luma": 0.716531,
+          "min_luma": 0.352941,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "17_sinter_steps",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/17_sinter_steps.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/17_sinter_steps_anim.png",
+        "render_ms": 103.9,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.910874,
+          "mean_luma": 0.6891,
+          "min_luma": 0.292502,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "17_sinter_steps",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.1215,
+      "pct": 0.093
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "17_sinter_steps",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1901.53,
+      "total": 1920.42,
+      "validate": 1.51
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/17_sinter_steps.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/18_sulfide_vents.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/18_sulfide_vents.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/18_sulfide_vents_hero.png",
+        "render_ms": 78.1,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.626486,
+          "mean_luma": 0.133158,
+          "min_luma": 0.04516,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "18_sulfide_vents",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/18_sulfide_vents.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/18_sulfide_vents_macro.png",
+        "render_ms": 77.59,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.748189,
+          "mean_luma": 0.193543,
+          "min_luma": 0.04234,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "18_sulfide_vents",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/18_sulfide_vents.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/18_sulfide_vents_grazing.png",
+        "render_ms": 75.52,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.724716,
+          "mean_luma": 0.12398,
+          "min_luma": 0.037034,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "18_sulfide_vents",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/18_sulfide_vents.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/18_sulfide_vents_backlit.png",
+        "render_ms": 78.04,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.626486,
+          "mean_luma": 0.133158,
+          "min_luma": 0.04516,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "18_sulfide_vents",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/18_sulfide_vents.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/18_sulfide_vents_grayscale.png",
+        "render_ms": 48.25,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.643137,
+          "mean_luma": 0.124889,
+          "min_luma": 0.043137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "18_sulfide_vents",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/18_sulfide_vents.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/18_sulfide_vents_anim.png",
+        "render_ms": 77.92,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.626486,
+          "mean_luma": 0.133158,
+          "min_luma": 0.04516,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "18_sulfide_vents",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.1117,
+      "pct": 0.091
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "18_sulfide_vents",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1577.02,
+      "total": 1597.22,
+      "validate": 1.45
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/18_sulfide_vents.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/19_rift_front.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/19_rift_front.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/19_rift_front_hero.png",
+        "render_ms": 126.3,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.804456,
+          "mean_luma": 0.585576,
+          "min_luma": 0.211255,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "19_rift_front",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/19_rift_front.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/19_rift_front_macro.png",
+        "render_ms": 118.09,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.816772,
+          "mean_luma": 0.597261,
+          "min_luma": 0.204755,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "19_rift_front",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/19_rift_front.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/19_rift_front_grazing.png",
+        "render_ms": 105.31,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.841402,
+          "mean_luma": 0.350737,
+          "min_luma": 0.192481,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "19_rift_front",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/19_rift_front.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/19_rift_front_backlit.png",
+        "render_ms": 122.67,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.804456,
+          "mean_luma": 0.585576,
+          "min_luma": 0.211255,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "19_rift_front",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/19_rift_front.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/19_rift_front_grayscale.png",
+        "render_ms": 77.62,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.807843,
+          "mean_luma": 0.555861,
+          "min_luma": 0.219608,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "19_rift_front",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/19_rift_front.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/19_rift_front_anim.png",
+        "render_ms": 130.84,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.804456,
+          "mean_luma": 0.585576,
+          "min_luma": 0.211255,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "19_rift_front",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.2008,
+      "pct": 0.306
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "19_rift_front",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1787.05,
+      "total": 1807.04,
+      "validate": 1.3
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/19_rift_front.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/20_avalanche_runout.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/20_avalanche_runout.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/20_avalanche_runout_hero.png",
+        "render_ms": 134.35,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.883454,
+          "mean_luma": 0.553962,
+          "min_luma": 0.248536,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "20_avalanche_runout",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/20_avalanche_runout.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/20_avalanche_runout_macro.png",
+        "render_ms": 122.6,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.887376,
+          "mean_luma": 0.601243,
+          "min_luma": 0.163095,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "20_avalanche_runout",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/20_avalanche_runout.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/20_avalanche_runout_grazing.png",
+        "render_ms": 116.85,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.86802,
+          "mean_luma": 0.416015,
+          "min_luma": 0.224723,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "20_avalanche_runout",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/20_avalanche_runout.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/20_avalanche_runout_backlit.png",
+        "render_ms": 123.44,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.883454,
+          "mean_luma": 0.553962,
+          "min_luma": 0.248536,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "20_avalanche_runout",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/20_avalanche_runout.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/20_avalanche_runout_grayscale.png",
+        "render_ms": 82.99,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.882353,
+          "mean_luma": 0.593454,
+          "min_luma": 0.341176,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "20_avalanche_runout",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/20_avalanche_runout.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/20_avalanche_runout_anim.png",
+        "render_ms": 124.09,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.883454,
+          "mean_luma": 0.553962,
+          "min_luma": 0.248536,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "20_avalanche_runout",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.2784,
+      "pct": 0.427
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "20_avalanche_runout",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2706.33,
+      "total": 2724.43,
+      "validate": 1.48
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/20_avalanche_runout.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/21_chalk_coombes.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/21_chalk_coombes.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/21_chalk_coombes_hero.png",
+        "render_ms": 87.33,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.863799,
+          "mean_luma": 0.561976,
+          "min_luma": 0.16141,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "21_chalk_coombes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/21_chalk_coombes.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/21_chalk_coombes_macro.png",
+        "render_ms": 88.88,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.867721,
+          "mean_luma": 0.51044,
+          "min_luma": 0.134242,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "21_chalk_coombes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/21_chalk_coombes.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/21_chalk_coombes_grazing.png",
+        "render_ms": 85.43,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.863831,
+          "mean_luma": 0.424698,
+          "min_luma": 0.144602,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "21_chalk_coombes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/21_chalk_coombes.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/21_chalk_coombes_backlit.png",
+        "render_ms": 88.46,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.863799,
+          "mean_luma": 0.561976,
+          "min_luma": 0.16141,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "21_chalk_coombes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/21_chalk_coombes.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/21_chalk_coombes_grayscale.png",
+        "render_ms": 65.77,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.886275,
+          "mean_luma": 0.5941,
+          "min_luma": 0.321569,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "21_chalk_coombes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/21_chalk_coombes.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/21_chalk_coombes_anim.png",
+        "render_ms": 86.78,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.863799,
+          "mean_luma": 0.561976,
+          "min_luma": 0.16141,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "21_chalk_coombes",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.7608,
+      "pct": 1.617
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "21_chalk_coombes",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2509.59,
+      "total": 2527.38,
+      "validate": 1.6
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/21_chalk_coombes.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/22_prairie_potholes.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/22_prairie_potholes.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/22_prairie_potholes_hero.png",
+        "render_ms": 98.2,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.823514,
+          "mean_luma": 0.554491,
+          "min_luma": 0.216847,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "22_prairie_potholes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/22_prairie_potholes.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/22_prairie_potholes_macro.png",
+        "render_ms": 87.47,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.823797,
+          "mean_luma": 0.565823,
+          "min_luma": 0.199761,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "22_prairie_potholes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/22_prairie_potholes.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/22_prairie_potholes_grazing.png",
+        "render_ms": 89.51,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.929664,
+          "mean_luma": 0.476413,
+          "min_luma": 0.141217,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "22_prairie_potholes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/22_prairie_potholes.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/22_prairie_potholes_backlit.png",
+        "render_ms": 99.5,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.823514,
+          "mean_luma": 0.554491,
+          "min_luma": 0.216847,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "22_prairie_potholes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/22_prairie_potholes.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/22_prairie_potholes_grayscale.png",
+        "render_ms": 60.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.819608,
+          "mean_luma": 0.6181,
+          "min_luma": 0.305882,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "22_prairie_potholes",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/22_prairie_potholes.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/22_prairie_potholes_anim.png",
+        "render_ms": 98.26,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.823514,
+          "mean_luma": 0.554491,
+          "min_luma": 0.216847,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "22_prairie_potholes",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.7827,
+      "pct": 1.018
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "22_prairie_potholes",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1785.25,
+      "total": 1802.99,
+      "validate": 1.65
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/22_prairie_potholes.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/23_redwood_ravine.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/23_redwood_ravine.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/23_redwood_ravine_hero.png",
+        "render_ms": 385.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.86046,
+          "mean_luma": 0.291412,
+          "min_luma": 0.031923,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "23_redwood_ravine",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/23_redwood_ravine.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/23_redwood_ravine_macro.png",
+        "render_ms": 132.91,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.86046,
+          "mean_luma": 0.292037,
+          "min_luma": 0.004169,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "23_redwood_ravine",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/23_redwood_ravine.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/23_redwood_ravine_grazing.png",
+        "render_ms": 134.57,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.840301,
+          "mean_luma": 0.271617,
+          "min_luma": 0.031923,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "23_redwood_ravine",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/23_redwood_ravine.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/23_redwood_ravine_backlit.png",
+        "render_ms": 140.38,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.86046,
+          "mean_luma": 0.291412,
+          "min_luma": 0.031923,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "23_redwood_ravine",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/23_redwood_ravine.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/23_redwood_ravine_grayscale.png",
+        "render_ms": 119.91,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.839216,
+          "mean_luma": 0.358351,
+          "min_luma": 0.039216,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "23_redwood_ravine",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/23_redwood_ravine.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/23_redwood_ravine_anim.png",
+        "render_ms": 141.0,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.86046,
+          "mean_luma": 0.291412,
+          "min_luma": 0.031923,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "23_redwood_ravine",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 1.2653,
+      "pct": 2.8
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "23_redwood_ravine",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 18215.91,
+      "total": 18238.23,
+      "validate": 3.32
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/23_redwood_ravine.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/24_tepui_cloud_forest.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/24_tepui_cloud_forest.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/24_tepui_cloud_forest_hero.png",
+        "render_ms": 374.64,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.850965,
+          "mean_luma": 0.542081,
+          "min_luma": 0.145155,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "24_tepui_cloud_forest",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/24_tepui_cloud_forest.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/24_tepui_cloud_forest_macro.png",
+        "render_ms": 114.59,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.857974,
+          "mean_luma": 0.46274,
+          "min_luma": 0.088837,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "24_tepui_cloud_forest",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/24_tepui_cloud_forest.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/24_tepui_cloud_forest_grazing.png",
+        "render_ms": 119.61,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.910056,
+          "mean_luma": 0.561748,
+          "min_luma": 0.144871,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "24_tepui_cloud_forest",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/24_tepui_cloud_forest.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/24_tepui_cloud_forest_backlit.png",
+        "render_ms": 131.18,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.850965,
+          "mean_luma": 0.542081,
+          "min_luma": 0.145155,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "24_tepui_cloud_forest",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/24_tepui_cloud_forest.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/24_tepui_cloud_forest_grayscale.png",
+        "render_ms": 98.57,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.85098,
+          "mean_luma": 0.526814,
+          "min_luma": 0.137255,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "24_tepui_cloud_forest",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/24_tepui_cloud_forest.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/24_tepui_cloud_forest_anim.png",
+        "render_ms": 126.71,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.850965,
+          "mean_luma": 0.542081,
+          "min_luma": 0.145155,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "24_tepui_cloud_forest",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 1.7938,
+      "pct": 5.603
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "24_tepui_cloud_forest",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 10808.56,
+      "total": 10829.02,
+      "validate": 2.78
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/24_tepui_cloud_forest.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/25_lateritic_savanna.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/25_lateritic_savanna.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/25_lateritic_savanna_hero.png",
+        "render_ms": 156.61,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.880587,
+          "mean_luma": 0.550266,
+          "min_luma": 0.132875,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "25_lateritic_savanna",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/25_lateritic_savanna.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/25_lateritic_savanna_macro.png",
+        "render_ms": 162.6,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.942246,
+          "mean_luma": 0.563939,
+          "min_luma": 0.077546,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "25_lateritic_savanna",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/25_lateritic_savanna.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/25_lateritic_savanna_grazing.png",
+        "render_ms": 160.41,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.821228,
+          "mean_luma": 0.49315,
+          "min_luma": 0.094657,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "25_lateritic_savanna",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/25_lateritic_savanna.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/25_lateritic_savanna_backlit.png",
+        "render_ms": 158.72,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.880587,
+          "mean_luma": 0.550266,
+          "min_luma": 0.132875,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "25_lateritic_savanna",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/25_lateritic_savanna.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/25_lateritic_savanna_grayscale.png",
+        "render_ms": 123.27,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.811765,
+          "mean_luma": 0.572637,
+          "min_luma": 0.129412,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "25_lateritic_savanna",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/25_lateritic_savanna.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/25_lateritic_savanna_anim.png",
+        "render_ms": 154.42,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.880587,
+          "mean_luma": 0.550266,
+          "min_luma": 0.132875,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "25_lateritic_savanna",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.7777,
+      "pct": 1.917
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "25_lateritic_savanna",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 5243.35,
+      "total": 5262.58,
+      "validate": 3.09
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/25_lateritic_savanna.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/26_autumn_drumlins.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/26_autumn_drumlins.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/26_autumn_drumlins_hero.png",
+        "render_ms": 349.39,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.81759,
+          "mean_luma": 0.363581,
+          "min_luma": 0.075076,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "26_autumn_drumlins",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/26_autumn_drumlins.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/26_autumn_drumlins_macro.png",
+        "render_ms": 128.89,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.813951,
+          "mean_luma": 0.283018,
+          "min_luma": 0.05941,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "26_autumn_drumlins",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/26_autumn_drumlins.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/26_autumn_drumlins_grazing.png",
+        "render_ms": 121.38,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0015,
+          "max_luma": 0.938325,
+          "mean_luma": 0.389896,
+          "min_luma": 0.075076,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "26_autumn_drumlins",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/26_autumn_drumlins.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/26_autumn_drumlins_backlit.png",
+        "render_ms": 118.72,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.81759,
+          "mean_luma": 0.363581,
+          "min_luma": 0.075076,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "26_autumn_drumlins",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/26_autumn_drumlins.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/26_autumn_drumlins_grayscale.png",
+        "render_ms": 97.56,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.811765,
+          "mean_luma": 0.369195,
+          "min_luma": 0.07451,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "26_autumn_drumlins",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/26_autumn_drumlins.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/26_autumn_drumlins_anim.png",
+        "render_ms": 118.78,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.81759,
+          "mean_luma": 0.363581,
+          "min_luma": 0.075076,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "26_autumn_drumlins",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 3.5069,
+      "pct": 8.148
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "26_autumn_drumlins",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 10339.78,
+      "total": 10359.66,
+      "validate": 2.95
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/26_autumn_drumlins.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/27_birch_peat_upland.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/27_birch_peat_upland.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/27_birch_peat_upland_hero.png",
+        "render_ms": 600.09,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.89967,
+          "mean_luma": 0.491008,
+          "min_luma": 0.083187,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "27_birch_peat_upland",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/27_birch_peat_upland.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/27_birch_peat_upland_macro.png",
+        "render_ms": 117.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.957948,
+          "mean_luma": 0.513904,
+          "min_luma": 0.094951,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "27_birch_peat_upland",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/27_birch_peat_upland.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/27_birch_peat_upland_grazing.png",
+        "render_ms": 120.47,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.871024,
+          "mean_luma": 0.461323,
+          "min_luma": 0.078431,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "27_birch_peat_upland",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/27_birch_peat_upland.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/27_birch_peat_upland_backlit.png",
+        "render_ms": 122.0,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.89967,
+          "mean_luma": 0.491008,
+          "min_luma": 0.083187,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "27_birch_peat_upland",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/27_birch_peat_upland.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/27_birch_peat_upland_grayscale.png",
+        "render_ms": 86.14,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.827451,
+          "mean_luma": 0.511632,
+          "min_luma": 0.078431,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "27_birch_peat_upland",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/27_birch_peat_upland.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/27_birch_peat_upland_anim.png",
+        "render_ms": 122.61,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.89967,
+          "mean_luma": 0.491008,
+          "min_luma": 0.083187,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "27_birch_peat_upland",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 2.7935,
+      "pct": 6.448
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "27_birch_peat_upland",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 44922.45,
+      "total": 44943.17,
+      "validate": 3.56
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/27_birch_peat_upland.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/28_corniced_ridge.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/28_corniced_ridge.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/28_corniced_ridge_hero.png",
+        "render_ms": 82.88,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.890747,
+          "mean_luma": 0.523272,
+          "min_luma": 0.223109,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "28_corniced_ridge",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/28_corniced_ridge.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/28_corniced_ridge_macro.png",
+        "render_ms": 78.54,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.831388,
+          "mean_luma": 0.441679,
+          "min_luma": 0.186981,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "28_corniced_ridge",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/28_corniced_ridge.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/28_corniced_ridge_grazing.png",
+        "render_ms": 80.54,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.906984,
+          "mean_luma": 0.643601,
+          "min_luma": 0.223109,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "28_corniced_ridge",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/28_corniced_ridge.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/28_corniced_ridge_backlit.png",
+        "render_ms": 82.45,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.890747,
+          "mean_luma": 0.523272,
+          "min_luma": 0.223109,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "28_corniced_ridge",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/28_corniced_ridge.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/28_corniced_ridge_grayscale.png",
+        "render_ms": 64.05,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.901961,
+          "mean_luma": 0.638361,
+          "min_luma": 0.227451,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "28_corniced_ridge",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/28_corniced_ridge.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/28_corniced_ridge_anim.png",
+        "render_ms": 95.37,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.890747,
+          "mean_luma": 0.523272,
+          "min_luma": 0.223109,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "28_corniced_ridge",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 2.8796,
+      "pct": 7.843
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "28_corniced_ridge",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3956.29,
+      "total": 3975.67,
+      "validate": 1.32
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/28_corniced_ridge.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/29_spruce_ice_lake.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/29_spruce_ice_lake.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/29_spruce_ice_lake_hero.png",
+        "render_ms": 185.29,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.878663,
+          "mean_luma": 0.569894,
+          "min_luma": 0.072539,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "29_spruce_ice_lake",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/29_spruce_ice_lake.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/29_spruce_ice_lake_macro.png",
+        "render_ms": 129.3,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.878663,
+          "mean_luma": 0.554825,
+          "min_luma": 0.158582,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "29_spruce_ice_lake",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/29_spruce_ice_lake.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/29_spruce_ice_lake_grazing.png",
+        "render_ms": 139.6,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.95486,
+          "mean_luma": 0.539066,
+          "min_luma": 0.075627,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "29_spruce_ice_lake",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/29_spruce_ice_lake.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/29_spruce_ice_lake_backlit.png",
+        "render_ms": 144.9,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.878663,
+          "mean_luma": 0.569894,
+          "min_luma": 0.072539,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "29_spruce_ice_lake",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/29_spruce_ice_lake.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/29_spruce_ice_lake_grayscale.png",
+        "render_ms": 103.21,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.901961,
+          "mean_luma": 0.719612,
+          "min_luma": 0.070588,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "29_spruce_ice_lake",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/29_spruce_ice_lake.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/29_spruce_ice_lake_anim.png",
+        "render_ms": 145.95,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.878663,
+          "mean_luma": 0.569894,
+          "min_luma": 0.072539,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "29_spruce_ice_lake",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 2.1563,
+      "pct": 3.873
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "29_spruce_ice_lake",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 4720.5,
+      "total": 4741.35,
+      "validate": 2.26
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/29_spruce_ice_lake.wgsl"
+  },
+  {
+    "collection": "terrain",
+    "glsl": "/root/work/glsl-studies/terrain/lib/30_pressure_ice.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/30_pressure_ice.wgsl",
+        "mode": "hero",
+        "png": "/tmp/terrain_qa/30_pressure_ice_hero.png",
+        "render_ms": 94.27,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.876733,
+          "mean_luma": 0.646549,
+          "min_luma": 0.237643,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "30_pressure_ice",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/30_pressure_ice.wgsl",
+        "mode": "macro",
+        "png": "/tmp/terrain_qa/30_pressure_ice_macro.png",
+        "render_ms": 86.19,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.875899,
+          "mean_luma": 0.581173,
+          "min_luma": 0.161737,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "30_pressure_ice",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/30_pressure_ice.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/terrain_qa/30_pressure_ice_grazing.png",
+        "render_ms": 96.82,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.868889,
+          "mean_luma": 0.648077,
+          "min_luma": 0.224175,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "30_pressure_ice",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/30_pressure_ice.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/terrain_qa/30_pressure_ice_backlit.png",
+        "render_ms": 95.95,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.876733,
+          "mean_luma": 0.646549,
+          "min_luma": 0.237643,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "30_pressure_ice",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/30_pressure_ice.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/terrain_qa/30_pressure_ice_grayscale.png",
+        "render_ms": 46.27,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.886275,
+          "mean_luma": 0.763098,
+          "min_luma": 0.243137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "30_pressure_ice",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "terrain",
+        "file": "/root/work/glsl-studies/terrain/wgsl/30_pressure_ice.wgsl",
+        "mode": "anim",
+        "png": "/tmp/terrain_qa/30_pressure_ice_anim.png",
+        "render_ms": 95.6,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.876733,
+          "mean_luma": 0.646549,
+          "min_luma": 0.237643,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "30_pressure_ice",
+        "study_uniforms": {}
+      }
+    ],
+    "reference": {
+      "mae": 0.197,
+      "pct": 0.232
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "30_pressure_ice",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1374.46,
+      "total": 1393.3,
+      "validate": 1.34
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/terrain/wgsl/30_pressure_ice.wgsl"
+  }
+]

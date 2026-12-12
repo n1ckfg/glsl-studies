@@ -1,0 +1,1373 @@
+[
+  {
+    "collection": "fungi_marine",
+    "glsl": "/root/work/glsl-studies/fungi_marine/lib/01_morel_mushroom_honeycomb_cap.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/01_morel_mushroom_honeycomb_cap.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fungi_marine_qa/01_morel_mushroom_honeycomb_cap_hero.png",
+        "render_ms": 581.14,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941711,
+          "mean_luma": 0.729386,
+          "min_luma": 0.095167,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_morel_mushroom_honeycomb_cap",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/01_morel_mushroom_honeycomb_cap.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fungi_marine_qa/01_morel_mushroom_honeycomb_cap_macro.png",
+        "render_ms": 104.2,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.925711,
+          "mean_luma": 0.70903,
+          "min_luma": 0.119515,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_morel_mushroom_honeycomb_cap",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/01_morel_mushroom_honeycomb_cap.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fungi_marine_qa/01_morel_mushroom_honeycomb_cap_grazing.png",
+        "render_ms": 65.75,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.937507,
+          "mean_luma": 0.628284,
+          "min_luma": 0.074458,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_morel_mushroom_honeycomb_cap",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/01_morel_mushroom_honeycomb_cap.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fungi_marine_qa/01_morel_mushroom_honeycomb_cap_backlit.png",
+        "render_ms": 78.39,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.914276,
+          "mean_luma": 0.745669,
+          "min_luma": 0.065781,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_morel_mushroom_honeycomb_cap",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/01_morel_mushroom_honeycomb_cap.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fungi_marine_qa/01_morel_mushroom_honeycomb_cap_grayscale.png",
+        "render_ms": 46.37,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.898039,
+          "mean_luma": 0.722226,
+          "min_luma": 0.14902,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_morel_mushroom_honeycomb_cap",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/01_morel_mushroom_honeycomb_cap.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fungi_marine_qa/01_morel_mushroom_honeycomb_cap_anim.png",
+        "render_ms": 67.36,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941711,
+          "mean_luma": 0.722122,
+          "min_luma": 0.094333,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_morel_mushroom_honeycomb_cap",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "01_morel_mushroom_honeycomb_cap",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1681.89,
+      "total": 1775.88,
+      "validate": 60.88
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/fungi_marine/wgsl/01_morel_mushroom_honeycomb_cap.wgsl"
+  },
+  {
+    "collection": "fungi_marine",
+    "glsl": "/root/work/glsl-studies/fungi_marine/lib/02_turkey_tail_bracket_fungi.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/02_turkey_tail_bracket_fungi.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fungi_marine_qa/02_turkey_tail_bracket_fungi_hero.png",
+        "render_ms": 145.57,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.957398,
+          "mean_luma": 0.598367,
+          "min_luma": 0.064129,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_turkey_tail_bracket_fungi",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/02_turkey_tail_bracket_fungi.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fungi_marine_qa/02_turkey_tail_bracket_fungi_macro.png",
+        "render_ms": 179.42,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960485,
+          "mean_luma": 0.590977,
+          "min_luma": 0.12322,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_turkey_tail_bracket_fungi",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/02_turkey_tail_bracket_fungi.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fungi_marine_qa/02_turkey_tail_bracket_fungi_grazing.png",
+        "render_ms": 145.4,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.945617,
+          "mean_luma": 0.447379,
+          "min_luma": 0.059374,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_turkey_tail_bracket_fungi",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/02_turkey_tail_bracket_fungi.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fungi_marine_qa/02_turkey_tail_bracket_fungi_backlit.png",
+        "render_ms": 144.45,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.968879,
+          "mean_luma": 0.639002,
+          "min_luma": 0.067217,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_turkey_tail_bracket_fungi",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/02_turkey_tail_bracket_fungi.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fungi_marine_qa/02_turkey_tail_bracket_fungi_grayscale.png",
+        "render_ms": 98.83,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.617601,
+          "min_luma": 0.070588,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_turkey_tail_bracket_fungi",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/02_turkey_tail_bracket_fungi.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fungi_marine_qa/02_turkey_tail_bracket_fungi_anim.png",
+        "render_ms": 146.94,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.957398,
+          "mean_luma": 0.59805,
+          "min_luma": 0.063296,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_turkey_tail_bracket_fungi",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "02_turkey_tail_bracket_fungi",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3394.45,
+      "total": 3432.76,
+      "validate": 6.0
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/fungi_marine/wgsl/02_turkey_tail_bracket_fungi.wgsl"
+  },
+  {
+    "collection": "fungi_marine",
+    "glsl": "/root/work/glsl-studies/fungi_marine/lib/03_physarum_slime_mold_vein_network.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/03_physarum_slime_mold_vein_network.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fungi_marine_qa/03_physarum_slime_mold_vein_network_hero.png",
+        "render_ms": 139.56,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.588219,
+          "min_luma": 0.062462,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_physarum_slime_mold_vein_network",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/03_physarum_slime_mold_vein_network.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fungi_marine_qa/03_physarum_slime_mold_vein_network_macro.png",
+        "render_ms": 145.04,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.568575,
+          "min_luma": 0.058824,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_physarum_slime_mold_vein_network",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/03_physarum_slime_mold_vein_network.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fungi_marine_qa/03_physarum_slime_mold_vein_network_grazing.png",
+        "render_ms": 137.38,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.375462,
+          "min_luma": 0.054902,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_physarum_slime_mold_vein_network",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/03_physarum_slime_mold_vein_network.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fungi_marine_qa/03_physarum_slime_mold_vein_network_backlit.png",
+        "render_ms": 142.86,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.572332,
+          "min_luma": 0.059657,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_physarum_slime_mold_vein_network",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/03_physarum_slime_mold_vein_network.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fungi_marine_qa/03_physarum_slime_mold_vein_network_grayscale.png",
+        "render_ms": 86.19,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.575046,
+          "min_luma": 0.070588,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_physarum_slime_mold_vein_network",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/03_physarum_slime_mold_vein_network.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fungi_marine_qa/03_physarum_slime_mold_vein_network_anim.png",
+        "render_ms": 139.26,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.588231,
+          "min_luma": 0.062462,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_physarum_slime_mold_vein_network",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "03_physarum_slime_mold_vein_network",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3042.3,
+      "total": 3079.98,
+      "validate": 5.73
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/fungi_marine/wgsl/03_physarum_slime_mold_vein_network.wgsl"
+  },
+  {
+    "collection": "fungi_marine",
+    "glsl": "/root/work/glsl-studies/fungi_marine/lib/04_sphagnum_moss_star_carpet.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/04_sphagnum_moss_star_carpet.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fungi_marine_qa/04_sphagnum_moss_star_carpet_hero.png",
+        "render_ms": 99.88,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.958252,
+          "mean_luma": 0.670837,
+          "min_luma": 0.043688,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_sphagnum_moss_star_carpet",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/04_sphagnum_moss_star_carpet.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fungi_marine_qa/04_sphagnum_moss_star_carpet_macro.png",
+        "render_ms": 132.06,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.957135,
+          "mean_luma": 0.660281,
+          "min_luma": 0.049014,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_sphagnum_moss_star_carpet",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/04_sphagnum_moss_star_carpet.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fungi_marine_qa/04_sphagnum_moss_star_carpet_grazing.png",
+        "render_ms": 106.55,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.956569,
+          "mean_luma": 0.581946,
+          "min_luma": 0.05714,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_sphagnum_moss_star_carpet",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/04_sphagnum_moss_star_carpet.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fungi_marine_qa/04_sphagnum_moss_star_carpet_backlit.png",
+        "render_ms": 106.31,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.992707,
+          "mean_luma": 0.630906,
+          "min_luma": 0.058808,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_sphagnum_moss_star_carpet",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/04_sphagnum_moss_star_carpet.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fungi_marine_qa/04_sphagnum_moss_star_carpet_grayscale.png",
+        "render_ms": 75.75,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.956863,
+          "mean_luma": 0.687191,
+          "min_luma": 0.062745,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_sphagnum_moss_star_carpet",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/04_sphagnum_moss_star_carpet.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fungi_marine_qa/04_sphagnum_moss_star_carpet_anim.png",
+        "render_ms": 100.22,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.958252,
+          "mean_luma": 0.671027,
+          "min_luma": 0.043688,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_sphagnum_moss_star_carpet",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "04_sphagnum_moss_star_carpet",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1668.39,
+      "total": 1725.66,
+      "validate": 3.99
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/fungi_marine/wgsl/04_sphagnum_moss_star_carpet.wgsl"
+  },
+  {
+    "collection": "fungi_marine",
+    "glsl": "/root/work/glsl-studies/fungi_marine/lib/05_acorn_barnacle_cluster.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/05_acorn_barnacle_cluster.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fungi_marine_qa/05_acorn_barnacle_cluster_hero.png",
+        "render_ms": 457.12,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.976471,
+          "mean_luma": 0.577274,
+          "min_luma": 0.107602,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_acorn_barnacle_cluster",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/05_acorn_barnacle_cluster.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fungi_marine_qa/05_acorn_barnacle_cluster_macro.png",
+        "render_ms": 299.06,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.965256,
+          "mean_luma": 0.847319,
+          "min_luma": 0.212918,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_acorn_barnacle_cluster",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/05_acorn_barnacle_cluster.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fungi_marine_qa/05_acorn_barnacle_cluster_grazing.png",
+        "render_ms": 218.91,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.957413,
+          "mean_luma": 0.502468,
+          "min_luma": 0.087711,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_acorn_barnacle_cluster",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/05_acorn_barnacle_cluster.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fungi_marine_qa/05_acorn_barnacle_cluster_backlit.png",
+        "render_ms": 233.32,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.991874,
+          "mean_luma": 0.523163,
+          "min_luma": 0.087711,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_acorn_barnacle_cluster",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/05_acorn_barnacle_cluster.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fungi_marine_qa/05_acorn_barnacle_cluster_grayscale.png",
+        "render_ms": 175.34,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.972549,
+          "mean_luma": 0.577292,
+          "min_luma": 0.109804,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_acorn_barnacle_cluster",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/05_acorn_barnacle_cluster.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fungi_marine_qa/05_acorn_barnacle_cluster_anim.png",
+        "render_ms": 218.39,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.976471,
+          "mean_luma": 0.577274,
+          "min_luma": 0.107602,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_acorn_barnacle_cluster",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "slow": true,
+    "status": "pass",
+    "stem": "05_acorn_barnacle_cluster",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 66361.45,
+      "total": 66403.72,
+      "validate": 10.33
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/fungi_marine/wgsl/05_acorn_barnacle_cluster.wgsl"
+  },
+  {
+    "collection": "fungi_marine",
+    "glsl": "/root/work/glsl-studies/fungi_marine/lib/06_translucent_moon_jellyfish_bell.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/06_translucent_moon_jellyfish_bell.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fungi_marine_qa/06_translucent_moon_jellyfish_bell_hero.png",
+        "render_ms": 344.48,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.938197,
+          "mean_luma": 0.271335,
+          "min_luma": 0.104345,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_translucent_moon_jellyfish_bell",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/06_translucent_moon_jellyfish_bell.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fungi_marine_qa/06_translucent_moon_jellyfish_bell_macro.png",
+        "render_ms": 164.51,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.946838,
+          "mean_luma": 0.537761,
+          "min_luma": 0.104345,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_translucent_moon_jellyfish_bell",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/06_translucent_moon_jellyfish_bell.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fungi_marine_qa/06_translucent_moon_jellyfish_bell_grazing.png",
+        "render_ms": 78.76,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.940698,
+          "mean_luma": 0.282275,
+          "min_luma": 0.092565,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_translucent_moon_jellyfish_bell",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/06_translucent_moon_jellyfish_bell.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fungi_marine_qa/06_translucent_moon_jellyfish_bell_backlit.png",
+        "render_ms": 92.41,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.525356,
+          "min_luma": 0.296467,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_translucent_moon_jellyfish_bell",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/06_translucent_moon_jellyfish_bell.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fungi_marine_qa/06_translucent_moon_jellyfish_bell_grayscale.png",
+        "render_ms": 54.93,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.941176,
+          "mean_luma": 0.403953,
+          "min_luma": 0.219608,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_translucent_moon_jellyfish_bell",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/06_translucent_moon_jellyfish_bell.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fungi_marine_qa/06_translucent_moon_jellyfish_bell_anim.png",
+        "render_ms": 78.53,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941835,
+          "mean_luma": 0.27223,
+          "min_luma": 0.104345,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_translucent_moon_jellyfish_bell",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "06_translucent_moon_jellyfish_bell",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1306.69,
+      "total": 1347.91,
+      "validate": 5.94
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/fungi_marine/wgsl/06_translucent_moon_jellyfish_bell.wgsl"
+  },
+  {
+    "collection": "fungi_marine",
+    "glsl": "/root/work/glsl-studies/fungi_marine/lib/07_sea_anemone_tentacle_crown.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/07_sea_anemone_tentacle_crown.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fungi_marine_qa/07_sea_anemone_tentacle_crown_hero.png",
+        "render_ms": 160.54,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.483651,
+          "min_luma": 0.070588,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_sea_anemone_tentacle_crown",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/07_sea_anemone_tentacle_crown.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fungi_marine_qa/07_sea_anemone_tentacle_crown_macro.png",
+        "render_ms": 142.12,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.95798,
+          "mean_luma": 0.690127,
+          "min_luma": 0.293882,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_sea_anemone_tentacle_crown",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/07_sea_anemone_tentacle_crown.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fungi_marine_qa/07_sea_anemone_tentacle_crown_grazing.png",
+        "render_ms": 149.46,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.431732,
+          "min_luma": 0.070588,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_sea_anemone_tentacle_crown",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/07_sea_anemone_tentacle_crown.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fungi_marine_qa/07_sea_anemone_tentacle_crown_backlit.png",
+        "render_ms": 146.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.543668,
+          "min_luma": 0.070588,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_sea_anemone_tentacle_crown",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/07_sea_anemone_tentacle_crown.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fungi_marine_qa/07_sea_anemone_tentacle_crown_grayscale.png",
+        "render_ms": 96.58,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.550217,
+          "min_luma": 0.070588,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_sea_anemone_tentacle_crown",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/07_sea_anemone_tentacle_crown.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fungi_marine_qa/07_sea_anemone_tentacle_crown_anim.png",
+        "render_ms": 160.98,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960784,
+          "mean_luma": 0.483261,
+          "min_luma": 0.070588,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_sea_anemone_tentacle_crown",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "07_sea_anemone_tentacle_crown",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2480.63,
+      "total": 2518.89,
+      "validate": 5.87
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/fungi_marine/wgsl/07_sea_anemone_tentacle_crown.wgsl"
+  },
+  {
+    "collection": "fungi_marine",
+    "glsl": "/root/work/glsl-studies/fungi_marine/lib/08_bath_sponge_oscula_canals.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/08_bath_sponge_oscula_canals.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fungi_marine_qa/08_bath_sponge_oscula_canals_hero.png",
+        "render_ms": 143.61,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.948674,
+          "mean_luma": 0.687541,
+          "min_luma": 0.044223,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_bath_sponge_oscula_canals",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/08_bath_sponge_oscula_canals.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fungi_marine_qa/08_bath_sponge_oscula_canals_macro.png",
+        "render_ms": 145.64,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.948391,
+          "mean_luma": 0.833776,
+          "min_luma": 0.049812,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_bath_sponge_oscula_canals",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/08_bath_sponge_oscula_canals.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fungi_marine_qa/08_bath_sponge_oscula_canals_grazing.png",
+        "render_ms": 135.19,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.948957,
+          "mean_luma": 0.513055,
+          "min_luma": 0.027718,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_bath_sponge_oscula_canals",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/08_bath_sponge_oscula_canals.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fungi_marine_qa/08_bath_sponge_oscula_canals_backlit.png",
+        "render_ms": 169.66,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.955667,
+          "mean_luma": 0.566767,
+          "min_luma": 0.02408,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_bath_sponge_oscula_canals",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/08_bath_sponge_oscula_canals.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fungi_marine_qa/08_bath_sponge_oscula_canals_grayscale.png",
+        "render_ms": 120.91,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.705205,
+          "min_luma": 0.043137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_bath_sponge_oscula_canals",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/08_bath_sponge_oscula_canals.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fungi_marine_qa/08_bath_sponge_oscula_canals_anim.png",
+        "render_ms": 172.99,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.948674,
+          "mean_luma": 0.68606,
+          "min_luma": 0.044223,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_bath_sponge_oscula_canals",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_bath_sponge_oscula_canals",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2878.95,
+      "total": 2914.52,
+      "validate": 4.09
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/fungi_marine/wgsl/08_bath_sponge_oscula_canals.wgsl"
+  },
+  {
+    "collection": "fungi_marine",
+    "glsl": "/root/work/glsl-studies/fungi_marine/lib/09_iridescent_wet_algal_biofilm.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/09_iridescent_wet_algal_biofilm.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fungi_marine_qa/09_iridescent_wet_algal_biofilm_hero.png",
+        "render_ms": 221.75,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.936138,
+          "mean_luma": 0.35205,
+          "min_luma": 0.073676,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_iridescent_wet_algal_biofilm",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/09_iridescent_wet_algal_biofilm.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fungi_marine_qa/09_iridescent_wet_algal_biofilm_macro.png",
+        "render_ms": 149.0,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.936138,
+          "mean_luma": 0.454622,
+          "min_luma": 0.253846,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_iridescent_wet_algal_biofilm",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/09_iridescent_wet_algal_biofilm.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fungi_marine_qa/09_iridescent_wet_algal_biofilm_grazing.png",
+        "render_ms": 208.1,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.943981,
+          "mean_luma": 0.293818,
+          "min_luma": 0.069755,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_iridescent_wet_algal_biofilm",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/09_iridescent_wet_algal_biofilm.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fungi_marine_qa/09_iridescent_wet_algal_biofilm_backlit.png",
+        "render_ms": 188.49,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.951824,
+          "mean_luma": 0.399805,
+          "min_luma": 0.077598,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_iridescent_wet_algal_biofilm",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/09_iridescent_wet_algal_biofilm.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fungi_marine_qa/09_iridescent_wet_algal_biofilm_grayscale.png",
+        "render_ms": 137.38,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.937255,
+          "mean_luma": 0.352961,
+          "min_luma": 0.07451,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_iridescent_wet_algal_biofilm",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/09_iridescent_wet_algal_biofilm.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fungi_marine_qa/09_iridescent_wet_algal_biofilm_anim.png",
+        "render_ms": 182.29,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.943981,
+          "mean_luma": 0.352013,
+          "min_luma": 0.073676,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_iridescent_wet_algal_biofilm",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "09_iridescent_wet_algal_biofilm",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 6452.96,
+      "total": 6491.2,
+      "validate": 6.91
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/fungi_marine/wgsl/09_iridescent_wet_algal_biofilm.wgsl"
+  },
+  {
+    "collection": "fungi_marine",
+    "glsl": "/root/work/glsl-studies/fungi_marine/lib/10_bioluminescent_mycelial_rhizomorphs.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/10_bioluminescent_mycelial_rhizomorphs.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fungi_marine_qa/10_bioluminescent_mycelial_rhizomorphs_hero.png",
+        "render_ms": 334.86,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.94184,
+          "mean_luma": 0.372713,
+          "min_luma": 0.043137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_bioluminescent_mycelial_rhizomorphs",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/10_bioluminescent_mycelial_rhizomorphs.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fungi_marine_qa/10_bioluminescent_mycelial_rhizomorphs_macro.png",
+        "render_ms": 186.77,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.939056,
+          "mean_luma": 0.534395,
+          "min_luma": 0.051551,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_bioluminescent_mycelial_rhizomorphs",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/10_bioluminescent_mycelial_rhizomorphs.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fungi_marine_qa/10_bioluminescent_mycelial_rhizomorphs_grazing.png",
+        "render_ms": 179.87,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.946276,
+          "mean_luma": 0.308648,
+          "min_luma": 0.043137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_bioluminescent_mycelial_rhizomorphs",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/10_bioluminescent_mycelial_rhizomorphs.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fungi_marine_qa/10_bioluminescent_mycelial_rhizomorphs_backlit.png",
+        "render_ms": 188.24,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.959117,
+          "mean_luma": 0.372593,
+          "min_luma": 0.043137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_bioluminescent_mycelial_rhizomorphs",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/10_bioluminescent_mycelial_rhizomorphs.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fungi_marine_qa/10_bioluminescent_mycelial_rhizomorphs_grayscale.png",
+        "render_ms": 108.45,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.917647,
+          "mean_luma": 0.585686,
+          "min_luma": 0.043137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_bioluminescent_mycelial_rhizomorphs",
+        "study_uniforms": {}
+      },
+      {
+        "collection": "fungi_marine",
+        "file": "/root/work/glsl-studies/fungi_marine/wgsl/10_bioluminescent_mycelial_rhizomorphs.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fungi_marine_qa/10_bioluminescent_mycelial_rhizomorphs_anim.png",
+        "render_ms": 179.28,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.940723,
+          "mean_luma": 0.369638,
+          "min_luma": 0.043137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_bioluminescent_mycelial_rhizomorphs",
+        "study_uniforms": {}
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "10_bioluminescent_mycelial_rhizomorphs",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 4946.88,
+      "total": 4985.91,
+      "validate": 5.75
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/fungi_marine/wgsl/10_bioluminescent_mycelial_rhizomorphs.wgsl"
+  }
+]

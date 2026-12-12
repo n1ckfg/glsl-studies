@@ -37,6 +37,44 @@ _CALL = re.compile(
 
 _IGNORED = re.compile(r"[\s,]*\Z")
 
+# HTML uniform name -> WGSL ``Uniforms`` field. Keys are the *normalised* name
+# (lower-case, leading ``u`` stripped, every non-alphanumeric removed), because
+# that is how ``render.pack_uniforms`` looks an HTML name up. ``None`` targets
+# (none here) would mark a name that is intentionally left unmapped.
+#
+# The entries whose target is a harness-owned core field (uView, uLight, uTime,
+# uOpen) never override the caller's width/height, mode time and light/camera
+# modes in ``pack_uniforms`` (see ``_CORE_FIELDS`` in render.py) so the QA modes
+# stay meaningful. They are still listed so a study's real uniform names are
+# documented and a test can assert the mapping.
+#
+#   uEye          -> cam_pos        (vec3)
+#   uTarget       -> cam_target     (vec3)
+#   uView         -> cam_mode       (int)
+#   uLight        -> light_mode     (int)
+#   uDebug        -> debug_mode     (int)
+#   uSlide        -> slide          (float)
+#   uReference    -> reference      (bool/int)
+#   uTide         -> tide           (float)
+#   uWindStrength -> wind_strength  (float)
+#   uWindHeading  -> wind_dir       (vec2 -> xz of vec3, y = 0)
+#   uTime         -> time           (existing behaviour)
+#   uOpen         -> open           (existing behaviour)
+UNIFORM_ALIASES = {
+    "eye": "cam_pos",
+    "target": "cam_target",
+    "view": "cam_mode",
+    "light": "light_mode",
+    "debug": "debug_mode",
+    "slide": "slide",
+    "reference": "reference",
+    "tide": "tide",
+    "windstrength": "wind_strength",
+    "windheading": "wind_dir",
+    "time": "time",
+    "open": "open",
+}
+
 
 def parse_uniforms(html: str) -> dict:
     """Parse literal uniform calls from one HTML preview page."""
