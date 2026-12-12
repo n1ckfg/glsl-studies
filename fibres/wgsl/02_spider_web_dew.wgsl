@@ -13,6 +13,25 @@ struct Uniforms {
     cam_mode: i32,
     _pad0: i32,
     _pad1: i32,
+    cam_pos: vec3f,
+    cam_target: vec3f,
+    light_dir: vec3f,
+    cam_fov: f32,
+    internal_light: f32,
+    exposure: f32,
+    light_preset: i32,
+    light_mask: i32,
+    seed: f32,
+    debug_mode: i32,
+    density: f32,
+    length: f32,
+    mode_param: f32,
+    bg_color: vec3f,
+    pressure: f32,
+    dilation: f32,
+    dew: f32,
+    wind_strength: f32,
+    wind_dir: vec3f,
 };
 @group(0) @binding(0) var<uniform> u: Uniforms;
 
@@ -30,8 +49,6 @@ const TAU: f32 = 6.28318530718;
 const NUM_SPOKES: i32 = 14;
 const NUM_RINGS: i32 = 9;
 const HUB_XY: vec2f = vec2f(-0.04, 0.04);
-const SEED: f32 = 0.0;
-const INTERNAL: f32 = 0.40;
 
 fn gmod(x: f32, y: f32) -> f32 { return x - y * floor(x / y); }
 
@@ -166,14 +183,14 @@ struct LightRig {
 
 fn getLightRig() -> LightRig {
     var rig: LightRig;
-    let mKey = 1.0;
-    let mFill = 1.0;
-    let mRim = 1.0;
-    let accent = clamp(INTERNAL, 0.0, 2.0);
+    let mKey = select(0.0, 1.0, (u.light_mask & 1) != 0);
+    let mFill = select(0.0, 1.0, (u.light_mask & 2) != 0);
+    let mRim = select(0.0, 1.0, (u.light_mask & 4) != 0);
+    let accent = clamp(u.internal_light, 0.0, 2.0);
 
-    var preset = 0;
-    if (u.light_mode == 2) { preset = 2; }
-    if (u.light_mode == 3) { preset = 3; }
+    var preset = u.light_preset;
+    if (preset == 0 && u.light_mode == 2) { preset = 2; }
+    if (preset == 0 && u.light_mode == 3) { preset = 3; }
 
     if (preset == 1) {
         rig.keyDir = normalize(vec3f(0.40, 0.55, 0.73));
@@ -299,11 +316,12 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
     var uv = (fc - 0.5 * u.res) / max(u.res.y, 1.0);
     if (u.cam_mode == 1) { uv = uv * 0.4; }
 
-    let ro = vec3f(0.15, 0.10, 2.35);
-    let fw = normalize(vec3f(0, 0, 0) - ro);
+    let ro = u.cam_pos;
+    let fw = normalize(u.cam_target - ro);
     let rt = normalize(cross(fw, vec3f(0.0, 1.0, 0.0)));
     let up = cross(rt, fw);
-    let fovRad = (36.0 * PI) / 180.0;
+    let fovDeg = select(35.0, u.cam_fov, u.cam_fov > 1.0);
+    let fovRad = (fovDeg * PI) / 180.0;
     let fLen = 0.5 / tan(0.5 * fovRad);
     let rd = normalize(fw * fLen + rt * uv.x + up * uv.y);
     let pxScale = (2.0 * tan(0.5 * fovRad)) / max(u.res.y, 1.0);
@@ -337,9 +355,9 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
     if (tPlane > 0.05 && rApprox < 1.35) {
         for (var ds: i32 = -1; ds <= 1; ds = ds + 1) {
             let sIdx = ((secEst + ds) % NUM_SPOKES + NUM_SPOKES) % NUM_SPOKES;
-            let p0 = spokePoint(sIdx, 0.0, SEED);
-            let p1 = spokePoint(sIdx, 0.58, SEED);
-            let p2 = spokePoint(sIdx, 1.18, SEED);
+            let p0 = spokePoint(sIdx, 0.0, u.seed);
+            let p1 = spokePoint(sIdx, 0.58, u.seed);
+            let p2 = spokePoint(sIdx, 1.18, u.seed);
 
             let rA = raySegClosest(ro, rd, p0, p1);
             let rB = raySegClosest(ro, rd, p1, p2);
@@ -374,11 +392,11 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
                 var sBest = vec3f(1e5, 1e5, 0.0);
                 var sTan = vec3f(1.0, 0.0, 0.0);
                 var tPrev = vec3f(0.0);
-                var cPrev = catenaryPoint(sec, k, 0.0, SEED, &tPrev);
+                var cPrev = catenaryPoint(sec, k, 0.0, u.seed, &tPrev);
                 for (var sg: i32 = 1; sg <= 6; sg = sg + 1) {
                     let u1 = f32(sg) / 6.0;
                     var tCur = vec3f(0.0);
-                    let cCur = catenaryPoint(sec, k, u1, SEED, &tCur);
+                    let cCur = catenaryPoint(sec, k, u1, u.seed, &tCur);
                     let res = raySegClosest(ro, rd, cPrev, cCur);
                     if (res.x < sBest.x) {
                         sBest = res;
@@ -402,11 +420,11 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
                 }
 
                 for (var b: i32 = 0; b < 3; b = b + 1) {
-                    let hKey = f32(sec * 31 + k * 7 + b * 3) + SEED * 11.7;
+                    let hKey = f32(sec * 31 + k * 7 + b * 3) + u.seed * 11.7;
                     if (hash11(hKey + 0.5) > 0.62) { continue; }
                     let uDrop = clamp((f32(b) + 0.5) / 3.0 + (hash11(hKey + 3.1) - 0.5) * 0.24, 0.08, 0.92);
                     var dTan = vec3f(0.0);
-                    var dPos = catenaryPoint(sec, k, uDrop, SEED, &dTan);
+                    var dPos = catenaryPoint(sec, k, uDrop, u.seed, &dTan);
                     let sizeRnd = hash11(hKey + 9.3);
                     let rEq = mix(0.007, 0.025, pow(sizeRnd, 2.2)) * mix(0.65, 1.15, f32(k) / f32(NUM_RINGS));
                     dPos = vec3f(dPos.x, dPos.y - rEq * 0.20, dPos.z);
@@ -447,6 +465,7 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
             col = mix(col, dropCol, mix(0.65, 1.0, rimAA));
         }
 
+        col = col * select(1.0, u.exposure, u.exposure > 0.05);
         col = acesToneMap(max(col, vec3f(0.0)));
         col = pow(col, vec3f(1.0 / 2.2));
         return finish(col);

@@ -111,10 +111,9 @@
       }
     ],
     "reference": {
-      "mae": null,
-      "pct": null,
-      "status": "parity_pending",
-      "note": "port bakes camera/light/seed values the 32-byte uniform block cannot carry; oracle not yet pinned to them (method proven on fibres/03,04,10 -> MAE 0.067-0.083). Unmeasured, not failing."
+      "mae": 0.1192,
+      "pct": 0.275,
+      "note": "port reads camera/light/exposure/seed from the widened uniform block; harness and oracle both take the values from the study HTML, so no per-study pinning"
     },
     "requested_modes": [
       "hero",
@@ -249,10 +248,9 @@
       }
     ],
     "reference": {
-      "mae": null,
-      "pct": null,
-      "status": "parity_pending",
-      "note": "port bakes camera/light/seed values the 32-byte uniform block cannot carry; oracle not yet pinned to them (method proven on fibres/03,04,10 -> MAE 0.067-0.083). Unmeasured, not failing."
+      "mae": 0.1735,
+      "pct": 0.305,
+      "note": "port reads camera/light/exposure/seed from the widened uniform block; harness and oracle both take the values from the study HTML, so no per-study pinning"
     },
     "requested_modes": [
       "hero",
@@ -659,10 +657,9 @@
       }
     ],
     "reference": {
-      "mae": null,
-      "pct": null,
-      "status": "parity_pending",
-      "note": "port bakes camera/light/seed values the 32-byte uniform block cannot carry; oracle not yet pinned to them (method proven on fibres/03,04,10 -> MAE 0.067-0.083). Unmeasured, not failing."
+      "mae": 0.1018,
+      "pct": 0.131,
+      "note": "port reads camera/light/exposure/seed from the widened uniform block; harness and oracle both take the values from the study HTML, so no per-study pinning"
     },
     "requested_modes": [
       "hero",
@@ -797,10 +794,9 @@
       }
     ],
     "reference": {
-      "mae": null,
-      "pct": null,
-      "status": "parity_pending",
-      "note": "port bakes camera/light/seed values the 32-byte uniform block cannot carry; oracle not yet pinned to them (method proven on fibres/03,04,10 -> MAE 0.067-0.083). Unmeasured, not failing."
+      "mae": 0.6802,
+      "pct": 0.847,
+      "note": "port reads camera/light/exposure/seed from the widened uniform block; harness and oracle both take the values from the study HTML, so no per-study pinning"
     },
     "requested_modes": [
       "hero",
@@ -934,10 +930,9 @@
       }
     ],
     "reference": {
-      "mae": null,
-      "pct": null,
-      "status": "parity_pending",
-      "note": "port bakes camera/light/seed values the 32-byte uniform block cannot carry; oracle not yet pinned to them (method proven on fibres/03,04,10 -> MAE 0.067-0.083). Unmeasured, not failing."
+      "mae": 0.0401,
+      "pct": 0.078,
+      "note": "port reads camera/light/exposure/seed from the widened uniform block; harness and oracle both take the values from the study HTML, so no per-study pinning"
     },
     "requested_modes": [
       "hero",
@@ -1071,10 +1066,9 @@
       }
     ],
     "reference": {
-      "mae": null,
-      "pct": null,
-      "status": "parity_pending",
-      "note": "port bakes camera/light/seed values the 32-byte uniform block cannot carry; oracle not yet pinned to them (method proven on fibres/03,04,10 -> MAE 0.067-0.083). Unmeasured, not failing."
+      "mae": 0.1402,
+      "pct": 0.337,
+      "note": "port reads camera/light/exposure/seed from the widened uniform block; harness and oracle both take the values from the study HTML, so no per-study pinning"
     },
     "requested_modes": [
       "hero",
@@ -1208,10 +1202,9 @@
       }
     ],
     "reference": {
-      "mae": null,
-      "pct": null,
-      "status": "parity_pending",
-      "note": "port bakes camera/light/seed values the 32-byte uniform block cannot carry; oracle not yet pinned to them (method proven on fibres/03,04,10 -> MAE 0.067-0.083). Unmeasured, not failing."
+      "mae": 0.1216,
+      "pct": 0.272,
+      "note": "port reads camera/light/exposure/seed from the widened uniform block; harness and oracle both take the values from the study HTML, so no per-study pinning"
     },
     "requested_modes": [
       "hero",

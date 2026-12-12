@@ -655,10 +655,9 @@
       }
     ],
     "reference": {
-      "mae": null,
-      "pct": null,
-      "status": "parity_pending",
-      "note": "port bakes camera/light/seed values the 32-byte uniform block cannot carry; oracle not yet pinned to them (method proven on fibres/03,04,10 -> MAE 0.067-0.083). Unmeasured, not failing."
+      "mae": 2.6375,
+      "pct": 8.515,
+      "note": "port reads camera/light/exposure/seed from the widened uniform block; harness and oracle both take the values from the study HTML, so no per-study pinning"
     },
     "requested_modes": [
       "hero",

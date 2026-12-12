@@ -12,6 +12,25 @@ struct Uniforms {
     cam_mode: i32,
     _pad0: i32,
     _pad1: i32,
+    cam_pos: vec3f,
+    cam_target: vec3f,
+    light_dir: vec3f,
+    cam_fov: f32,
+    internal_light: f32,
+    exposure: f32,
+    light_preset: i32,
+    light_mask: i32,
+    seed: f32,
+    debug_mode: i32,
+    density: f32,
+    length: f32,
+    mode_param: f32,
+    bg_color: vec3f,
+    pressure: f32,
+    dilation: f32,
+    dew: f32,
+    wind_strength: f32,
+    wind_dir: vec3f,
 };
 @group(0) @binding(0) var<uniform> u: Uniforms;
 
@@ -27,8 +46,6 @@ fn finish(c: vec3f) -> vec4f {
 const PI: f32 = 3.14159265359;
 const TAU: f32 = 6.28318530718;
 const NUM_SPLITS: i32 = 38;
-const SEED: f32 = 0.0;
-const INTERNAL: f32 = 0.30;
 
 const OFF = array<f32, 5>(-0.19, -0.095, 0.0, 0.092, 0.185);
 const WID = array<f32, 5>(0.044, 0.052, 0.058, 0.048, 0.042);
@@ -73,7 +90,7 @@ fn towSpine(
     *c = vec3f(x, y, z);
     *T = normalize(vec3f(1.0, dy, dz));
 
-    let twist = -0.58 + uu * 1.65 + 0.12 * sin(uu * PI * 2.0 + SEED);
+    let twist = -0.58 + uu * 1.65 + 0.12 * sin(uu * PI * 2.0 + u.seed);
     let up0 = vec3f(0.0, 1.0, 0.0);
     let b0 = normalize(cross(*T, up0));
     let n0 = cross(b0, *T);
@@ -108,7 +125,7 @@ fn towSDF(
     let h = dot(dVec, N);
 
     let uu = clamp((xClamped + 1.12) / 1.84, 0.0, 1.0);
-    let countVar = 1.0 + 0.16 * sin(uu * 7.5 + SEED * 3.1) + 0.08 * cos(uu * 13.0);
+    let countVar = 1.0 + 0.16 * sin(uu * 7.5 + u.seed * 3.1) + 0.08 * cos(uu * 13.0);
     let splay = smoothstep(0.50, 1.0, uu);
     let splay2 = splay * splay;
 
@@ -120,7 +137,7 @@ fn towSDF(
 
     for (var i: i32 = 0; i < 5; i = i + 1) {
         let fi = f32(i);
-        let jitter = (hash11(fi * 7.3 + SEED * 11.7) - 0.5) * 0.025;
+        let jitter = (hash11(fi * 7.3 + u.seed * 11.7) - 0.5) * 0.025;
         let wCenter = OFF[i] * countVar + FAN_W[i] * splay2 + jitter * splay;
         let hCenter = FAN_H[i] * splay2 + 0.012 * sin(uu * 5.0 + fi * 1.9);
 
@@ -282,14 +299,14 @@ struct LightRig {
 
 fn getLightRig() -> LightRig {
     var rig: LightRig;
-    let mKey = 1.0;
-    let mFill = 1.0;
-    let mRim = 1.0;
-    let rimBoost = clamp(INTERNAL, 0.0, 2.0);
+    let mKey = select(0.0, 1.0, (u.light_mask & 1) != 0);
+    let mFill = select(0.0, 1.0, (u.light_mask & 2) != 0);
+    let mRim = select(0.0, 1.0, (u.light_mask & 4) != 0);
+    let rimBoost = clamp(u.internal_light, 0.0, 2.0);
 
-    var preset = 0;
-    if (u.light_mode == 2) { preset = 2; }
-    if (u.light_mode == 3) { preset = 3; }
+    var preset = u.light_preset;
+    if (preset == 0 && u.light_mode == 2) { preset = 2; }
+    if (preset == 0 && u.light_mode == 3) { preset = 3; }
 
     if (preset == 1) {
         rig.keyDir = normalize(vec3f(0.28, 0.62, 0.73));
@@ -413,11 +430,12 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
     var uv = (fc - 0.5 * u.res) / max(u.res.y, 1.0);
     if (u.cam_mode == 1) { uv = uv * 0.4; }
 
-    let ro = vec3f(0.30, 1.05, 3.45);
-    let fw = normalize(vec3f(0.08, 0, 0) - ro);
+    let ro = u.cam_pos;
+    let fw = normalize(u.cam_target - ro);
     let rt = normalize(cross(fw, vec3f(0.0, 1.0, 0.0)));
     let up = cross(rt, fw);
-    let fovRad = (35.0 * PI) / 180.0;
+    let fovDeg = select(35.0, u.cam_fov, u.cam_fov > 1.0);
+    let fovRad = (fovDeg * PI) / 180.0;
     let fLen = 0.5 / tan(0.5 * fovRad);
     let rd = normalize(fw * fLen + rt * uv.x + up * uv.y);
     let pxScale = (2.0 * tan(0.5 * fovRad)) / max(u.res.y, 1.0);
@@ -470,7 +488,7 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
             bestId = 0.08;
         } else {
             let fIdx = floor(filCoord * 0.35);
-            let fJit = hash11(fIdx * 1.73 + subId * 19.1 + SEED * 5.3);
+            let fJit = hash11(fIdx * 1.73 + subId * 19.1 + u.seed * 5.3);
             let B = normalize(cross(T, N));
             let Tmicro = normalize(T + B * ((fJit - 0.5) * 0.06));
             let ao = mix(0.28, 1.0, crev);
@@ -493,7 +511,7 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
             for (var i: i32 = 0; i < NUM_SPLITS; i = i + 1) {
                 var tPrev = vec3f(0.0);
                 var rPrev = 0.0;
-                var pPrev = evalSplitFilament(i, 0.0, SEED, &tPrev, &rPrev);
+                var pPrev = evalSplitFilament(i, 0.0, u.seed, &tPrev, &rPrev);
 
                 var bestD = 1e5;
                 var bestTSeg = 1e5;
@@ -503,7 +521,7 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
                     let s1 = f32(seg) * 0.25;
                     var tCur = vec3f(0.0);
                     var rCur = 0.0;
-                    let pCur = evalSplitFilament(i, s1, SEED, &tCur, &rCur);
+                    let pCur = evalSplitFilament(i, s1, u.seed, &tCur, &rCur);
                     let res = raySegClosest(ro, rd, pPrev, pCur);
                     if (res.x < bestD) {
                         bestD = res.x;
@@ -521,7 +539,7 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
                     let cov = fibreCoverage(bestD, bestRad, pxW);
                     if (cov > 0.006) {
                         let pF = ro + rd * bestTSeg;
-                        let jit = hash11(f32(i) * 4.31 + SEED * 9.7);
+                        let jit = hash11(f32(i) * 4.31 + u.seed * 9.7);
                         let fCol = shadeCarbon(pF, bestTDir, V, V, 0.105, jit, 1.0, true, rig);
                         let w = cov * (1.0 - accumAlpha);
                         accumCol = accumCol + fCol * w;
@@ -538,6 +556,7 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
     }
 
     var col = towCol * (1.0 - accumAlpha) + accumCol;
+    col = col * select(1.0, u.exposure, u.exposure > 0.05);
     col = acesToneMap(max(col, vec3f(0.0)));
     col = pow(col, vec3f(1.0 / 2.2));
     return finish(col);

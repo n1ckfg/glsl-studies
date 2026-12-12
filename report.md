@@ -282,6 +282,7 @@ check the low-frequency appearance and mean luminance as well.
 
 | study | MAE (0-255) | pixels > 8/255 |
 | --- | ---: | ---: |
+| `animal/01_human_iris_fibres_responding_to_pupil_dilation` | 7.5684 | 25.157% |
 | `animal/02_compound_eye_facets` | 0.0266 | 0.019% |
 | `animal/03_gecko_toe_pad_lamellae` | 0.0379 | 0.024% |
 | `animal/04_ridged_butterfly_wing_scales` | 0.1004 | 0.042% |
@@ -329,8 +330,15 @@ check the low-frequency appearance and mean luminance as well.
 | `deformation/08_torsion_bar_shear_wrinkles` | 0.0301 | 0.013% |
 | `deformation/09_hertzian_indentation_rim_pileup` | 0.0552 | 0.009% |
 | `deformation/10_miura_ori_origami_tessellation` | 0.658 | 1.559% |
+| `fibres/01_milkweed_seed` | 0.1192 | 0.275% |
+| `fibres/02_spider_web_dew` | 0.1735 | 0.305% |
 | `fibres/03_silk_membrane` | 0.0732 | 0.091% |
 | `fibres/04_torn_paper_edge` | 0.0826 | 0.127% |
+| `fibres/05_glass_fibre_bundle` | 0.1018 | 0.131% |
+| `fibres/06_copper_wire_wool` | 0.6802 | 0.847% |
+| `fibres/07_carbon_fibre_tow` | 0.0401 | 0.078% |
+| `fibres/08_dry_grass_awns` | 0.1402 | 0.337% |
+| `fibres/09_hemp_rope_end` | 0.1216 | 0.272% |
 | `fibres/10_hyphal_mat` | 0.0665 | 0.068% |
 | `foams/01_soap_suds_plateau_borders` | 14.0951 | 27.251% |
 | `foams/02_breaking_sea_foam_lace_web` | 0.2044 | 0.304% |
@@ -346,6 +354,7 @@ check the low-frequency appearance and mean luminance as well.
 | `fur/02_rex_rabbit_flank` | 0.0667 | 0.006% |
 | `fur/03_merino_sheep_fleece` | 0.1272 | 0.013% |
 | `fur/04_red_fox_brush` | 0.0561 | 0.001% |
+| `fur/05_lion_mane` | 2.6375 | 8.515% |
 | `fur/06_musk_ox_skirt` | 0.071 | 0.0% |
 | `fur/07_wild_boar_shoulder` | 0.2699 | 0.47% |
 | `fur/08_sea_otter_coat` | 0.1177 | 0.19% |

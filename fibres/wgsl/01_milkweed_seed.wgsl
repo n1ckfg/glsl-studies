@@ -13,6 +13,25 @@ struct Uniforms {
     cam_mode: i32,
     _pad0: i32,
     _pad1: i32,
+    cam_pos: vec3f,
+    cam_target: vec3f,
+    light_dir: vec3f,
+    cam_fov: f32,
+    internal_light: f32,
+    exposure: f32,
+    light_preset: i32,
+    light_mask: i32,
+    seed: f32,
+    debug_mode: i32,
+    density: f32,
+    length: f32,
+    mode_param: f32,
+    bg_color: vec3f,
+    pressure: f32,
+    dilation: f32,
+    dew: f32,
+    wind_strength: f32,
+    wind_dir: vec3f,
 };
 @group(0) @binding(0) var<uniform> u: Uniforms;
 
@@ -29,8 +48,6 @@ const PI: f32 = 3.14159265359;
 const TAU: f32 = 6.28318530718;
 const NUM_FILAMENTS: i32 = 84;
 const CROWN_POS: vec3f = vec3f(0.0, -0.04, 0.0);
-const SEED: f32 = 0.0;
-const INTERNAL: f32 = 0.65;
 
 fn hash11(p0: f32) -> f32 {
     var p = fract(p0 * 0.1031);
@@ -177,14 +194,14 @@ struct LightRig {
 
 fn getLightRig() -> LightRig {
     var rig: LightRig;
-    let mKey = 1.0;
-    let mFill = 1.0;
-    let mRim = 1.0;
-    let rimBoost = clamp(INTERNAL, 0.0, 2.0);
+    let mKey = select(0.0, 1.0, (u.light_mask & 1) != 0);
+    let mFill = select(0.0, 1.0, (u.light_mask & 2) != 0);
+    let mRim = select(0.0, 1.0, (u.light_mask & 4) != 0);
+    let rimBoost = clamp(u.internal_light, 0.0, 2.0);
 
-    var preset = 0;
-    if (u.light_mode == 2) { preset = 2; }
-    if (u.light_mode == 3) { preset = 3; }
+    var preset = u.light_preset;
+    if (preset == 0 && u.light_mode == 2) { preset = 2; }
+    if (preset == 0 && u.light_mode == 3) { preset = 3; }
 
     if (preset == 1) {
         rig.keyDir = normalize(vec3f(0.45, 0.55, 0.70));
@@ -311,11 +328,12 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
     var uv = (fc - 0.5 * u.res) / max(u.res.y, 1.0);
     if (u.cam_mode == 1) { uv = uv * 0.4; }
 
-    let ro = vec3f(0.00, 0.18, 2.55);
-    let fw = normalize(vec3f(0, 0.12, 0) - ro);
+    let ro = u.cam_pos;
+    let fw = normalize(u.cam_target - ro);
     let rt = normalize(cross(fw, vec3f(0.0, 1.0, 0.0)));
     let up = cross(rt, fw);
-    let fovRad = (35.0 * PI) / 180.0;
+    let fovDeg = select(35.0, u.cam_fov, u.cam_fov > 1.0);
+    let fovRad = (fovDeg * PI) / 180.0;
     let fLen = 0.5 / tan(0.5 * fovRad);
     let rd = normalize(fw * fLen + rt * uv.x + up * uv.y);
     let pxScale = (2.0 * tan(0.5 * fovRad)) / max(u.res.y, 1.0);
@@ -375,7 +393,7 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
         for (var i: i32 = 0; i < NUM_FILAMENTS; i = i + 1) {
             var tPrev = vec3f(0.0);
             var rPrev = 0.0;
-            var pPrev = evalFilament(i, 0.0, SEED, &tPrev, &rPrev);
+            var pPrev = evalFilament(i, 0.0, u.seed, &tPrev, &rPrev);
 
             var bestD = 1e5;
             var bestTSeg = 1e5;
@@ -387,7 +405,7 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
                 let s1 = f32(seg) * 0.125;
                 var tCur = vec3f(0.0);
                 var rCur = 0.0;
-                let pCur = evalFilament(i, s1, SEED, &tCur, &rCur);
+                let pCur = evalFilament(i, s1, u.seed, &tCur, &rCur);
 
                 let res = raySegClosest(ro, rd, pPrev, pCur);
                 if (res.x < bestD) {
@@ -430,6 +448,7 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
     }
 
     var col = seedCol * (1.0 - accumAlpha) + accumCol;
+    col = col * select(1.0, u.exposure, u.exposure > 0.05);
     col = acesToneMap(max(col, vec3f(0.0)));
     col = pow(col, vec3f(1.0 / 2.2));
     return finish(col);

@@ -17,6 +17,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 import time
 
@@ -24,6 +25,7 @@ import numpy as np
 import wgpu
 from PIL import Image
 
+from study_uniforms import load_for_source
 from validate import get_device, validate_source
 
 # mode name -> (time, light_mode, cam_mode)
@@ -58,16 +60,119 @@ BLACK_LEVEL = 4
 CLIP_LEVEL = 255
 
 
-def pack_uniforms(width, height, t, light_mode, cam_mode):
-    """32-byte std140-ish block: res(0), time(8), open(12), light(16), cam(20), pad(24,28)."""
-    buf = np.zeros(8, dtype=np.float32)
+# The first 32 bytes are the original block and must stay byte-identical:
+#     0  res          vec2f
+#     8  time         f32
+#    12  open         f32
+#    16  light_mode   i32
+#    20  cam_mode     i32
+#    24  pad          i32
+#    28  pad          i32
+#
+# The extension region follows std140/WGSL uniform layout. Vec3 members are
+# 16-byte aligned; the gaps below are implicit padding in a WGSL struct:
+#    32  cam_pos          vec3f (16-byte aligned)
+#    48  cam_target       vec3f
+#    64  light_dir        vec3f
+#    76  cam_fov          f32 (no pad after light_dir: the next f32 is 4-aligned)
+#    80  internal_light   f32
+#    84  exposure         f32
+#    88  light_preset     i32
+#    92  light_mask       i32
+#    96  seed             f32
+#   100  debug_mode       i32
+#   104  density          f32
+#   108  length           f32
+#   112  mode_param       f32
+#   128  bg_color         vec3f (116-127 pad: vec3 must be 16-byte aligned)
+#   140  pressure         f32
+#   144  dilation         f32
+#   148  dew              f32
+#   152  wind_strength    f32
+#   160  wind_dir         vec3f (156-159 pad)
+#   176  total size (16-byte multiple)
+UNIFORM_SIZE = 176
+
+_EXTRA_FIELDS = (
+    (32, "cam_pos", "vec3"),
+    (48, "cam_target", "vec3"),
+    (64, "light_dir", "vec3"),
+    (76, "cam_fov", "f32"),
+    (80, "internal_light", "f32"),
+    (84, "exposure", "f32"),
+    (88, "light_preset", "i32"),
+    (92, "light_mask", "i32"),
+    (96, "seed", "f32"),
+    (100, "debug_mode", "i32"),
+    (104, "density", "f32"),
+    (108, "length", "f32"),
+    (112, "mode_param", "f32"),
+    (128, "bg_color", "vec3"),
+    (140, "pressure", "f32"),
+    (144, "dilation", "f32"),
+    (148, "dew", "f32"),
+    (152, "wind_strength", "f32"),
+    (160, "wind_dir", "vec3"),
+)
+
+_EXTRA_ALIASES = {
+    "winddirection": "winddir",
+}
+
+
+def _extra_key(name):
+    key = name.strip().lower()
+    if key.startswith("u") and len(key) > 1:
+        key = key[1:]
+    key = re.sub(r"[^a-z0-9]", "", key)
+    return _EXTRA_ALIASES.get(key, key)
+
+
+_EXTRA_KEYS = {
+    _extra_key(name): name for _, name, _ in _EXTRA_FIELDS
+}
+
+
+def _extra_scalar(value):
+    if isinstance(value, (list, tuple)):
+        return value[0] if value else 0.0
+    return value
+
+
+def pack_uniforms(width, height, t, light_mode, cam_mode, extras=None):
+    """Pack the original 32-byte block plus the study-uniform extension."""
+    extras = extras or {}
+    buf = np.zeros(UNIFORM_SIZE // 4, dtype=np.float32)
     buf[0] = float(width)
     buf[1] = float(height)
     buf[2] = float(t)
     buf[3] = 0.0
-    buf[4:8] = np.array(
-        [light_mode, cam_mode, 0, 0], dtype=np.int32
-    ).view(np.float32)
+    i32 = buf.view(np.int32)
+    i32[4] = int(light_mode)
+    i32[5] = int(cam_mode)
+
+    values = {}
+    for raw_name, value in extras.items():
+        field = _EXTRA_KEYS.get(_extra_key(str(raw_name)))
+        if field is not None:
+            values[field] = value
+
+    for offset, name, kind in _EXTRA_FIELDS:
+        if name not in values:
+            continue
+        word = offset // 4
+        value = values[name]
+        if kind == "vec3":
+            if isinstance(value, (list, tuple)):
+                comps = [float(v) for v in value[:3]]
+            else:
+                comps = [float(value)] * 3
+            comps.extend([0.0] * (3 - len(comps)))
+            buf[word : word + 3] = comps
+        elif kind == "i32":
+            i32[word] = int(round(float(_extra_scalar(value))))
+        else:
+            buf[word] = float(_extra_scalar(value))
     return buf.tobytes()
 
 
@@ -126,15 +231,18 @@ def render_wgsl(
     device=None,
     write_png=True,
     max_seconds=None,
+    extras=None,
 ):
     """Render one WGSL source in the requested modes.
 
     Returns a list of per-mode records. Never raises for shader/pipeline errors:
     those become status="fail" records carrying the naga message. If
     max_seconds is exceeded the remaining modes are recorded as "skipped".
+    ``extras`` are the study HTML uniforms forwarded to pack_uniforms().
     """
     device = device or get_device()
     modes = list(modes or MODES.keys())
+    extras = dict(extras or {})
     os.makedirs(out_dir, exist_ok=True)
 
     ok, msg = validate_source(wgsl, device=device)
@@ -149,6 +257,7 @@ def render_wgsl(
                     "stage": "validate",
                     "error": msg,
                     "png": None,
+                    "study_uniforms": extras,
                 }
             )
         return records
@@ -181,7 +290,7 @@ def render_wgsl(
             primitive={"topology": wgpu.PrimitiveTopology.triangle_list},
         )
         uniform_buffer = device.create_buffer(
-            size=32,
+            size=UNIFORM_SIZE,
             usage=wgpu.BufferUsage.UNIFORM | wgpu.BufferUsage.COPY_DST,
         )
         bind_group = device.create_bind_group(
@@ -192,7 +301,7 @@ def render_wgsl(
                     "resource": {
                         "buffer": uniform_buffer,
                         "offset": 0,
-                        "size": 32,
+                        "size": UNIFORM_SIZE,
                     },
                 }
             ],
@@ -214,6 +323,7 @@ def render_wgsl(
                     "stage": "pipeline",
                     "error": str(exc),
                     "png": None,
+                    "study_uniforms": extras,
                 }
             )
         return records
@@ -228,6 +338,7 @@ def render_wgsl(
                         "status": "skipped",
                         "reason": f"exceeded {max_seconds:g}s budget",
                         "png": None,
+                        "study_uniforms": extras,
                     }
                 )
             break
@@ -238,7 +349,9 @@ def render_wgsl(
             device.queue.write_buffer(
                 uniform_buffer,
                 0,
-                pack_uniforms(width, height, t, light_mode, cam_mode),
+                pack_uniforms(
+                    width, height, t, light_mode, cam_mode, extras
+                ),
             )
             encoder = device.create_command_encoder()
             rp = encoder.begin_render_pass(
@@ -273,6 +386,7 @@ def render_wgsl(
                     "png": png_path if write_png else None,
                     "render_ms": elapsed_ms,
                     "stats": _stats(arr, mode),
+                    "study_uniforms": extras,
                 }
             )
         except Exception as exc:
@@ -285,6 +399,7 @@ def render_wgsl(
                     "error": str(exc),
                     "png": None,
                     "render_ms": elapsed_ms,
+                    "study_uniforms": extras,
                 }
             )
 
@@ -344,6 +459,11 @@ def main(argv=None):
     ap.add_argument("--height", type=int, default=600)
     ap.add_argument("--json", default=None)
     ap.add_argument(
+        "--no-study-uniforms",
+        action="store_true",
+        help="leave the extension region zeroed instead of reading the study HTML",
+    )
+    ap.add_argument(
         "--max-seconds",
         type=float,
         default=0.0,
@@ -361,6 +481,7 @@ def main(argv=None):
     with open(args.wgsl, "r", encoding="utf-8") as fh:
         wgsl = fh.read()
     stem = os.path.splitext(os.path.basename(args.wgsl))[0]
+    extras = {} if args.no_study_uniforms else load_for_source(args.wgsl)
     records = render_wgsl(
         wgsl,
         stem,
@@ -369,6 +490,7 @@ def main(argv=None):
         width=width,
         height=height,
         max_seconds=(args.max_seconds or None),
+        extras=extras,
     )
     for rec in records:
         rec["file"] = os.path.abspath(args.wgsl)

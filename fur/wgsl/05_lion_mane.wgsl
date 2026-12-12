@@ -12,6 +12,25 @@ struct Uniforms {
     cam_mode: i32,
     _pad0: i32,
     _pad1: i32,
+    cam_pos: vec3f,
+    cam_target: vec3f,
+    light_dir: vec3f,
+    cam_fov: f32,
+    internal_light: f32,
+    exposure: f32,
+    light_preset: i32,
+    light_mask: i32,
+    seed: f32,
+    debug_mode: i32,
+    density: f32,
+    length: f32,
+    mode_param: f32,
+    bg_color: vec3f,
+    pressure: f32,
+    dilation: f32,
+    dew: f32,
+    wind_strength: f32,
+    wind_dir: vec3f,
 };
 @group(0) @binding(0) var<uniform> u: Uniforms;
 
@@ -42,14 +61,16 @@ struct FurSpec {
 
 fn furSpecDefault() -> FurSpec {
     var s: FurSpec;
-    s.maxLen = 0.25;
-    s.gravitySag = 0.18;
+    let lenMul = clamp(select(1.0, u.length, u.length > 0.0), 0.35, 2.0);
+    let denMul = clamp(select(1.0, u.density, u.density > 0.0), 0.35, 2.0);
+    s.maxLen = 0.25 * lenMul;
+    s.gravitySag = 0.18 * lenMul;
     s.lockScale = 4.6;
-    s.strandFreq = 42.0;
-    s.density = 1.0;
+    s.strandFreq = 42.0 * sqrt(denMul);
+    s.density = denMul;
     s.beta = 0.19;
-    s.melanism = 0.0;
-    s.seed = 0.0;
+    s.melanism = clamp(u.mode_param, 0.0, 1.0);
+    s.seed = u.seed;
     s.colorMode = 0;
     s.lightMode = u.light_mode;
     return s;
@@ -352,6 +373,7 @@ fn getLights(mode: i32) -> Lights {
 }
 
 fn studioBackdrop(ro: vec3f, rd: vec3f) -> vec3f {
+    if (u.bg_color.x >= 0.0) { return u.bg_color; }
     let g = clamp(rd.y * 0.5 + 0.5, 0.0, 1.0);
     let sky = mix(vec3f(0.20, 0.20, 0.21), vec3f(0.32, 0.33, 0.35), smoothstep(0.25, 0.9, g));
     if (rd.y < -0.001) {
@@ -481,11 +503,11 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
     var uv = (fc - 0.5 * u.res) / max(u.res.y, 1.0);
     if (u.cam_mode == 1) { uv = uv * 0.4; }
 
-    let ro = vec3f(0.34, 0.23, 2.63);
-    let fwd = normalize(vec3f(0.0, -0.06, 0.0) - ro);
+    let ro = u.cam_pos;
+    let fwd = normalize(u.cam_target - ro);
     let right = normalize(cross(fwd, vec3f(0.0, 1.0, 0.0)));
     let up = cross(right, fwd);
-    let f = 1.0 / tan(radians(34.0) * 0.5);
+    let f = 1.0 / tan(radians(clamp(u.cam_fov, 15.0, 75.0)) * 0.5);
     let rd = normalize(fwd * f + right * uv.x + up * uv.y);
 
     var col = furRender(ro, rd, s, fc);

@@ -130,10 +130,10 @@
     "validate_ok": true,
     "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/01_human_iris_fibres_responding_to_pupil_dilation.wgsl",
     "reference": {
-      "mae": null,
-      "pct": null,
-      "status": "parity_pending",
-      "note": "port bakes camera/light/seed values the 32-byte uniform block cannot carry; oracle not yet pinned to them (method proven on fibres/03,04,10 -> MAE 0.067-0.083). Unmeasured, not failing."
+      "mae": 7.5684,
+      "pct": 25.157,
+      "status": "parity_gap",
+      "note": "uDilation is set per-frame by the study HTML (0.5-0.5*cos(time*0.8)), not a literal, so it cannot be pinned statically; real residual, not plumbing"
     }
   },
   {

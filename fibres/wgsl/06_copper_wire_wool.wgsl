@@ -12,6 +12,25 @@ struct Uniforms {
     cam_mode: i32,
     _pad0: i32,
     _pad1: i32,
+    cam_pos: vec3f,
+    cam_target: vec3f,
+    light_dir: vec3f,
+    cam_fov: f32,
+    internal_light: f32,
+    exposure: f32,
+    light_preset: i32,
+    light_mask: i32,
+    seed: f32,
+    debug_mode: i32,
+    density: f32,
+    length: f32,
+    mode_param: f32,
+    bg_color: vec3f,
+    pressure: f32,
+    dilation: f32,
+    dew: f32,
+    wind_strength: f32,
+    wind_dir: vec3f,
 };
 @group(0) @binding(0) var<uniform> u: Uniforms;
 
@@ -28,8 +47,6 @@ const PI: f32 = 3.14159265359;
 const TAU: f32 = 6.28318530718;
 const PAD_RAD: vec3f = vec3f(0.84, 0.50, 0.64);
 const NUM_STRAY_COILS: i32 = 28;
-const SEED: f32 = 0.0;
-const INTERNAL: f32 = 0.35;
 
 fn hash11(p0: f32) -> f32 {
     var p = fract(p0 * 0.1031);
@@ -135,7 +152,7 @@ fn copperPadSDF(
         return (rNorm - 1.12) * 0.46;
     }
 
-    let w = uu + 0.075 * curlWarp(uu * 2.2, SEED);
+    let w = uu + 0.075 * curlWarp(uu * 2.2, u.seed);
     let rW = length(w);
 
     let coreRipple = 0.014 * sin(w.x * 38.0 + w.y * 26.0) * cos(w.z * 34.0 - w.x * 22.0);
@@ -145,37 +162,37 @@ fn copperPadSDF(
 
     var t0 = vec3f(0.0);
     var id0 = 0.0;
-    let d0 = shellWireLayer(w, 0.96, 22.0, 0.7 + SEED, 0.0115, &t0, &id0) * 0.46;
+    let d0 = shellWireLayer(w, 0.96, 22.0, 0.7 + u.seed, 0.0115, &t0, &id0) * 0.46;
     if (d0 < dBest) { dBest = d0; *wireTan = t0; *wireId = 0.14 + 0.14 * id0; }
 
     let w1 = rotA(w);
     var t1 = vec3f(0.0);
     var id1 = 0.0;
-    let d1 = shellWireLayer(w1, 0.90, 24.0, 2.1 + SEED * 1.3, 0.0115, &t1, &id1) * 0.46;
+    let d1 = shellWireLayer(w1, 0.90, 24.0, 2.1 + u.seed * 1.3, 0.0115, &t1, &id1) * 0.46;
     if (d1 < dBest) { dBest = d1; *wireTan = t1; *wireId = 0.28 + 0.14 * id1; }
 
     let w2 = rotB(w);
     var t2 = vec3f(0.0);
     var id2 = 0.0;
-    let d2 = shellWireLayer(w2, 0.83, 26.0, 3.8 + SEED * 1.7, 0.0115, &t2, &id2) * 0.46;
+    let d2 = shellWireLayer(w2, 0.83, 26.0, 3.8 + u.seed * 1.7, 0.0115, &t2, &id2) * 0.46;
     if (d2 < dBest) { dBest = d2; *wireTan = t2; *wireId = 0.42 + 0.14 * id2; }
 
     let w3 = rotC(w);
     var t3 = vec3f(0.0);
     var id3 = 0.0;
-    let d3 = shellWireLayer(w3, 0.75, 28.0, 5.2 + SEED * 2.1, 0.0120, &t3, &id3) * 0.46;
+    let d3 = shellWireLayer(w3, 0.75, 28.0, 5.2 + u.seed * 2.1, 0.0120, &t3, &id3) * 0.46;
     if (d3 < dBest) { dBest = d3; *wireTan = t3; *wireId = 0.56 + 0.14 * id3; }
 
     let w4 = rotA(w2);
     var t4 = vec3f(0.0);
     var id4 = 0.0;
-    let d4 = shellWireLayer(w4, 0.66, 30.0, 1.4 + SEED * 0.9, 0.0125, &t4, &id4) * 0.46;
+    let d4 = shellWireLayer(w4, 0.66, 30.0, 1.4 + u.seed * 0.9, 0.0125, &t4, &id4) * 0.46;
     if (d4 < dBest) { dBest = d4; *wireTan = t4; *wireId = 0.70 + 0.14 * id4; }
 
     let w5 = rotB(w3);
     var t5 = vec3f(0.0);
     var id5 = 0.0;
-    let d5 = shellWireLayer(w5, 0.56, 32.0, 4.5 + SEED * 2.5, 0.0135, &t5, &id5) * 0.46;
+    let d5 = shellWireLayer(w5, 0.56, 32.0, 4.5 + u.seed * 2.5, 0.0135, &t5, &id5) * 0.46;
     if (d5 < dBest) { dBest = d5; *wireTan = t5; *wireId = 0.84 + 0.14 * id5; }
 
     *depthAO = pow(smoothstep(0.46, 0.98, rW), 1.45);
@@ -270,14 +287,14 @@ struct LightRig {
 
 fn getLightRig() -> LightRig {
     var rig: LightRig;
-    let mKey = 1.0;
-    let mFill = 1.0;
-    let mRim = 1.0;
-    let rimBoost = clamp(INTERNAL, 0.0, 2.0);
+    let mKey = select(0.0, 1.0, (u.light_mask & 1) != 0);
+    let mFill = select(0.0, 1.0, (u.light_mask & 2) != 0);
+    let mRim = select(0.0, 1.0, (u.light_mask & 4) != 0);
+    let rimBoost = clamp(u.internal_light, 0.0, 2.0);
 
-    var preset = 0;
-    if (u.light_mode == 2) { preset = 2; }
-    if (u.light_mode == 3) { preset = 3; }
+    var preset = u.light_preset;
+    if (preset == 0 && u.light_mode == 2) { preset = 2; }
+    if (preset == 0 && u.light_mode == 3) { preset = 3; }
 
     if (preset == 1) {
         rig.keyDir = normalize(vec3f(0.42, 0.58, 0.70));
@@ -391,11 +408,12 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
     var uv = (fc - 0.5 * u.res) / max(u.res.y, 1.0);
     if (u.cam_mode == 1) { uv = uv * 0.4; }
 
-    let ro = vec3f(0.15, 0.25, 2.30);
-    let fw = normalize(vec3f(0, 0, 0) - ro);
+    let ro = u.cam_pos;
+    let fw = normalize(u.cam_target - ro);
     let rt = normalize(cross(fw, vec3f(0.0, 1.0, 0.0)));
     let up = cross(rt, fw);
-    let fovRad = (35.0 * PI) / 180.0;
+    let fovDeg = select(35.0, u.cam_fov, u.cam_fov > 1.0);
+    let fovRad = (fovDeg * PI) / 180.0;
     let fLen = 0.5 / tan(0.5 * fovRad);
     let rd = normalize(fw * fLen + rt * uv.x + up * uv.y);
     let pxScale = (2.0 * tan(0.5 * fovRad)) / max(u.res.y, 1.0);
@@ -458,7 +476,7 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
         for (var i: i32 = 0; i < NUM_STRAY_COILS; i = i + 1) {
             var tPrev = vec3f(0.0);
             var rPrev = 0.0;
-            var pPrev = evalStrayCoil(i, 0.0, SEED, &tPrev, &rPrev);
+            var pPrev = evalStrayCoil(i, 0.0, u.seed, &tPrev, &rPrev);
 
             var bestD = 1e5;
             var bestTSeg = 1e5;
@@ -470,7 +488,7 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
                 let s1 = f32(seg) / 14.0;
                 var tCur = vec3f(0.0);
                 var rCur = 0.0;
-                let pCur = evalStrayCoil(i, s1, SEED, &tCur, &rCur);
+                let pCur = evalStrayCoil(i, s1, u.seed, &tCur, &rCur);
                 let res = raySegClosest(ro, rd, pPrev, pCur);
                 if (res.x < bestD) {
                     bestD = res.x;
@@ -511,6 +529,7 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
         }
     }
 
+    col = col * select(1.0, u.exposure, u.exposure > 0.05);
     col = acesToneMap(max(col, vec3f(0.0)));
     col = pow(col, vec3f(1.0 / 2.2));
     return finish(col);

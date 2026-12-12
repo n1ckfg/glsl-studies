@@ -12,6 +12,25 @@ struct Uniforms {
     cam_mode: i32,
     _pad0: i32,
     _pad1: i32,
+    cam_pos: vec3f,
+    cam_target: vec3f,
+    light_dir: vec3f,
+    cam_fov: f32,
+    internal_light: f32,
+    exposure: f32,
+    light_preset: i32,
+    light_mask: i32,
+    seed: f32,
+    debug_mode: i32,
+    density: f32,
+    length: f32,
+    mode_param: f32,
+    bg_color: vec3f,
+    pressure: f32,
+    dilation: f32,
+    dew: f32,
+    wind_strength: f32,
+    wind_dir: vec3f,
 };
 @group(0) @binding(0) var<uniform> u: Uniforms;
 
@@ -28,8 +47,6 @@ const PI: f32 = 3.14159265359;
 const TAU: f32 = 6.28318530718;
 const NUM_SPIKELETS: i32 = 12;
 const NUM_AWNS: i32 = 44;
-const SEED: f32 = 0.0;
-const INTERNAL: f32 = 0.45;
 
 fn hash11(p0: f32) -> f32 {
     var p = fract(p0 * 0.1031);
@@ -110,7 +127,7 @@ fn clusterSDF(p: vec3f, hitPart: ptr<function, i32>, huskU: ptr<function, f32>) 
         var b = vec3f(0.0);
         var dir = vec3f(0.0);
         var rad = 0.0;
-        spikeletPose(i, SEED, &a, &b, &dir, &rad);
+        spikeletPose(i, u.seed, &a, &b, &dir, &rad);
         let mid = 0.5 * (a + b);
         let bRad = 0.5 * length(b - a) + rad + 0.02;
         if (length(p - mid) - bRad > bestD) { continue; }
@@ -233,14 +250,14 @@ struct LightRig {
 
 fn getLightRig() -> LightRig {
     var rig: LightRig;
-    let mKey = 1.0;
-    let mFill = 1.0;
-    let mRim = 1.0;
-    let rimBoost = clamp(INTERNAL, 0.0, 2.0);
+    let mKey = select(0.0, 1.0, (u.light_mask & 1) != 0);
+    let mFill = select(0.0, 1.0, (u.light_mask & 2) != 0);
+    let mRim = select(0.0, 1.0, (u.light_mask & 4) != 0);
+    let rimBoost = clamp(u.internal_light, 0.0, 2.0);
 
-    var preset = 0;
-    if (u.light_mode == 2) { preset = 2; }
-    if (u.light_mode == 3) { preset = 3; }
+    var preset = u.light_preset;
+    if (preset == 0 && u.light_mode == 2) { preset = 2; }
+    if (preset == 0 && u.light_mode == 3) { preset = 3; }
 
     if (preset == 1) {
         rig.keyDir = normalize(vec3f(0.42, 0.55, 0.72));
@@ -332,7 +349,7 @@ fn shadeCluster(p: vec3f, N: vec3f, V: vec3f, hitPart: i32, huskU: f32, rig: Lig
     let n1 = vnoise3(p * 28.0);
     let stemCol = mix(vec3f(0.24, 0.19, 0.10), vec3f(0.38, 0.30, 0.15), n1);
     var huskBase = mix(vec3f(0.32, 0.22, 0.10), vec3f(0.58, 0.44, 0.22), smoothstep(0.0, 0.85, huskU));
-    huskBase = huskBase * (0.85 + 0.30 * hash11(f32(hitPart) * 3.71 + SEED * 5.1));
+    huskBase = huskBase * (0.85 + 0.30 * hash11(f32(hitPart) * 3.71 + u.seed * 5.1));
     let albedo = select(huskBase, stemCol, hitPart == 0);
     let rough = select(0.46, 0.55, hitPart == 0);
 
@@ -379,11 +396,12 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
     var uv = (fc - 0.5 * u.res) / max(u.res.y, 1.0);
     if (u.cam_mode == 1) { uv = uv * 0.4; }
 
-    let ro = vec3f(0.15, 0.25, 2.55);
-    let fw = normalize(vec3f(0, 0.10, 0) - ro);
+    let ro = u.cam_pos;
+    let fw = normalize(u.cam_target - ro);
     let rt = normalize(cross(fw, vec3f(0.0, 1.0, 0.0)));
     let up = cross(rt, fw);
-    let fovRad = (35.0 * PI) / 180.0;
+    let fovDeg = select(35.0, u.cam_fov, u.cam_fov > 1.0);
+    let fovRad = (fovDeg * PI) / 180.0;
     let fLen = 0.5 / tan(0.5 * fovRad);
     let rd = normalize(fw * fLen + rt * uv.x + up * uv.y);
     let pxScale = (2.0 * tan(0.5 * fovRad)) / max(u.res.y, 1.0);
@@ -445,7 +463,7 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
             for (var i: i32 = 0; i < NUM_AWNS; i = i + 1) {
                 var tPrev = vec3f(0.0);
                 var rPrev = 0.0;
-                var pPrev = evalAwn(i, 0.0, SEED, &tPrev, &rPrev);
+                var pPrev = evalAwn(i, 0.0, u.seed, &tPrev, &rPrev);
 
                 var bestD = 1e5;
                 var bestTSeg = 1e5;
@@ -456,7 +474,7 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
                     let s1 = f32(seg) * 0.20;
                     var tCur = vec3f(0.0);
                     var rCur = 0.0;
-                    let pCur = evalAwn(i, s1, SEED, &tCur, &rCur);
+                    let pCur = evalAwn(i, s1, u.seed, &tCur, &rCur);
                     let res = raySegClosest(ro, rd, pPrev, pCur);
                     if (res.x < bestD) {
                         bestD = res.x;
@@ -475,7 +493,7 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
                     let cov = awnCoverage(bestD, bestRad, pxW);
                     if (cov > 0.005) {
                         let pF = ro + rd * bestTSeg;
-                        let sVar = hash11(f32(i) * 5.17 + SEED * 7.3);
+                        let sVar = hash11(f32(i) * 5.17 + u.seed * 7.3);
                         let fCol = shadeAwn(pF, bestTDir, V, sVar, bestS, rig);
                         let w = cov * (1.0 - accumAlpha);
                         accumCol = accumCol + fCol * w;
@@ -492,6 +510,7 @@ fn fs_main(@builtin(position) frag_coord: vec4f) -> @location(0) vec4f {
     }
 
     var col = clusCol * (1.0 - accumAlpha) + accumCol;
+    col = col * select(1.0, u.exposure, u.exposure > 0.05);
     col = acesToneMap(max(col, vec3f(0.0)));
     col = pow(col, vec3f(1.0 / 2.2));
     return finish(col);

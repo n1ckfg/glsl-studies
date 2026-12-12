@@ -20,16 +20,16 @@ harness uniforms default to the port-side hero values:
 
     uTime       1.2   (render.py MODES["hero"][0])
     uOpen       0.0   (render.py pack_uniforms hero value)
-    uBgColor    -1.0  (WGSL prelude u_uBgColor = vec3f(-1.0); negative means
-                       "use the default studio backdrop")
+    uBgColor    -1.0  (negative means "use the default studio backdrop")
     uLightMode  0     (render.py MODES["hero"][1])
     uCamMode    0     (render.py MODES["hero"][2])
     uColorMode  0     (WGSL prelude u_uColorMode = 0)
 
-Every other declared uniform (uCamPos, uDensity, uSeed, ...) binds to zero,
-matching the WGSL ports, which hardcode those extras to zero. `uResolution`
-keeps its existing width/height binding. Override any pinned value with the CLI
-flags above, or any declared uniform by name with repeatable
+Every other declared uniform (uCamPos, uInternalLight, uExposure, uSeed, ...)
+takes its default from the study's own `<collection>/<stem>.html` preview page,
+the same source render.py uses. Names the page does not set still bind to zero.
+`uResolution` keeps its existing width/height binding. Override any pinned value
+with the CLI flags above, or any declared uniform by name with repeatable
 `--set NAME=V1[,V2,V3]`; the effective pins are printed to stderr for
 self-describing runs.
 """
@@ -45,6 +45,8 @@ import sys
 
 import numpy as np
 from PIL import Image
+
+from study_uniforms import load_for_source
 
 # Defaults taken from tools/wgsl/render.py MODES["hero"] and the WGSL port
 # prelude, not from a scratch prototype.
@@ -127,9 +129,36 @@ def override_value(name, bind_type, values):
     return [float(v) for v in values]
 
 
-def uniform_pins(src, time, open_v, bg, light_mode, color_mode, overrides=None):
+def _extra_value(name, bind_type, value):
+    """Coerce a study-HTML uniform value to the shader's declared type."""
+    if bind_type in ("int", "bool"):
+        scalar = value[0] if isinstance(value, (list, tuple)) else value
+        return int(round(float(scalar)))
+    if bind_type == "float":
+        scalar = value[0] if isinstance(value, (list, tuple)) else value
+        return float(scalar)
+    count = int(bind_type[-1])
+    values = list(value) if isinstance(value, (list, tuple)) else [float(value)]
+    if len(values) == 1:
+        values = values * count
+    if len(values) != count:
+        return None
+    return [float(v) for v in values]
+
+
+def uniform_pins(
+    src,
+    time,
+    open_v,
+    bg,
+    light_mode,
+    color_mode,
+    overrides=None,
+    extras=None,
+):
     """Return [name, type, value] pins for every bindable uniform in src."""
     overrides = overrides or {}
+    extras = extras or {}
     known = {
         "uTime": ("float", float(time)),
         "uOpen": ("float", float(open_v)),
@@ -151,10 +180,19 @@ def uniform_pins(src, time, open_v, bg, light_mode, color_mode, overrides=None):
             continue
         if name in overrides:
             pins.append([name, bind_type, override_value(name, bind_type, overrides[name])])
-        elif name in known:
+        elif name in known and not (
+            name == "uBgColor"
+            and name in extras
+            and float(bg) == BG_SENTINEL
+        ):
             pin_type, value = known[name]
             if bind_type == "int":
                 value = int(value)
+            pins.append([name, bind_type, value])
+        elif name in extras:
+            value = _extra_value(name, bind_type, extras[name])
+            if value is None:
+                value = ZERO[bind_type]
             pins.append([name, bind_type, value])
         else:
             pins.append([name, bind_type, ZERO[bind_type]])
@@ -217,6 +255,7 @@ def main(argv=None):
     with open(args.glsl, "r", encoding="utf-8") as fh:
         src = fh.read()
 
+    extras = load_for_source(args.glsl)
     try:
         pins = uniform_pins(
             src,
@@ -226,6 +265,7 @@ def main(argv=None):
             args.light_mode,
             args.color_mode,
             overrides,
+            extras,
         )
     except ValueError as exc:
         ap.error(str(exc))
