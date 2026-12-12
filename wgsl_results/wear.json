@@ -128,7 +128,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/01_directional_scuff_scratches.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/01_directional_scuff_scratches.wgsl",
+    "reference": {
+      "mae": 2.3681,
+      "pct": 8.048
+    }
   },
   {
     "collection": "wear",
@@ -259,7 +263,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/02_contact_wear_on_handled_high_spots.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/02_contact_wear_on_handled_high_spots.wgsl",
+    "reference": {
+      "mae": 0.0077,
+      "pct": 0.003
+    }
   },
   {
     "collection": "wear",
@@ -390,7 +398,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/03_fretting_marks_around_a_joint.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/03_fretting_marks_around_a_joint.wgsl",
+    "reference": {
+      "mae": 0.1356,
+      "pct": 0.386
+    }
   },
   {
     "collection": "wear",
@@ -521,7 +533,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/04_pitting_corrosion.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/04_pitting_corrosion.wgsl",
+    "reference": {
+      "mae": 0.8931,
+      "pct": 2.986
+    }
   },
   {
     "collection": "wear",
@@ -652,7 +668,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/05_copper_verdigris_runoff.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/05_copper_verdigris_runoff.wgsl",
+    "reference": {
+      "mae": 0.6193,
+      "pct": 0.769
+    }
   },
   {
     "collection": "wear",
@@ -783,7 +803,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/06_salt_efflorescence_on_masonry.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/06_salt_efflorescence_on_masonry.wgsl",
+    "reference": {
+      "mae": 1.645,
+      "pct": 4.816
+    }
   },
   {
     "collection": "wear",
@@ -914,7 +938,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/07_hard_water_rings.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/07_hard_water_rings.wgsl",
+    "reference": {
+      "mae": 0.1301,
+      "pct": 0.0
+    }
   },
   {
     "collection": "wear",
@@ -1045,7 +1073,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/08_greasy_fingerprint_ridges.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/08_greasy_fingerprint_ridges.wgsl",
+    "reference": {
+      "mae": 0.0129,
+      "pct": 0.0
+    }
   },
   {
     "collection": "wear",
@@ -1176,7 +1208,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/09_rain_cleaned_tracks_through_dust.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/09_rain_cleaned_tracks_through_dust.wgsl",
+    "reference": {
+      "mae": 0.0185,
+      "pct": 0.0
+    }
   },
   {
     "collection": "wear",
@@ -1307,7 +1343,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/10_soot_spreading_above_a_vent.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/10_soot_spreading_above_a_vent.wgsl",
+    "reference": {
+      "mae": 0.2546,
+      "pct": 0.0
+    }
   },
   {
     "collection": "wear",
@@ -1438,7 +1478,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/11_lint_trapped_along_a_seam.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/11_lint_trapped_along_a_seam.wgsl",
+    "reference": {
+      "mae": 0.4863,
+      "pct": 0.27
+    }
   },
   {
     "collection": "wear",
@@ -1569,7 +1613,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/12_rust_spread.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/12_rust_spread.wgsl",
+    "reference": {
+      "mae": 0.2899,
+      "pct": 0.56
+    }
   },
   {
     "collection": "wear",
@@ -1700,7 +1748,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/13_lichen_growth.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/13_lichen_growth.wgsl",
+    "reference": {
+      "mae": 1.2395,
+      "pct": 1.144
+    }
   },
   {
     "collection": "wear",
@@ -1831,7 +1883,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/14_melting.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/14_melting.wgsl",
+    "reference": {
+      "mae": 2.0398,
+      "pct": 5.931
+    }
   },
   {
     "collection": "wear",
@@ -1962,7 +2018,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/15_charring_front.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/15_charring_front.wgsl",
+    "reference": {
+      "mae": 0.359,
+      "pct": 0.363
+    }
   },
   {
     "collection": "wear",
@@ -2093,6 +2153,10 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/16_water_staining.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/wear/wgsl/16_water_staining.wgsl",
+    "reference": {
+      "mae": 0.6224,
+      "pct": 0.009
+    }
   }
 ]

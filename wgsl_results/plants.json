@@ -128,7 +128,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/01_bark_lenticels.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/01_bark_lenticels.wgsl",
+    "reference": {
+      "mae": 0.7231,
+      "pct": 1.504
+    }
   },
   {
     "collection": "plants",
@@ -259,7 +263,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/02_overlapping_bud_scales.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/02_overlapping_bud_scales.wgsl",
+    "reference": {
+      "mae": 0.0592,
+      "pct": 0.004
+    }
   },
   {
     "collection": "plants",
@@ -390,7 +398,12 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/03_pine_cone_opening_with_scale_angle.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/03_pine_cone_opening_with_scale_angle.wgsl",
+    "reference": {
+      "mae": 0.1004,
+      "pct": 0.018,
+      "note": "measured against a fresh 4090 hero; the Pi hero was 74.4% black (V3D miscompile)"
+    }
   },
   {
     "collection": "plants",
@@ -521,7 +534,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/04_tendril_coiling_around_a_support.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/04_tendril_coiling_around_a_support.wgsl",
+    "reference": {
+      "mae": 0.0558,
+      "pct": 0.001
+    }
   },
   {
     "collection": "plants",
@@ -652,7 +669,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/05_buttress_root_flare.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/05_buttress_root_flare.wgsl",
+    "reference": {
+      "mae": 0.0544,
+      "pct": 0.048
+    }
   },
   {
     "collection": "plants",
@@ -783,7 +804,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/06_hanging_aerial_roots.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/06_hanging_aerial_roots.wgsl",
+    "reference": {
+      "mae": 0.3612,
+      "pct": 0.731
+    }
   },
   {
     "collection": "plants",
@@ -914,7 +939,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/07_recurved_stem_prickles.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/07_recurved_stem_prickles.wgsl",
+    "reference": {
+      "mae": 0.0406,
+      "pct": 0.006
+    }
   },
   {
     "collection": "plants",
@@ -1045,7 +1074,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/08_winged_samara_seed.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/08_winged_samara_seed.wgsl",
+    "reference": {
+      "mae": 0.0329,
+      "pct": 0.002
+    }
   },
   {
     "collection": "plants",
@@ -1176,7 +1209,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/09_packed_pomegranate_arils.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/09_packed_pomegranate_arils.wgsl",
+    "reference": {
+      "mae": 0.0318,
+      "pct": 0.016
+    }
   },
   {
     "collection": "plants",
@@ -1307,7 +1344,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/10_seed_pod_splitting_along_a_seam.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/10_seed_pod_splitting_along_a_seam.wgsl",
+    "reference": {
+      "mae": 0.0354,
+      "pct": 0.001
+    }
   },
   {
     "collection": "plants",
@@ -1438,7 +1479,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/11_sunflower_seed_head_packing.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/11_sunflower_seed_head_packing.wgsl",
+    "reference": {
+      "mae": 0.0482,
+      "pct": 0.021
+    }
   },
   {
     "collection": "plants",
@@ -1569,7 +1614,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/12_birch_bark.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/12_birch_bark.wgsl",
+    "reference": {
+      "mae": 0.1421,
+      "pct": 0.323
+    }
   },
   {
     "collection": "plants",
@@ -1700,7 +1749,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/13_pine_bark_plates.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/13_pine_bark_plates.wgsl",
+    "reference": {
+      "mae": 1.5634,
+      "pct": 4.24
+    }
   },
   {
     "collection": "plants",
@@ -1831,7 +1884,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/14_rose_petals.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/14_rose_petals.wgsl",
+    "reference": {
+      "mae": 0.0248,
+      "pct": 0.0
+    }
   },
   {
     "collection": "plants",
@@ -1962,6 +2019,10 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/15_strawberry.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/plants/wgsl/15_strawberry.wgsl",
+    "reference": {
+      "mae": 0.2821,
+      "pct": 0.655
+    }
   }
 ]

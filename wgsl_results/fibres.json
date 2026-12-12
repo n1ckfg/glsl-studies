@@ -1,0 +1,1374 @@
+[
+  {
+    "collection": "fibres",
+    "glsl": "/home/pi/GitHub/glsl-studies/fibres/lib/01_milkweed_seed.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/01_milkweed_seed.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fibres_qa/01_milkweed_seed_hero.png",
+        "render_ms": 15362.17,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.975904,
+          "mean_luma": 0.172515,
+          "min_luma": 0.024363,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_milkweed_seed"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/01_milkweed_seed.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fibres_qa/01_milkweed_seed_macro.png",
+        "render_ms": 14935.51,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.975904,
+          "mean_luma": 0.311347,
+          "min_luma": 0.117128,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_milkweed_seed"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/01_milkweed_seed.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fibres_qa/01_milkweed_seed_grazing.png",
+        "render_ms": 14560.33,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.887061,
+          "mean_luma": 0.152721,
+          "min_luma": 0.012315,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_milkweed_seed"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/01_milkweed_seed.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fibres_qa/01_milkweed_seed_backlit.png",
+        "render_ms": 14559.17,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.980943,
+          "mean_luma": 0.174979,
+          "min_luma": 0.015403,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_milkweed_seed"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/01_milkweed_seed.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fibres_qa/01_milkweed_seed_grayscale.png",
+        "render_ms": 14606.26,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.976471,
+          "mean_luma": 0.172825,
+          "min_luma": 0.027451,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_milkweed_seed"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/01_milkweed_seed.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fibres_qa/01_milkweed_seed_anim.png",
+        "render_ms": 14560.99,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.975904,
+          "mean_luma": 0.172515,
+          "min_luma": 0.024363,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_milkweed_seed"
+      }
+    ],
+    "reference": {
+      "mae": null,
+      "pct": null,
+      "status": "parity_pending",
+      "note": "port bakes camera/light/seed values the 32-byte uniform block cannot carry; oracle not yet pinned to them (method proven on fibres/03,04,10 -> MAE 0.067-0.083). Unmeasured, not failing."
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "slow": true,
+    "status": "pass",
+    "stem": "01_milkweed_seed",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 90566.13,
+      "total": 90774.88,
+      "validate": 136.29
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/fibres/wgsl/01_milkweed_seed.wgsl"
+  },
+  {
+    "collection": "fibres",
+    "glsl": "/home/pi/GitHub/glsl-studies/fibres/lib/02_spider_web_dew.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/02_spider_web_dew.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fibres_qa/02_spider_web_dew_hero.png",
+        "render_ms": 1283.68,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.001,
+          "max_luma": 1.0,
+          "mean_luma": 0.234011,
+          "min_luma": 0.11071,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_spider_web_dew"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/02_spider_web_dew.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fibres_qa/02_spider_web_dew_macro.png",
+        "render_ms": 1285.71,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0019,
+          "max_luma": 1.0,
+          "mean_luma": 0.251132,
+          "min_luma": 0.113247,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_spider_web_dew"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/02_spider_web_dew.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fibres_qa/02_spider_web_dew_grazing.png",
+        "render_ms": 1274.94,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0019,
+          "max_luma": 0.999717,
+          "mean_luma": 0.212404,
+          "min_luma": 0.113247,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_spider_web_dew"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/02_spider_web_dew.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fibres_qa/02_spider_web_dew_backlit.png",
+        "render_ms": 1284.11,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0029,
+          "max_luma": 1.0,
+          "mean_luma": 0.245457,
+          "min_luma": 0.113247,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_spider_web_dew"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/02_spider_web_dew.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fibres_qa/02_spider_web_dew_grayscale.png",
+        "render_ms": 1261.12,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0002,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.22963,
+          "min_luma": 0.109804,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_spider_web_dew"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/02_spider_web_dew.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fibres_qa/02_spider_web_dew_anim.png",
+        "render_ms": 1319.07,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.001,
+          "max_luma": 1.0,
+          "mean_luma": 0.234011,
+          "min_luma": 0.11071,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_spider_web_dew"
+      }
+    ],
+    "reference": {
+      "mae": null,
+      "pct": null,
+      "status": "parity_pending",
+      "note": "port bakes camera/light/seed values the 32-byte uniform block cannot carry; oracle not yet pinned to them (method proven on fibres/03,04,10 -> MAE 0.067-0.083). Unmeasured, not failing."
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "02_spider_web_dew",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 8233.63,
+      "total": 8310.89,
+      "validate": 8.11
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/fibres/wgsl/02_spider_web_dew.wgsl"
+  },
+  {
+    "collection": "fibres",
+    "glsl": "/home/pi/GitHub/glsl-studies/fibres/lib/03_silk_membrane.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/03_silk_membrane.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fibres_qa/03_silk_membrane_hero.png",
+        "render_ms": 6929.19,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.869955,
+          "mean_luma": 0.311811,
+          "min_luma": 0.0947,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_silk_membrane"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/03_silk_membrane.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fibres_qa/03_silk_membrane_macro.png",
+        "render_ms": 7167.43,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.843322,
+          "mean_luma": 0.768347,
+          "min_luma": 0.661363,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_silk_membrane"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/03_silk_membrane.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fibres_qa/03_silk_membrane_grazing.png",
+        "render_ms": 6841.06,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.825134,
+          "mean_luma": 0.212602,
+          "min_luma": 0.0947,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_silk_membrane"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/03_silk_membrane.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fibres_qa/03_silk_membrane_backlit.png",
+        "render_ms": 6809.44,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.83767,
+          "mean_luma": 0.285287,
+          "min_luma": 0.0947,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_silk_membrane"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/03_silk_membrane.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fibres_qa/03_silk_membrane_grayscale.png",
+        "render_ms": 6821.76,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.870588,
+          "mean_luma": 0.312607,
+          "min_luma": 0.094118,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_silk_membrane"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/03_silk_membrane.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fibres_qa/03_silk_membrane_anim.png",
+        "render_ms": 6889.86,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.869955,
+          "mean_luma": 0.311811,
+          "min_luma": 0.0947,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_silk_membrane"
+      }
+    ],
+    "reference": {
+      "mae": 0.0732,
+      "pct": 0.091,
+      "note": "oracle pinned to the port's baked camera/light/exposure/seed constants (--set, from the WGSL literals)"
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "03_silk_membrane",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 41982.98,
+      "total": 42058.11,
+      "validate": 7.51
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/fibres/wgsl/03_silk_membrane.wgsl"
+  },
+  {
+    "collection": "fibres",
+    "glsl": "/home/pi/GitHub/glsl-studies/fibres/lib/04_torn_paper_edge.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/04_torn_paper_edge.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fibres_qa/04_torn_paper_edge_hero.png",
+        "render_ms": 13629.54,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.973367,
+          "mean_luma": 0.513058,
+          "min_luma": 0.121867,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_torn_paper_edge"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/04_torn_paper_edge.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fibres_qa/04_torn_paper_edge_macro.png",
+        "render_ms": 15031.91,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.973367,
+          "mean_luma": 0.611293,
+          "min_luma": 0.144846,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_torn_paper_edge"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/04_torn_paper_edge.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fibres_qa/04_torn_paper_edge_grazing.png",
+        "render_ms": 13670.68,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.934419,
+          "mean_luma": 0.454479,
+          "min_luma": 0.121867,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_torn_paper_edge"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/04_torn_paper_edge.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fibres_qa/04_torn_paper_edge_backlit.png",
+        "render_ms": 13243.58,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.987386,
+          "mean_luma": 0.254018,
+          "min_luma": 0.121867,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_torn_paper_edge"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/04_torn_paper_edge.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fibres_qa/04_torn_paper_edge_grayscale.png",
+        "render_ms": 13491.84,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.972549,
+          "mean_luma": 0.513607,
+          "min_luma": 0.121569,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_torn_paper_edge"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/04_torn_paper_edge.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fibres_qa/04_torn_paper_edge_anim.png",
+        "render_ms": 13634.21,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.973367,
+          "mean_luma": 0.513058,
+          "min_luma": 0.121867,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_torn_paper_edge"
+      }
+    ],
+    "reference": {
+      "mae": 0.0826,
+      "pct": 0.127,
+      "note": "oracle pinned to the port's baked camera/light/exposure/seed constants (--set, from the WGSL literals)"
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "slow": true,
+    "status": "pass",
+    "stem": "04_torn_paper_edge",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 83255.0,
+      "total": 83333.67,
+      "validate": 8.74
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/fibres/wgsl/04_torn_paper_edge.wgsl"
+  },
+  {
+    "collection": "fibres",
+    "glsl": "/home/pi/GitHub/glsl-studies/fibres/lib/05_glass_fibre_bundle.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/05_glass_fibre_bundle.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fibres_qa/05_glass_fibre_bundle_hero.png",
+        "render_ms": 17297.48,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0152,
+          "max_luma": 0.999166,
+          "mean_luma": 0.180921,
+          "min_luma": 0.061376,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_glass_fibre_bundle"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/05_glass_fibre_bundle.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fibres_qa/05_glass_fibre_bundle_macro.png",
+        "render_ms": 17455.29,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.9188,
+          "mean_luma": 0.349551,
+          "min_luma": 0.101174,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_glass_fibre_bundle"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/05_glass_fibre_bundle.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fibres_qa/05_glass_fibre_bundle_grazing.png",
+        "render_ms": 17285.87,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0152,
+          "max_luma": 0.999166,
+          "mean_luma": 0.132623,
+          "min_luma": 0.061376,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_glass_fibre_bundle"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/05_glass_fibre_bundle.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fibres_qa/05_glass_fibre_bundle_backlit.png",
+        "render_ms": 17290.04,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0152,
+          "max_luma": 0.999166,
+          "mean_luma": 0.18725,
+          "min_luma": 0.061376,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_glass_fibre_bundle"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/05_glass_fibre_bundle.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fibres_qa/05_glass_fibre_bundle_grayscale.png",
+        "render_ms": 17274.81,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0023,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.180048,
+          "min_luma": 0.062745,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_glass_fibre_bundle"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/05_glass_fibre_bundle.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fibres_qa/05_glass_fibre_bundle_anim.png",
+        "render_ms": 17292.87,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0152,
+          "max_luma": 0.999166,
+          "mean_luma": 0.180921,
+          "min_luma": 0.061376,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_glass_fibre_bundle"
+      }
+    ],
+    "reference": {
+      "mae": null,
+      "pct": null,
+      "status": "parity_pending",
+      "note": "port bakes camera/light/seed values the 32-byte uniform block cannot carry; oracle not yet pinned to them (method proven on fibres/03,04,10 -> MAE 0.067-0.083). Unmeasured, not failing."
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "slow": true,
+    "status": "pass",
+    "stem": "05_glass_fibre_bundle",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 104417.44,
+      "total": 104499.49,
+      "validate": 8.77
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/fibres/wgsl/05_glass_fibre_bundle.wgsl"
+  },
+  {
+    "collection": "fibres",
+    "glsl": "/home/pi/GitHub/glsl-studies/fibres/lib/06_copper_wire_wool.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/06_copper_wire_wool.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fibres_qa/06_copper_wire_wool_hero.png",
+        "render_ms": 8394.8,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.971648,
+          "mean_luma": 0.261453,
+          "min_luma": 0.012315,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_copper_wire_wool"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/06_copper_wire_wool.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fibres_qa/06_copper_wire_wool_macro.png",
+        "render_ms": 9278.85,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.978657,
+          "mean_luma": 0.377377,
+          "min_luma": 0.012315,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_copper_wire_wool"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/06_copper_wire_wool.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fibres_qa/06_copper_wire_wool_grazing.png",
+        "render_ms": 8358.98,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.970515,
+          "mean_luma": 0.215377,
+          "min_luma": 0.017071,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_copper_wire_wool"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/06_copper_wire_wool.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fibres_qa/06_copper_wire_wool_backlit.png",
+        "render_ms": 8341.98,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0002,
+          "max_luma": 0.989604,
+          "mean_luma": 0.185073,
+          "min_luma": 0.020158,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_copper_wire_wool"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/06_copper_wire_wool.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fibres_qa/06_copper_wire_wool_grayscale.png",
+        "render_ms": 8349.62,
+        "stats": {
+          "black_pct": 0.0008,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.972549,
+          "mean_luma": 0.265619,
+          "min_luma": 0.011765,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_copper_wire_wool"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/06_copper_wire_wool.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fibres_qa/06_copper_wire_wool_anim.png",
+        "render_ms": 8335.09,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.971648,
+          "mean_luma": 0.261453,
+          "min_luma": 0.012315,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_copper_wire_wool"
+      }
+    ],
+    "reference": {
+      "mae": null,
+      "pct": null,
+      "status": "parity_pending",
+      "note": "port bakes camera/light/seed values the 32-byte uniform block cannot carry; oracle not yet pinned to them (method proven on fibres/03,04,10 -> MAE 0.067-0.083). Unmeasured, not failing."
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "06_copper_wire_wool",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 51592.25,
+      "total": 51670.5,
+      "validate": 9.45
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/fibres/wgsl/06_copper_wire_wool.wgsl"
+  },
+  {
+    "collection": "fibres",
+    "glsl": "/home/pi/GitHub/glsl-studies/fibres/lib/07_carbon_fibre_tow.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/07_carbon_fibre_tow.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fibres_qa/07_carbon_fibre_tow_hero.png",
+        "render_ms": 5109.53,
+        "stats": {
+          "black_pct": 0.0002,
+          "clip_pct": 0.0,
+          "max_luma": 0.91738,
+          "mean_luma": 0.201739,
+          "min_luma": 0.0,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_carbon_fibre_tow"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/07_carbon_fibre_tow.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fibres_qa/07_carbon_fibre_tow_macro.png",
+        "render_ms": 7095.43,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.91738,
+          "mean_luma": 0.227922,
+          "min_luma": 0.054918,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_carbon_fibre_tow"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/07_carbon_fibre_tow.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fibres_qa/07_carbon_fibre_tow_grazing.png",
+        "render_ms": 5193.81,
+        "stats": {
+          "black_pct": 0.004,
+          "clip_pct": 0.0,
+          "max_luma": 0.601919,
+          "mean_luma": 0.18378,
+          "min_luma": 0.0,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_carbon_fibre_tow"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/07_carbon_fibre_tow.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fibres_qa/07_carbon_fibre_tow_backlit.png",
+        "render_ms": 5128.33,
+        "stats": {
+          "black_pct": 0.0025,
+          "clip_pct": 0.0,
+          "max_luma": 0.943997,
+          "mean_luma": 0.188951,
+          "min_luma": 0.007009,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_carbon_fibre_tow"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/07_carbon_fibre_tow.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fibres_qa/07_carbon_fibre_tow_grayscale.png",
+        "render_ms": 5131.63,
+        "stats": {
+          "black_pct": 0.001,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.917647,
+          "mean_luma": 0.201558,
+          "min_luma": 0.0,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_carbon_fibre_tow"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/07_carbon_fibre_tow.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fibres_qa/07_carbon_fibre_tow_anim.png",
+        "render_ms": 5140.54,
+        "stats": {
+          "black_pct": 0.0002,
+          "clip_pct": 0.0,
+          "max_luma": 0.91738,
+          "mean_luma": 0.201739,
+          "min_luma": 0.0,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_carbon_fibre_tow"
+      }
+    ],
+    "reference": {
+      "mae": null,
+      "pct": null,
+      "status": "parity_pending",
+      "note": "port bakes camera/light/seed values the 32-byte uniform block cannot carry; oracle not yet pinned to them (method proven on fibres/03,04,10 -> MAE 0.067-0.083). Unmeasured, not failing."
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "07_carbon_fibre_tow",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 33336.09,
+      "total": 33416.75,
+      "validate": 9.35
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/fibres/wgsl/07_carbon_fibre_tow.wgsl"
+  },
+  {
+    "collection": "fibres",
+    "glsl": "/home/pi/GitHub/glsl-studies/fibres/lib/08_dry_grass_awns.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/08_dry_grass_awns.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fibres_qa/08_dry_grass_awns_hero.png",
+        "render_ms": 5817.84,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.988503,
+          "mean_luma": 0.175457,
+          "min_luma": 0.087675,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_dry_grass_awns"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/08_dry_grass_awns.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fibres_qa/08_dry_grass_awns_macro.png",
+        "render_ms": 7453.61,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.988503,
+          "mean_luma": 0.303061,
+          "min_luma": 0.120164,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_dry_grass_awns"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/08_dry_grass_awns.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fibres_qa/08_dry_grass_awns_grazing.png",
+        "render_ms": 5822.03,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.920609,
+          "mean_luma": 0.164382,
+          "min_luma": 0.087675,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_dry_grass_awns"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/08_dry_grass_awns.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fibres_qa/08_dry_grass_awns_backlit.png",
+        "render_ms": 5737.24,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0002,
+          "max_luma": 0.996063,
+          "mean_luma": 0.17696,
+          "min_luma": 0.087675,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_dry_grass_awns"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/08_dry_grass_awns.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fibres_qa/08_dry_grass_awns_grayscale.png",
+        "render_ms": 5812.75,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.988235,
+          "mean_luma": 0.17632,
+          "min_luma": 0.090196,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_dry_grass_awns"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/08_dry_grass_awns.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fibres_qa/08_dry_grass_awns_anim.png",
+        "render_ms": 5762.59,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.988503,
+          "mean_luma": 0.175457,
+          "min_luma": 0.087675,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_dry_grass_awns"
+      }
+    ],
+    "reference": {
+      "mae": null,
+      "pct": null,
+      "status": "parity_pending",
+      "note": "port bakes camera/light/seed values the 32-byte uniform block cannot carry; oracle not yet pinned to them (method proven on fibres/03,04,10 -> MAE 0.067-0.083). Unmeasured, not failing."
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_dry_grass_awns",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 36957.64,
+      "total": 37052.2,
+      "validate": 11.7
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/fibres/wgsl/08_dry_grass_awns.wgsl"
+  },
+  {
+    "collection": "fibres",
+    "glsl": "/home/pi/GitHub/glsl-studies/fibres/lib/09_hemp_rope_end.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/09_hemp_rope_end.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fibres_qa/09_hemp_rope_end_hero.png",
+        "render_ms": 11662.99,
+        "stats": {
+          "black_pct": 0.0329,
+          "clip_pct": 0.0,
+          "max_luma": 0.976707,
+          "mean_luma": 0.235665,
+          "min_luma": 0.0,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_hemp_rope_end"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/09_hemp_rope_end.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fibres_qa/09_hemp_rope_end_macro.png",
+        "render_ms": 17201.26,
+        "stats": {
+          "black_pct": 0.0104,
+          "clip_pct": 0.0,
+          "max_luma": 0.968297,
+          "mean_luma": 0.359387,
+          "min_luma": 0.0,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_hemp_rope_end"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/09_hemp_rope_end.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fibres_qa/09_hemp_rope_end_grazing.png",
+        "render_ms": 11957.49,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.933538,
+          "mean_luma": 0.198313,
+          "min_luma": 0.015403,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_hemp_rope_end"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/09_hemp_rope_end.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fibres_qa/09_hemp_rope_end_backlit.png",
+        "render_ms": 11033.66,
+        "stats": {
+          "black_pct": 0.1087,
+          "clip_pct": 0.0,
+          "max_luma": 0.984282,
+          "mean_luma": 0.16241,
+          "min_luma": 0.0,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_hemp_rope_end"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/09_hemp_rope_end.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fibres_qa/09_hemp_rope_end_grayscale.png",
+        "render_ms": 11565.39,
+        "stats": {
+          "black_pct": 0.0392,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.976471,
+          "mean_luma": 0.236159,
+          "min_luma": 0.0,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_hemp_rope_end"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/09_hemp_rope_end.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fibres_qa/09_hemp_rope_end_anim.png",
+        "render_ms": 11665.72,
+        "stats": {
+          "black_pct": 0.0329,
+          "clip_pct": 0.0,
+          "max_luma": 0.976707,
+          "mean_luma": 0.235665,
+          "min_luma": 0.0,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_hemp_rope_end"
+      }
+    ],
+    "reference": {
+      "mae": null,
+      "pct": null,
+      "status": "parity_pending",
+      "note": "port bakes camera/light/seed values the 32-byte uniform block cannot carry; oracle not yet pinned to them (method proven on fibres/03,04,10 -> MAE 0.067-0.083). Unmeasured, not failing."
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "slow": true,
+    "status": "pass",
+    "stem": "09_hemp_rope_end",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 75638.61,
+      "total": 75726.29,
+      "validate": 10.31
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/fibres/wgsl/09_hemp_rope_end.wgsl"
+  },
+  {
+    "collection": "fibres",
+    "glsl": "/home/pi/GitHub/glsl-studies/fibres/lib/10_hyphal_mat.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/10_hyphal_mat.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fibres_qa/10_hyphal_mat_hero.png",
+        "render_ms": 14196.04,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.945365,
+          "mean_luma": 0.323618,
+          "min_luma": 0.164638,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_hyphal_mat"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/10_hyphal_mat.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fibres_qa/10_hyphal_mat_macro.png",
+        "render_ms": 32185.51,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.949287,
+          "mean_luma": 0.463708,
+          "min_luma": 0.181158,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_hyphal_mat"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/10_hyphal_mat.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fibres_qa/10_hyphal_mat_grazing.png",
+        "render_ms": 13713.41,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.952642,
+          "mean_luma": 0.162405,
+          "min_luma": 0.054068,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_hyphal_mat"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/10_hyphal_mat.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fibres_qa/10_hyphal_mat_backlit.png",
+        "render_ms": 13863.58,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.817842,
+          "mean_luma": 0.654857,
+          "min_luma": 0.376001,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_hyphal_mat"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/10_hyphal_mat.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fibres_qa/10_hyphal_mat_grayscale.png",
+        "render_ms": 14072.78,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.945098,
+          "mean_luma": 0.32358,
+          "min_luma": 0.164706,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_hyphal_mat"
+      },
+      {
+        "collection": "fibres",
+        "file": "/home/pi/GitHub/glsl-studies/fibres/wgsl/10_hyphal_mat.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fibres_qa/10_hyphal_mat_anim.png",
+        "render_ms": 14215.32,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.945365,
+          "mean_luma": 0.323618,
+          "min_luma": 0.164638,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_hyphal_mat"
+      }
+    ],
+    "reference": {
+      "mae": 0.0665,
+      "pct": 0.068,
+      "note": "oracle pinned to the port's baked camera/light/exposure/seed constants (--set, from the WGSL literals)"
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "slow": true,
+    "status": "pass",
+    "stem": "10_hyphal_mat",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 102792.44,
+      "total": 102868.66,
+      "validate": 7.88
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/fibres/wgsl/10_hyphal_mat.wgsl"
+  }
+]

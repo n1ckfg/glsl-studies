@@ -128,7 +128,13 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/01_human_iris_fibres_responding_to_pupil_dilation.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/01_human_iris_fibres_responding_to_pupil_dilation.wgsl",
+    "reference": {
+      "mae": null,
+      "pct": null,
+      "status": "parity_pending",
+      "note": "port bakes camera/light/seed values the 32-byte uniform block cannot carry; oracle not yet pinned to them (method proven on fibres/03,04,10 -> MAE 0.067-0.083). Unmeasured, not failing."
+    }
   },
   {
     "collection": "animal",
@@ -259,7 +265,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/02_compound_eye_facets.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/02_compound_eye_facets.wgsl",
+    "reference": {
+      "mae": 0.0266,
+      "pct": 0.019
+    }
   },
   {
     "collection": "animal",
@@ -390,7 +400,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/03_gecko_toe_pad_lamellae.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/03_gecko_toe_pad_lamellae.wgsl",
+    "reference": {
+      "mae": 0.0379,
+      "pct": 0.024
+    }
   },
   {
     "collection": "animal",
@@ -522,7 +536,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/04_ridged_butterfly_wing_scales.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/04_ridged_butterfly_wing_scales.wgsl",
+    "reference": {
+      "mae": 0.1004,
+      "pct": 0.042
+    }
   },
   {
     "collection": "animal",
@@ -653,7 +671,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/05_radial_limpet_shell_ribs.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/05_radial_limpet_shell_ribs.wgsl",
+    "reference": {
+      "mae": 0.0231,
+      "pct": 0.006
+    }
   },
   {
     "collection": "animal",
@@ -784,7 +806,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/06_chambered_nautilus_spiral.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/06_chambered_nautilus_spiral.wgsl",
+    "reference": {
+      "mae": 0.0179,
+      "pct": 0.001
+    }
   },
   {
     "collection": "animal",
@@ -915,7 +941,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/07_hinged_bivalve_shell_with_growth_lines.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/07_hinged_bivalve_shell_with_growth_lines.wgsl",
+    "reference": {
+      "mae": 0.0291,
+      "pct": 0.005
+    }
   },
   {
     "collection": "animal",
@@ -1046,7 +1076,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/08_sea_urchin_spine_sockets.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/08_sea_urchin_spine_sockets.wgsl",
+    "reference": {
+      "mae": 0.063,
+      "pct": 0.02
+    }
   },
   {
     "collection": "animal",
@@ -1178,7 +1212,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/09_beetle_wing_cases_opening_along_a_seam.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/09_beetle_wing_cases_opening_along_a_seam.wgsl",
+    "reference": {
+      "mae": 0.0268,
+      "pct": 0.011
+    }
   },
   {
     "collection": "animal",
@@ -1310,7 +1348,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/10_suction_cup_with_a_deformable_sealing_rim.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/10_suction_cup_with_a_deformable_sealing_rim.wgsl",
+    "reference": {
+      "mae": 0.0509,
+      "pct": 0.021
+    }
   },
   {
     "collection": "animal",
@@ -1442,7 +1484,13 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/11_jointed_insect_antenna.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/11_jointed_insect_antenna.wgsl",
+    "reference": {
+      "mae": 8.0908,
+      "pct": 10.413,
+      "status": "parity_gap",
+      "note": "study uses only the five harness uniforms, so this is a real difference between port and GLSL original"
+    }
   },
   {
     "collection": "animal",
@@ -1574,7 +1622,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/12_snake_scales.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/12_snake_scales.wgsl",
+    "reference": {
+      "mae": 0.0455,
+      "pct": 0.011
+    }
   },
   {
     "collection": "animal",
@@ -1705,6 +1757,10 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/13_fish_scales.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/animal/wgsl/13_fish_scales.wgsl",
+    "reference": {
+      "mae": 0.143,
+      "pct": 0.0
+    }
   }
 ]

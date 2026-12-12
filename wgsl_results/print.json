@@ -128,7 +128,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/print/wgsl/01_folded_paper_crease_with_sheet_thickness.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/print/wgsl/01_folded_paper_crease_with_sheet_thickness.wgsl",
+    "reference": {
+      "mae": 0.0863,
+      "pct": 0.003
+    }
   },
   {
     "collection": "print",
@@ -259,7 +263,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/print/wgsl/02_corrugated_cardboard_cutaway.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/print/wgsl/02_corrugated_cardboard_cutaway.wgsl",
+    "reference": {
+      "mae": 0.1212,
+      "pct": 0.02
+    }
   },
   {
     "collection": "print",
@@ -390,7 +398,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/print/wgsl/03_translucent_watermark.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/print/wgsl/03_translucent_watermark.wgsl",
+    "reference": {
+      "mae": 0.0731,
+      "pct": 0.042
+    }
   },
   {
     "collection": "print",
@@ -521,7 +533,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/print/wgsl/04_letterpress_impression_with_ink_squeeze.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/print/wgsl/04_letterpress_impression_with_ink_squeeze.wgsl",
+    "reference": {
+      "mae": 3.0224,
+      "pct": 8.041
+    }
   },
   {
     "collection": "print",
@@ -652,7 +668,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/print/wgsl/05_offset_halftone_rosette.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/print/wgsl/05_offset_halftone_rosette.wgsl",
+    "reference": {
+      "mae": 1.6341,
+      "pct": 2.223
+    }
   },
   {
     "collection": "print",
@@ -783,7 +803,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/print/wgsl/06_misregistered_colour_separations.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/print/wgsl/06_misregistered_colour_separations.wgsl",
+    "reference": {
+      "mae": 0.7565,
+      "pct": 0.445
+    }
   },
   {
     "collection": "print",
@@ -914,7 +938,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/print/wgsl/07_watercolor_pigment_gathering_at_a_drying_edge.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/print/wgsl/07_watercolor_pigment_gathering_at_a_drying_edge.wgsl",
+    "reference": {
+      "mae": 2.6574,
+      "pct": 8.368
+    }
   },
   {
     "collection": "print",
@@ -1045,7 +1073,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/print/wgsl/08_watercolor_backrun_bloom.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/print/wgsl/08_watercolor_backrun_bloom.wgsl",
+    "reference": {
+      "mae": 0.9879,
+      "pct": 0.72
+    }
   },
   {
     "collection": "print",
@@ -1176,7 +1208,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/print/wgsl/09_graphite_catching_on_paper_tooth.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/print/wgsl/09_graphite_catching_on_paper_tooth.wgsl",
+    "reference": {
+      "mae": 2.3076,
+      "pct": 5.835
+    }
   },
   {
     "collection": "print",
@@ -1307,7 +1343,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/print/wgsl/10_dry_brush_bristle_skips.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/print/wgsl/10_dry_brush_bristle_skips.wgsl",
+    "reference": {
+      "mae": 2.8855,
+      "pct": 10.395
+    }
   },
   {
     "collection": "print",
@@ -1438,6 +1478,10 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/print/wgsl/11_combed_marbling_bands.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/print/wgsl/11_combed_marbling_bands.wgsl",
+    "reference": {
+      "mae": 0.4773,
+      "pct": 0.845
+    }
   }
 ]

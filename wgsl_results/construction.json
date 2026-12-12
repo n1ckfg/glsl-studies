@@ -128,7 +128,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/01_dovetail_joint.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/01_dovetail_joint.wgsl",
+    "reference": {
+      "mae": 0.0217,
+      "pct": 0.003
+    }
   },
   {
     "collection": "construction",
@@ -259,7 +263,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/02_mortise_and_tenon.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/02_mortise_and_tenon.wgsl",
+    "reference": {
+      "mae": 0.0209,
+      "pct": 0.0
+    }
   },
   {
     "collection": "construction",
@@ -390,7 +398,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/03_scarf_joint.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/03_scarf_joint.wgsl",
+    "reference": {
+      "mae": 0.0189,
+      "pct": 0.0
+    }
   },
   {
     "collection": "construction",
@@ -521,7 +533,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/04_tongue_and_groove_boards.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/04_tongue_and_groove_boards.wgsl",
+    "reference": {
+      "mae": 0.0205,
+      "pct": 0.0
+    }
   },
   {
     "collection": "construction",
@@ -652,7 +668,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/05_exposed_plywood_plies.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/05_exposed_plywood_plies.wgsl",
+    "reference": {
+      "mae": 0.0188,
+      "pct": 0.0
+    }
   },
   {
     "collection": "construction",
@@ -783,7 +803,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/06_lapped_corrugated_sheet.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/06_lapped_corrugated_sheet.wgsl",
+    "reference": {
+      "mae": 0.0188,
+      "pct": 0.002
+    }
   },
   {
     "collection": "construction",
@@ -914,7 +938,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/07_standing_seam_metal_fold.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/07_standing_seam_metal_fold.wgsl",
+    "reference": {
+      "mae": 0.0187,
+      "pct": 0.0
+    }
   },
   {
     "collection": "construction",
@@ -1045,7 +1073,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/08_flemish_brick_bond.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/08_flemish_brick_bond.wgsl",
+    "reference": {
+      "mae": 0.0218,
+      "pct": 0.013
+    }
   },
   {
     "collection": "construction",
@@ -1176,7 +1208,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/09_wedge_shaped_arch_stones.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/09_wedge_shaped_arch_stones.wgsl",
+    "reference": {
+      "mae": 0.0282,
+      "pct": 0.002
+    }
   },
   {
     "collection": "construction",
@@ -1307,7 +1343,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/10_overlapping_slate_shingles.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/10_overlapping_slate_shingles.wgsl",
+    "reference": {
+      "mae": 0.0262,
+      "pct": 0.0
+    }
   },
   {
     "collection": "construction",
@@ -1438,7 +1478,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/11_lead_strips_joining_stained_glass.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/11_lead_strips_joining_stained_glass.wgsl",
+    "reference": {
+      "mae": 0.0749,
+      "pct": 0.039
+    }
   },
   {
     "collection": "construction",
@@ -1569,7 +1613,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/12_dry_stone_wall.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/12_dry_stone_wall.wgsl",
+    "reference": {
+      "mae": 0.0183,
+      "pct": 0.0
+    }
   },
   {
     "collection": "construction",
@@ -1700,7 +1748,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/13_clay_roof_tiles.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/13_clay_roof_tiles.wgsl",
+    "reference": {
+      "mae": 0.0139,
+      "pct": 0.0
+    }
   },
   {
     "collection": "construction",
@@ -1831,7 +1883,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/14_cobblestones.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/14_cobblestones.wgsl",
+    "reference": {
+      "mae": 1.1871,
+      "pct": 2.277
+    }
   },
   {
     "collection": "construction",
@@ -1962,6 +2018,10 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/15_glass_curtain_wall.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/construction/wgsl/15_glass_curtain_wall.wgsl",
+    "reference": {
+      "mae": 0.0177,
+      "pct": 0.002
+    }
   }
 ]

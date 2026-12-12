@@ -1,0 +1,1352 @@
+[
+  {
+    "collection": "leaves",
+    "glsl": "/home/pi/GitHub/glsl-studies/leaves/lib/01_ginkgo.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/01_ginkgo.wgsl",
+        "mode": "hero",
+        "png": "/tmp/leaves_qa/01_ginkgo_hero.png",
+        "render_ms": 1317.87,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.869737,
+          "mean_luma": 0.360039,
+          "min_luma": 0.174569,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_ginkgo"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/01_ginkgo.wgsl",
+        "mode": "macro",
+        "png": "/tmp/leaves_qa/01_ginkgo_macro.png",
+        "render_ms": 553.72,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.832203,
+          "mean_luma": 0.411739,
+          "min_luma": 0.176195,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_ginkgo"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/01_ginkgo.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/leaves_qa/01_ginkgo_grazing.png",
+        "render_ms": 342.86,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.890174,
+          "mean_luma": 0.338233,
+          "min_luma": 0.147664,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_ginkgo"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/01_ginkgo.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/leaves_qa/01_ginkgo_backlit.png",
+        "render_ms": 380.2,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.902686,
+          "mean_luma": 0.305607,
+          "min_luma": 0.147664,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_ginkgo"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/01_ginkgo.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/leaves_qa/01_ginkgo_grayscale.png",
+        "render_ms": 321.56,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.862745,
+          "mean_luma": 0.353725,
+          "min_luma": 0.160784,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_ginkgo"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/01_ginkgo.wgsl",
+        "mode": "anim",
+        "png": "/tmp/leaves_qa/01_ginkgo_anim.png",
+        "render_ms": 347.33,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.869737,
+          "mean_luma": 0.360039,
+          "min_luma": 0.174569,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_ginkgo"
+      }
+    ],
+    "reference": {
+      "mae": 0.0172,
+      "pct": 0.002
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "01_ginkgo",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 5173.01,
+      "total": 5377.11,
+      "validate": 134.21
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/leaves/wgsl/01_ginkgo.wgsl"
+  },
+  {
+    "collection": "leaves",
+    "glsl": "/home/pi/GitHub/glsl-studies/leaves/lib/02_japanese_maple.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/02_japanese_maple.wgsl",
+        "mode": "hero",
+        "png": "/tmp/leaves_qa/02_japanese_maple_hero.png",
+        "render_ms": 1035.44,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.741009,
+          "mean_luma": 0.306418,
+          "min_luma": 0.076543,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_japanese_maple"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/02_japanese_maple.wgsl",
+        "mode": "macro",
+        "png": "/tmp/leaves_qa/02_japanese_maple_macro.png",
+        "render_ms": 3226.57,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.760386,
+          "mean_luma": 0.352904,
+          "min_luma": 0.063697,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_japanese_maple"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/02_japanese_maple.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/leaves_qa/02_japanese_maple_grazing.png",
+        "render_ms": 1023.46,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.743598,
+          "mean_luma": 0.286036,
+          "min_luma": 0.065365,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_japanese_maple"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/02_japanese_maple.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/leaves_qa/02_japanese_maple_backlit.png",
+        "render_ms": 819.47,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.842967,
+          "mean_luma": 0.313614,
+          "min_luma": 0.059225,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_japanese_maple"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/02_japanese_maple.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/leaves_qa/02_japanese_maple_grayscale.png",
+        "render_ms": 997.54,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.752941,
+          "mean_luma": 0.311058,
+          "min_luma": 0.086275,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_japanese_maple"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/02_japanese_maple.wgsl",
+        "mode": "anim",
+        "png": "/tmp/leaves_qa/02_japanese_maple_anim.png",
+        "render_ms": 1025.5,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.741009,
+          "mean_luma": 0.306418,
+          "min_luma": 0.076543,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_japanese_maple"
+      }
+    ],
+    "reference": {
+      "mae": 0.0181,
+      "pct": 0.003
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "02_japanese_maple",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 8657.98,
+      "total": 8731.05,
+      "validate": 7.71
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/leaves/wgsl/02_japanese_maple.wgsl"
+  },
+  {
+    "collection": "leaves",
+    "glsl": "/home/pi/GitHub/glsl-studies/leaves/lib/03_english_oak.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/03_english_oak.wgsl",
+        "mode": "hero",
+        "png": "/tmp/leaves_qa/03_english_oak_hero.png",
+        "render_ms": 1065.61,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.843686,
+          "mean_luma": 0.352197,
+          "min_luma": 0.112931,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_english_oak"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/03_english_oak.wgsl",
+        "mode": "macro",
+        "png": "/tmp/leaves_qa/03_english_oak_macro.png",
+        "render_ms": 3424.96,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.850413,
+          "mean_luma": 0.476235,
+          "min_luma": 0.134515,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_english_oak"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/03_english_oak.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/leaves_qa/03_english_oak_grazing.png",
+        "render_ms": 1092.18,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.85348,
+          "mean_luma": 0.326066,
+          "min_luma": 0.100595,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_english_oak"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/03_english_oak.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/leaves_qa/03_english_oak_backlit.png",
+        "render_ms": 814.64,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.814469,
+          "mean_luma": 0.357946,
+          "min_luma": 0.100595,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_english_oak"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/03_english_oak.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/leaves_qa/03_english_oak_grayscale.png",
+        "render_ms": 1003.9,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.839216,
+          "mean_luma": 0.345228,
+          "min_luma": 0.101961,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_english_oak"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/03_english_oak.wgsl",
+        "mode": "anim",
+        "png": "/tmp/leaves_qa/03_english_oak_anim.png",
+        "render_ms": 1045.64,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.843686,
+          "mean_luma": 0.352197,
+          "min_luma": 0.112931,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_english_oak"
+      }
+    ],
+    "reference": {
+      "mae": 0.0205,
+      "pct": 0.006
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "03_english_oak",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 8985.26,
+      "total": 9060.62,
+      "validate": 8.34
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/leaves/wgsl/03_english_oak.wgsl"
+  },
+  {
+    "collection": "leaves",
+    "glsl": "/home/pi/GitHub/glsl-studies/leaves/lib/04_monstera.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/04_monstera.wgsl",
+        "mode": "hero",
+        "png": "/tmp/leaves_qa/04_monstera_hero.png",
+        "render_ms": 1037.8,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.975904,
+          "mean_luma": 0.33035,
+          "min_luma": 0.095305,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_monstera"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/04_monstera.wgsl",
+        "mode": "macro",
+        "png": "/tmp/leaves_qa/04_monstera_macro.png",
+        "render_ms": 2874.62,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.976187,
+          "mean_luma": 0.382045,
+          "min_luma": 0.09811,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_monstera"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/04_monstera.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/leaves_qa/04_monstera_grazing.png",
+        "render_ms": 1023.87,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964973,
+          "mean_luma": 0.301178,
+          "min_luma": 0.096422,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_monstera"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/04_monstera.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/leaves_qa/04_monstera_backlit.png",
+        "render_ms": 800.32,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.98066,
+          "mean_luma": 0.338992,
+          "min_luma": 0.095305,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_monstera"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/04_monstera.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/leaves_qa/04_monstera_grayscale.png",
+        "render_ms": 1056.84,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.972549,
+          "mean_luma": 0.321334,
+          "min_luma": 0.090196,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_monstera"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/04_monstera.wgsl",
+        "mode": "anim",
+        "png": "/tmp/leaves_qa/04_monstera_anim.png",
+        "render_ms": 1032.93,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.975904,
+          "mean_luma": 0.33035,
+          "min_luma": 0.095305,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_monstera"
+      }
+    ],
+    "reference": {
+      "mae": 0.0201,
+      "pct": 0.008
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "04_monstera",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 8353.42,
+      "total": 8430.66,
+      "validate": 9.16
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/leaves/wgsl/04_monstera.wgsl"
+  },
+  {
+    "collection": "leaves",
+    "glsl": "/home/pi/GitHub/glsl-studies/leaves/lib/05_lotus.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/05_lotus.wgsl",
+        "mode": "hero",
+        "png": "/tmp/leaves_qa/05_lotus_hero.png",
+        "render_ms": 412.76,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.811977,
+          "mean_luma": 0.394095,
+          "min_luma": 0.130563,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_lotus"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/05_lotus.wgsl",
+        "mode": "macro",
+        "png": "/tmp/leaves_qa/05_lotus_macro.png",
+        "render_ms": 945.57,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.811977,
+          "mean_luma": 0.628283,
+          "min_luma": 0.130846,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_lotus"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/05_lotus.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/leaves_qa/05_lotus_grazing.png",
+        "render_ms": 410.56,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.751992,
+          "mean_luma": 0.366917,
+          "min_luma": 0.136456,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_lotus"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/05_lotus.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/leaves_qa/05_lotus_backlit.png",
+        "render_ms": 341.03,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.872551,
+          "mean_luma": 0.407868,
+          "min_luma": 0.130563,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_lotus"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/05_lotus.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/leaves_qa/05_lotus_grayscale.png",
+        "render_ms": 350.02,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.803922,
+          "mean_luma": 0.386147,
+          "min_luma": 0.12549,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_lotus"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/05_lotus.wgsl",
+        "mode": "anim",
+        "png": "/tmp/leaves_qa/05_lotus_anim.png",
+        "render_ms": 402.85,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.811977,
+          "mean_luma": 0.394095,
+          "min_luma": 0.130563,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_lotus"
+      }
+    ],
+    "reference": {
+      "mae": 0.0225,
+      "pct": 0.005
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "05_lotus",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3393.7,
+      "total": 3468.27,
+      "validate": 7.26
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/leaves/wgsl/05_lotus.wgsl"
+  },
+  {
+    "collection": "leaves",
+    "glsl": "/home/pi/GitHub/glsl-studies/leaves/lib/06_southern_magnolia.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/06_southern_magnolia.wgsl",
+        "mode": "hero",
+        "png": "/tmp/leaves_qa/06_southern_magnolia_hero.png",
+        "render_ms": 299.15,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.90335,
+          "mean_luma": 0.3024,
+          "min_luma": 0.119499,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_southern_magnolia"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/06_southern_magnolia.wgsl",
+        "mode": "macro",
+        "png": "/tmp/leaves_qa/06_southern_magnolia_macro.png",
+        "render_ms": 496.38,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.923524,
+          "mean_luma": 0.315562,
+          "min_luma": 0.120883,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_southern_magnolia"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/06_southern_magnolia.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/leaves_qa/06_southern_magnolia_grazing.png",
+        "render_ms": 217.11,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.906988,
+          "mean_luma": 0.289084,
+          "min_luma": 0.139559,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_southern_magnolia"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/06_southern_magnolia.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/leaves_qa/06_southern_magnolia_backlit.png",
+        "render_ms": 206.65,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.675787,
+          "mean_luma": 0.296052,
+          "min_luma": 0.103431,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_southern_magnolia"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/06_southern_magnolia.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/leaves_qa/06_southern_magnolia_grayscale.png",
+        "render_ms": 202.67,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.901961,
+          "mean_luma": 0.297996,
+          "min_luma": 0.121569,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_southern_magnolia"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/06_southern_magnolia.wgsl",
+        "mode": "anim",
+        "png": "/tmp/leaves_qa/06_southern_magnolia_anim.png",
+        "render_ms": 225.73,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.90335,
+          "mean_luma": 0.3024,
+          "min_luma": 0.119499,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_southern_magnolia"
+      }
+    ],
+    "reference": {
+      "mae": 0.0196,
+      "pct": 0.009
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "06_southern_magnolia",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2167.99,
+      "total": 2244.15,
+      "validate": 7.25
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/leaves/wgsl/06_southern_magnolia.wgsl"
+  },
+  {
+    "collection": "leaves",
+    "glsl": "/home/pi/GitHub/glsl-studies/leaves/lib/07_fern_frond.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/07_fern_frond.wgsl",
+        "mode": "hero",
+        "png": "/tmp/leaves_qa/07_fern_frond_hero.png",
+        "render_ms": 589.53,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.903355,
+          "mean_luma": 0.316971,
+          "min_luma": 0.091003,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_fern_frond"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/07_fern_frond.wgsl",
+        "mode": "macro",
+        "png": "/tmp/leaves_qa/07_fern_frond_macro.png",
+        "render_ms": 1911.51,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.903355,
+          "mean_luma": 0.387009,
+          "min_luma": 0.111264,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_fern_frond"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/07_fern_frond.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/leaves_qa/07_fern_frond_grazing.png",
+        "render_ms": 650.89,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.899984,
+          "mean_luma": 0.306247,
+          "min_luma": 0.098377,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_fern_frond"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/07_fern_frond.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/leaves_qa/07_fern_frond_backlit.png",
+        "render_ms": 518.51,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.939478,
+          "mean_luma": 0.32159,
+          "min_luma": 0.100899,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_fern_frond"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/07_fern_frond.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/leaves_qa/07_fern_frond_grayscale.png",
+        "render_ms": 567.86,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.898039,
+          "mean_luma": 0.309984,
+          "min_luma": 0.090196,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_fern_frond"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/07_fern_frond.wgsl",
+        "mode": "anim",
+        "png": "/tmp/leaves_qa/07_fern_frond_anim.png",
+        "render_ms": 581.27,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.903355,
+          "mean_luma": 0.316971,
+          "min_luma": 0.091003,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_fern_frond"
+      }
+    ],
+    "reference": {
+      "mae": 0.0285,
+      "pct": 0.016
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "07_fern_frond",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 5344.53,
+      "total": 5421.46,
+      "validate": 7.88
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/leaves/wgsl/07_fern_frond.wgsl"
+  },
+  {
+    "collection": "leaves",
+    "glsl": "/home/pi/GitHub/glsl-studies/leaves/lib/08_olive.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/08_olive.wgsl",
+        "mode": "hero",
+        "png": "/tmp/leaves_qa/08_olive_hero.png",
+        "render_ms": 170.28,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.882059,
+          "mean_luma": 0.320464,
+          "min_luma": 0.084616,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_olive"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/08_olive.wgsl",
+        "mode": "macro",
+        "png": "/tmp/leaves_qa/08_olive_macro.png",
+        "render_ms": 330.68,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.886264,
+          "mean_luma": 0.364265,
+          "min_luma": 0.081812,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_olive"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/08_olive.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/leaves_qa/08_olive_grazing.png",
+        "render_ms": 159.59,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.899696,
+          "mean_luma": 0.309347,
+          "min_luma": 0.124392,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_olive"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/08_olive.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/leaves_qa/08_olive_backlit.png",
+        "render_ms": 156.73,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.789008,
+          "mean_luma": 0.318752,
+          "min_luma": 0.084616,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_olive"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/08_olive.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/leaves_qa/08_olive_grayscale.png",
+        "render_ms": 143.94,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.878431,
+          "mean_luma": 0.317453,
+          "min_luma": 0.078431,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_olive"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/08_olive.wgsl",
+        "mode": "anim",
+        "png": "/tmp/leaves_qa/08_olive_anim.png",
+        "render_ms": 166.22,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.882059,
+          "mean_luma": 0.320464,
+          "min_luma": 0.084616,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_olive"
+      }
+    ],
+    "reference": {
+      "mae": 0.0154,
+      "pct": 0.003
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_olive",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1659.57,
+      "total": 1730.91,
+      "validate": 6.58
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/leaves/wgsl/08_olive.wgsl"
+  },
+  {
+    "collection": "leaves",
+    "glsl": "/home/pi/GitHub/glsl-studies/leaves/lib/09_pine_fascicle.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/09_pine_fascicle.wgsl",
+        "mode": "hero",
+        "png": "/tmp/leaves_qa/09_pine_fascicle_hero.png",
+        "render_ms": 597.96,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.905038,
+          "mean_luma": 0.303541,
+          "min_luma": 0.074478,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_pine_fascicle"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/09_pine_fascicle.wgsl",
+        "mode": "macro",
+        "png": "/tmp/leaves_qa/09_pine_fascicle_macro.png",
+        "render_ms": 1589.28,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.850711,
+          "mean_luma": 0.323885,
+          "min_luma": 0.249333,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_pine_fascicle"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/09_pine_fascicle.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/leaves_qa/09_pine_fascicle_grazing.png",
+        "render_ms": 590.79,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.89299,
+          "mean_luma": 0.300852,
+          "min_luma": 0.074478,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_pine_fascicle"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/09_pine_fascicle.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/leaves_qa/09_pine_fascicle_backlit.png",
+        "render_ms": 569.52,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.772525,
+          "mean_luma": 0.304394,
+          "min_luma": 0.074478,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_pine_fascicle"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/09_pine_fascicle.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/leaves_qa/09_pine_fascicle_grayscale.png",
+        "render_ms": 572.01,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.901961,
+          "mean_luma": 0.300135,
+          "min_luma": 0.07451,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_pine_fascicle"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/09_pine_fascicle.wgsl",
+        "mode": "anim",
+        "png": "/tmp/leaves_qa/09_pine_fascicle_anim.png",
+        "render_ms": 598.88,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.905038,
+          "mean_luma": 0.303541,
+          "min_luma": 0.074478,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_pine_fascicle"
+      }
+    ],
+    "reference": {
+      "mae": 0.0157,
+      "pct": 0.006
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "09_pine_fascicle",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 5062.63,
+      "total": 5134.13,
+      "validate": 7.16
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/leaves/wgsl/09_pine_fascicle.wgsl"
+  },
+  {
+    "collection": "leaves",
+    "glsl": "/home/pi/GitHub/glsl-studies/leaves/lib/10_grass_blade.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/10_grass_blade.wgsl",
+        "mode": "hero",
+        "png": "/tmp/leaves_qa/10_grass_blade_hero.png",
+        "render_ms": 228.0,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.799028,
+          "mean_luma": 0.326318,
+          "min_luma": 0.196119,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_grass_blade"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/10_grass_blade.wgsl",
+        "mode": "macro",
+        "png": "/tmp/leaves_qa/10_grass_blade_macro.png",
+        "render_ms": 349.94,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.778083,
+          "mean_luma": 0.383535,
+          "min_luma": 0.260552,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_grass_blade"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/10_grass_blade.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/leaves_qa/10_grass_blade_grazing.png",
+        "render_ms": 221.07,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.783087,
+          "mean_luma": 0.326516,
+          "min_luma": 0.196119,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_grass_blade"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/10_grass_blade.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/leaves_qa/10_grass_blade_backlit.png",
+        "render_ms": 210.01,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0006,
+          "max_luma": 1.0,
+          "mean_luma": 0.334118,
+          "min_luma": 0.196119,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_grass_blade"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/10_grass_blade.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/leaves_qa/10_grass_blade_grayscale.png",
+        "render_ms": 201.09,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.768627,
+          "mean_luma": 0.319663,
+          "min_luma": 0.192157,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_grass_blade"
+      },
+      {
+        "collection": "leaves",
+        "file": "/home/pi/GitHub/glsl-studies/leaves/wgsl/10_grass_blade.wgsl",
+        "mode": "anim",
+        "png": "/tmp/leaves_qa/10_grass_blade_anim.png",
+        "render_ms": 222.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.799028,
+          "mean_luma": 0.326318,
+          "min_luma": 0.196119,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_grass_blade"
+      }
+    ],
+    "reference": {
+      "mae": 0.024,
+      "pct": 0.017
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "10_grass_blade",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1966.36,
+      "total": 2041.67,
+      "validate": 7.23
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/leaves/wgsl/10_grass_blade.wgsl"
+  }
+]

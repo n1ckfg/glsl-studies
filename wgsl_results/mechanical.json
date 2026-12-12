@@ -128,7 +128,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/mechanical/wgsl/01_mating_screw_threads.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/mechanical/wgsl/01_mating_screw_threads.wgsl",
+    "reference": {
+      "mae": 0.0138,
+      "pct": 0.0
+    }
   },
   {
     "collection": "mechanical",
@@ -259,7 +263,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/mechanical/wgsl/02_involute_gear_pair.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/mechanical/wgsl/02_involute_gear_pair.wgsl",
+    "reference": {
+      "mae": 0.0583,
+      "pct": 0.091
+    }
   },
   {
     "collection": "mechanical",
@@ -390,23 +398,147 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/mechanical/wgsl/03_ratchet_and_pawl.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/mechanical/wgsl/03_ratchet_and_pawl.wgsl",
+    "reference": {
+      "mae": 0.0398,
+      "pct": 0.026
+    }
   },
   {
     "collection": "mechanical",
-    "glsl": "/home/pi/GitHub/glsl-studies/mechanical/lib/04_roller_chain_links.glsl",
+    "glsl": "/root/work/glsl-studies/mechanical/lib/04_roller_chain_links.glsl",
     "glsl_message": "",
     "glsl_ok": true,
-    "green": false,
-    "modes": [],
-    "status": "missing",
+    "green": true,
+    "modes": [
+      {
+        "collection": "mechanical",
+        "file": "/root/work/glsl-studies/mechanical/wgsl/04_roller_chain_links.wgsl",
+        "mode": "hero",
+        "png": "/tmp/mechanical_qa/04_roller_chain_links_hero.png",
+        "render_ms": 125.55,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.968344,
+          "mean_luma": 0.49811,
+          "min_luma": 0.053801,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_roller_chain_links"
+      },
+      {
+        "collection": "mechanical",
+        "file": "/root/work/glsl-studies/mechanical/wgsl/04_roller_chain_links.wgsl",
+        "mode": "macro",
+        "png": "/tmp/mechanical_qa/04_roller_chain_links_macro.png",
+        "render_ms": 110.55,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.968344,
+          "mean_luma": 0.49811,
+          "min_luma": 0.053801,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_roller_chain_links"
+      },
+      {
+        "collection": "mechanical",
+        "file": "/root/work/glsl-studies/mechanical/wgsl/04_roller_chain_links.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/mechanical_qa/04_roller_chain_links_grazing.png",
+        "render_ms": 112.54,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.968344,
+          "mean_luma": 0.49811,
+          "min_luma": 0.053801,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_roller_chain_links"
+      },
+      {
+        "collection": "mechanical",
+        "file": "/root/work/glsl-studies/mechanical/wgsl/04_roller_chain_links.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/mechanical_qa/04_roller_chain_links_backlit.png",
+        "render_ms": 114.1,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.968344,
+          "mean_luma": 0.49811,
+          "min_luma": 0.053801,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_roller_chain_links"
+      },
+      {
+        "collection": "mechanical",
+        "file": "/root/work/glsl-studies/mechanical/wgsl/04_roller_chain_links.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/mechanical_qa/04_roller_chain_links_grayscale.png",
+        "render_ms": 69.6,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.968627,
+          "mean_luma": 0.497814,
+          "min_luma": 0.054902,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_roller_chain_links"
+      },
+      {
+        "collection": "mechanical",
+        "file": "/root/work/glsl-studies/mechanical/wgsl/04_roller_chain_links.wgsl",
+        "mode": "anim",
+        "png": "/tmp/mechanical_qa/04_roller_chain_links_anim.png",
+        "render_ms": 111.58,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.968344,
+          "mean_luma": 0.49811,
+          "min_luma": 0.053801,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_roller_chain_links"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
     "stem": "04_roller_chain_links",
+    "subset_green": true,
     "timings_ms": {
-      "total": 63.2
+      "render": 1630.16,
+      "total": 1687.88,
+      "validate": 3.03
     },
     "validate_error": "",
-    "validate_ok": false,
-    "wgsl": null
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/mechanical/wgsl/04_roller_chain_links.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.0322,
+      "pct": 0.0
+    }
   },
   {
     "collection": "mechanical",
@@ -537,7 +669,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/mechanical/wgsl/05_toothed_timing_belt.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/mechanical/wgsl/05_toothed_timing_belt.wgsl",
+    "reference": {
+      "mae": 0.0165,
+      "pct": 0.002
+    }
   },
   {
     "collection": "mechanical",
@@ -668,7 +804,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/mechanical/wgsl/06_closed_end_compression_spring.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/mechanical/wgsl/06_closed_end_compression_spring.wgsl",
+    "reference": {
+      "mae": 0.0432,
+      "pct": 0.024
+    }
   },
   {
     "collection": "mechanical",
@@ -799,7 +939,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/mechanical/wgsl/07_caged_ball_bearing.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/mechanical/wgsl/07_caged_ball_bearing.wgsl",
+    "reference": {
+      "mae": 0.0606,
+      "pct": 0.096
+    }
   },
   {
     "collection": "mechanical",
@@ -930,7 +1074,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/mechanical/wgsl/08_universal_joint.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/mechanical/wgsl/08_universal_joint.wgsl",
+    "reference": {
+      "mae": 0.0173,
+      "pct": 0.0
+    }
   },
   {
     "collection": "mechanical",
@@ -1061,7 +1209,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/mechanical/wgsl/09_telescoping_tube_with_collar.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/mechanical/wgsl/09_telescoping_tube_with_collar.wgsl",
+    "reference": {
+      "mae": 0.0181,
+      "pct": 0.001
+    }
   },
   {
     "collection": "mechanical",
@@ -1192,7 +1344,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/mechanical/wgsl/10_cam_and_follower.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/mechanical/wgsl/10_cam_and_follower.wgsl",
+    "reference": {
+      "mae": 0.0195,
+      "pct": 0.004
+    }
   },
   {
     "collection": "mechanical",
@@ -1323,6 +1479,10 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/mechanical/wgsl/11_interleaved_hinge_knuckles.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/mechanical/wgsl/11_interleaved_hinge_knuckles.wgsl",
+    "reference": {
+      "mae": 0.0145,
+      "pct": 0.0
+    }
   }
 ]

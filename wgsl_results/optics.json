@@ -112,7 +112,7 @@
     ],
     "reference": {
       "mae": 0.3349,
-      "pct": 0.88
+      "pct": 0.877
     },
     "requested_modes": [
       "hero",
@@ -651,7 +651,7 @@
       }
     ],
     "reference": {
-      "mae": 0.0191,
+      "mae": 0.0192,
       "pct": 0.001
     },
     "requested_modes": [
@@ -786,7 +786,7 @@
       }
     ],
     "reference": {
-      "mae": 0.0581,
+      "mae": 0.0582,
       "pct": 0.017
     },
     "requested_modes": [
@@ -921,8 +921,8 @@
       }
     ],
     "reference": {
-      "mae": 0.0295,
-      "pct": 0.02
+      "mae": 0.0686,
+      "pct": 0.151
     },
     "requested_modes": [
       "hero",
@@ -1056,7 +1056,7 @@
       }
     ],
     "reference": {
-      "mae": 0.0125,
+      "mae": 0.0129,
       "pct": 0.0
     },
     "requested_modes": [
@@ -1191,8 +1191,8 @@
       }
     ],
     "reference": {
-      "mae": 0.0257,
-      "pct": 0.001
+      "mae": 0.0429,
+      "pct": 0.028
     },
     "requested_modes": [
       "hero",
@@ -1326,8 +1326,8 @@
       }
     ],
     "reference": {
-      "mae": 0.0283,
-      "pct": 0.0
+      "mae": 0.0324,
+      "pct": 0.01
     },
     "requested_modes": [
       "hero",
@@ -1461,8 +1461,8 @@
       }
     ],
     "reference": {
-      "mae": 0.0303,
-      "pct": 0.029
+      "mae": 0.0277,
+      "pct": 0.021
     },
     "requested_modes": [
       "hero",

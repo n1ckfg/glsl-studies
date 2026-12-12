@@ -128,7 +128,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/01_impact_splash_crown.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/01_impact_splash_crown.wgsl",
+    "reference": {
+      "mae": 0.0771,
+      "pct": 0.145
+    }
   },
   {
     "collection": "liquids",
@@ -259,7 +263,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/02_expanding_capillary_wave_packet.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/02_expanding_capillary_wave_packet.wgsl",
+    "reference": {
+      "mae": 0.0268,
+      "pct": 0.004
+    }
   },
   {
     "collection": "liquids",
@@ -390,7 +398,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/03_coalescing_droplet_neck.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/03_coalescing_droplet_neck.wgsl",
+    "reference": {
+      "mae": 0.0254,
+      "pct": 0.009
+    }
   },
   {
     "collection": "liquids",
@@ -521,7 +533,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/04_rivulet_splitting_around_an_obstacle.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/04_rivulet_splitting_around_an_obstacle.wgsl",
+    "reference": {
+      "mae": 0.0823,
+      "pct": 0.132
+    }
   },
   {
     "collection": "liquids",
@@ -652,7 +668,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/05_pinned_drop_slipping_down_a_surface.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/05_pinned_drop_slipping_down_a_surface.wgsl",
+    "reference": {
+      "mae": 0.0471,
+      "pct": 0.082
+    }
   },
   {
     "collection": "liquids",
@@ -783,7 +803,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/06_capillary_bridge_between_solids.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/06_capillary_bridge_between_solids.wgsl",
+    "reference": {
+      "mae": 0.021,
+      "pct": 0.008
+    }
   },
   {
     "collection": "liquids",
@@ -914,7 +938,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/07_kelvin_ship_wake_behind_a_moving_point.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/07_kelvin_ship_wake_behind_a_moving_point.wgsl",
+    "reference": {
+      "mae": 0.0782,
+      "pct": 0.07
+    }
   },
   {
     "collection": "liquids",
@@ -1045,7 +1073,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/08_shoreline_swash_and_retreat.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/08_shoreline_swash_and_retreat.wgsl",
+    "reference": {
+      "mae": 0.1212,
+      "pct": 0.183
+    }
   },
   {
     "collection": "liquids",
@@ -1176,7 +1208,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/09_circular_hydraulic_jump.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/09_circular_hydraulic_jump.wgsl",
+    "reference": {
+      "mae": 0.0563,
+      "pct": 0.039
+    }
   },
   {
     "collection": "liquids",
@@ -1307,7 +1343,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/10_liquid_sheet_breaking_into_ligaments.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/10_liquid_sheet_breaking_into_ligaments.wgsl",
+    "reference": {
+      "mae": 0.0903,
+      "pct": 0.112
+    }
   },
   {
     "collection": "liquids",
@@ -1438,7 +1478,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/11_draining_vortex_funnel.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/11_draining_vortex_funnel.wgsl",
+    "reference": {
+      "mae": 0.0226,
+      "pct": 0.0
+    }
   },
   {
     "collection": "liquids",
@@ -1569,7 +1613,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/12_deep_water_swell.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/12_deep_water_swell.wgsl",
+    "reference": {
+      "mae": 0.0758,
+      "pct": 0.095
+    }
   },
   {
     "collection": "liquids",
@@ -1700,7 +1748,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/13_shore_break.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/13_shore_break.wgsl",
+    "reference": {
+      "mae": 0.0613,
+      "pct": 0.039
+    }
   },
   {
     "collection": "liquids",
@@ -1831,7 +1883,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/14_rain_rings_on_a_pond.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/14_rain_rings_on_a_pond.wgsl",
+    "reference": {
+      "mae": 0.1288,
+      "pct": 0.123
+    }
   },
   {
     "collection": "liquids",
@@ -1962,6 +2018,10 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/15_river_riffle_over_cobbles.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/liquids/wgsl/15_river_riffle_over_cobbles.wgsl",
+    "reference": {
+      "mae": 0.2165,
+      "pct": 0.084
+    }
   }
 ]

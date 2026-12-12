@@ -7,9 +7,31 @@ the same image. It is not part of the normal port pipeline.
 Usage:
     python3 tools/wgsl/glsl_reference.py ice/lib/01_ribbed_icicle_growth.glsl \
         --out reference.png [--width 800 --height 600] \
-        [--compare ice_port.png] [--timeout 300]
+        [--compare ice_port.png] [--timeout 300] \
+        [--time 1.2 --open 0 --bg -1 --light-mode 0 --color-mode 0] \
+        [--set uCamPos=0.25,0.32,2.45 --set uExposure=1.0 ...]
 
 Chromium is run with SwiftShader so it works without a display.
+
+Uniform pinning: the reference must supply the same values as the WGSL harness,
+or a correctly ported study is compared at the wrong time/backdrop/mode. This
+tool binds every scalar/vector uniform the fragment shader declares. The known
+harness uniforms default to the port-side hero values:
+
+    uTime       1.2   (render.py MODES["hero"][0])
+    uOpen       0.0   (render.py pack_uniforms hero value)
+    uBgColor    -1.0  (WGSL prelude u_uBgColor = vec3f(-1.0); negative means
+                       "use the default studio backdrop")
+    uLightMode  0     (render.py MODES["hero"][1])
+    uCamMode    0     (render.py MODES["hero"][2])
+    uColorMode  0     (WGSL prelude u_uColorMode = 0)
+
+Every other declared uniform (uCamPos, uDensity, uSeed, ...) binds to zero,
+matching the WGSL ports, which hardcode those extras to zero. `uResolution`
+keeps its existing width/height binding. Override any pinned value with the CLI
+flags above, or any declared uniform by name with repeatable
+`--set NAME=V1[,V2,V3]`; the effective pins are printed to stderr for
+self-describing runs.
 """
 
 from __future__ import annotations
@@ -17,11 +39,21 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import subprocess
 import sys
 
 import numpy as np
 from PIL import Image
+
+# Defaults taken from tools/wgsl/render.py MODES["hero"] and the WGSL port
+# prelude, not from a scratch prototype.
+HERO_TIME = 1.2
+HERO_OPEN = 0.0
+HERO_LIGHT_MODE = 0
+HERO_CAM_MODE = 0
+HERO_COLOR_MODE = 0
+BG_SENTINEL = -1.0
 
 HTML = """<!doctype html><html><head><meta charset="utf-8">
 <style>html,body{margin:0;background:#000}canvas{display:block}</style></head>
@@ -42,8 +74,97 @@ gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW
 const loc=gl.getAttribLocation(p,'a');gl.enableVertexAttribArray(loc);
 gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
 const u=gl.getUniformLocation(p,'uResolution'); if(u) gl.uniform2f(u,%d,%d);
+const UPINS=__UVALS__;
+for(const it of UPINS){const l=gl.getUniformLocation(p,it[0]); if(!l) continue;
+ const v=it[2];
+ if(it[1]==='vec2') gl.uniform2f(l,v[0],v[1]);
+ else if(it[1]==='vec3') gl.uniform3f(l,v[0],v[1],v[2]);
+ else if(it[1]==='vec4') gl.uniform4f(l,v[0],v[1],v[2],v[3]);
+ else if(it[1]==='int') gl.uniform1i(l,v);
+ else gl.uniform1f(l,v);}
 gl.viewport(0,0,%d,%d);gl.drawArrays(gl.TRIANGLES,0,3);
 </script></body></html>"""
+
+ZERO = {
+    "vec2": [0.0, 0.0],
+    "vec3": [0.0, 0.0, 0.0],
+    "vec4": [0.0, 0.0, 0.0, 0.0],
+    "int": 0,
+    "bool": 0,
+    "float": 0.0,
+}
+
+
+def parse_overrides(items):
+    """Parse repeated NAME=V1[,V2,...] flags into {name: [floats]}."""
+    overrides = {}
+    for item in items:
+        name, sep, raw = item.partition("=")
+        if not sep or not name.strip():
+            raise ValueError(f"--set expects NAME=V1[,V2,...]: {item!r}")
+        try:
+            overrides[name.strip()] = [float(v) for v in raw.split(",") if v != ""]
+        except ValueError as exc:
+            raise ValueError(f"--set {item!r}: {exc}") from exc
+    return overrides
+
+
+def override_value(name, bind_type, values):
+    """Coerce an override list to the declared uniform type."""
+    if bind_type in ("int", "bool"):
+        if len(values) != 1:
+            raise ValueError(f"--set {name} needs one integer value")
+        return int(values[0])
+    if bind_type == "float":
+        if len(values) != 1:
+            raise ValueError(f"--set {name} needs one float value")
+        return float(values[0])
+    count = int(bind_type[-1])
+    if len(values) == 1:
+        values = values * count
+    if len(values) != count:
+        raise ValueError(f"--set {name} needs 1 or {count} values for {bind_type}")
+    return [float(v) for v in values]
+
+
+def uniform_pins(src, time, open_v, bg, light_mode, color_mode, overrides=None):
+    """Return [name, type, value] pins for every bindable uniform in src."""
+    overrides = overrides or {}
+    known = {
+        "uTime": ("float", float(time)),
+        "uOpen": ("float", float(open_v)),
+        "uBgColor": ("vec3", [float(bg), float(bg), float(bg)]),
+        "uLightMode": ("int", int(light_mode)),
+        "uCamMode": ("int", int(HERO_CAM_MODE)),
+        "uColorMode": ("int", int(color_mode)),
+    }
+    pins = []
+    for match in re.finditer(r"^\s*uniform\s+(\w+)\s+(\w+)\s*;", src, re.M):
+        decl_type, name = match.group(1), match.group(2)
+        if name == "uResolution":
+            continue
+        if decl_type in ("bool",):
+            bind_type = "int"
+        elif decl_type in ("int", "float", "vec2", "vec3", "vec4"):
+            bind_type = decl_type
+        else:
+            continue
+        if name in overrides:
+            pins.append([name, bind_type, override_value(name, bind_type, overrides[name])])
+        elif name in known:
+            pin_type, value = known[name]
+            if bind_type == "int":
+                value = int(value)
+            pins.append([name, bind_type, value])
+        else:
+            pins.append([name, bind_type, ZERO[bind_type]])
+    declared = {
+        m.group(2) for m in re.finditer(r"^\s*uniform\s+(\w+)\s+(\w+)\s*;", src, re.M)
+    }
+    unknown = sorted(set(overrides) - declared)
+    if unknown:
+        raise ValueError("--set names not declared by shader: " + ", ".join(unknown))
+    return pins
 
 
 def stats(arr):
@@ -66,18 +187,54 @@ def main(argv=None):
     ap.add_argument("--height", type=int, default=600)
     ap.add_argument("--compare", default=None)
     ap.add_argument("--timeout", type=float, default=300.0)
+    ap.add_argument("--time", type=float, default=HERO_TIME, help="uTime")
+    ap.add_argument("--open", type=float, default=HERO_OPEN, help="uOpen")
+    ap.add_argument(
+        "--bg",
+        type=float,
+        default=BG_SENTINEL,
+        help="uBgColor; negative = default studio backdrop",
+    )
+    ap.add_argument(
+        "--light-mode", type=int, default=HERO_LIGHT_MODE, help="uLightMode"
+    )
+    ap.add_argument(
+        "--color-mode", type=int, default=HERO_COLOR_MODE, help="uColorMode"
+    )
+    ap.add_argument(
+        "--set",
+        action="append",
+        default=[],
+        metavar="NAME=V1[,V2,V3]",
+        help="override any declared uniform (repeatable)",
+    )
     args = ap.parse_args(argv)
+    try:
+        overrides = parse_overrides(args.set)
+    except ValueError as exc:
+        ap.error(str(exc))
 
     with open(args.glsl, "r", encoding="utf-8") as fh:
         src = fh.read()
 
+    try:
+        pins = uniform_pins(
+            src,
+            args.time,
+            args.open,
+            args.bg,
+            args.light_mode,
+            args.color_mode,
+            overrides,
+        )
+    except ValueError as exc:
+        ap.error(str(exc))
+    print("PINS " + json.dumps(pins), file=sys.stderr)
+
     out_abs = os.path.abspath(args.out)
     os.makedirs(os.path.dirname(out_abs) or ".", exist_ok=True)
     page = out_abs + ".html"
-    with open(page, "w", encoding="utf-8") as fh:
-        fh.write(
-            HTML
-            % (
+    page_html = HTML % (
                 args.width,
                 args.height,
                 json.dumps(src),
@@ -85,8 +242,10 @@ def main(argv=None):
                 args.height,
                 args.width,
                 args.height,
-            )
-        )
+    )
+    page_html = page_html.replace("__UVALS__", json.dumps(pins))
+    with open(page, "w", encoding="utf-8") as fh:
+        fh.write(page_html)
 
     cmd = [
         "chromium",

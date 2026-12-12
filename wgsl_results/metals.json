@@ -1,0 +1,1355 @@
+[
+  {
+    "collection": "metals",
+    "glsl": "/home/pi/GitHub/glsl-studies/metals/lib/01_radial_turned_brushed_aluminum.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/01_radial_turned_brushed_aluminum.wgsl",
+        "mode": "hero",
+        "png": "/tmp/metals_qa/01_radial_turned_brushed_aluminum_hero.png",
+        "render_ms": 1514.62,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0883,
+          "max_luma": 1.0,
+          "mean_luma": 0.34364,
+          "min_luma": 0.023813,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_radial_turned_brushed_aluminum"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/01_radial_turned_brushed_aluminum.wgsl",
+        "mode": "macro",
+        "png": "/tmp/metals_qa/01_radial_turned_brushed_aluminum_macro.png",
+        "render_ms": 752.15,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.992157,
+          "mean_luma": 0.766735,
+          "min_luma": 0.152406,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_radial_turned_brushed_aluminum"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/01_radial_turned_brushed_aluminum.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/metals_qa/01_radial_turned_brushed_aluminum_grazing.png",
+        "render_ms": 690.83,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0079,
+          "max_luma": 1.0,
+          "mean_luma": 0.27503,
+          "min_luma": 0.04342,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_radial_turned_brushed_aluminum"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/01_radial_turned_brushed_aluminum.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/metals_qa/01_radial_turned_brushed_aluminum_backlit.png",
+        "render_ms": 742.89,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.4521,
+          "max_luma": 1.0,
+          "mean_luma": 0.371168,
+          "min_luma": 0.023813,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_radial_turned_brushed_aluminum"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/01_radial_turned_brushed_aluminum.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/metals_qa/01_radial_turned_brushed_aluminum_grayscale.png",
+        "render_ms": 554.07,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0856,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.347903,
+          "min_luma": 0.027451,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_radial_turned_brushed_aluminum"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/01_radial_turned_brushed_aluminum.wgsl",
+        "mode": "anim",
+        "png": "/tmp/metals_qa/01_radial_turned_brushed_aluminum_anim.png",
+        "render_ms": 697.19,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0827,
+          "max_luma": 1.0,
+          "mean_luma": 0.393404,
+          "min_luma": 0.026617,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_radial_turned_brushed_aluminum"
+      }
+    ],
+    "reference": {
+      "mae": 0.0178,
+      "pct": 0.0
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "01_radial_turned_brushed_aluminum",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 6871.37,
+      "total": 7082.87,
+      "validate": 141.77
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/metals/wgsl/01_radial_turned_brushed_aluminum.wgsl"
+  },
+  {
+    "collection": "metals",
+    "glsl": "/home/pi/GitHub/glsl-studies/metals/lib/02_galvanized_zinc_spangle.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/02_galvanized_zinc_spangle.wgsl",
+        "mode": "hero",
+        "png": "/tmp/metals_qa/02_galvanized_zinc_spangle_hero.png",
+        "render_ms": 794.35,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.956029,
+          "mean_luma": 0.404926,
+          "min_luma": 0.096938,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_galvanized_zinc_spangle"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/02_galvanized_zinc_spangle.wgsl",
+        "mode": "macro",
+        "png": "/tmp/metals_qa/02_galvanized_zinc_spangle_macro.png",
+        "render_ms": 970.04,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.443708,
+          "min_luma": 0.10086,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_galvanized_zinc_spangle"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/02_galvanized_zinc_spangle.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/metals_qa/02_galvanized_zinc_spangle_grazing.png",
+        "render_ms": 781.88,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.956863,
+          "mean_luma": 0.253349,
+          "min_luma": 0.09385,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_galvanized_zinc_spangle"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/02_galvanized_zinc_spangle.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/metals_qa/02_galvanized_zinc_spangle_backlit.png",
+        "render_ms": 761.39,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.956863,
+          "mean_luma": 0.383181,
+          "min_luma": 0.089929,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_galvanized_zinc_spangle"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/02_galvanized_zinc_spangle.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/metals_qa/02_galvanized_zinc_spangle_grayscale.png",
+        "render_ms": 591.84,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.956863,
+          "mean_luma": 0.41013,
+          "min_luma": 0.101961,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_galvanized_zinc_spangle"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/02_galvanized_zinc_spangle.wgsl",
+        "mode": "anim",
+        "png": "/tmp/metals_qa/02_galvanized_zinc_spangle_anim.png",
+        "render_ms": 796.01,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.956029,
+          "mean_luma": 0.403738,
+          "min_luma": 0.096938,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_galvanized_zinc_spangle"
+      }
+    ],
+    "reference": {
+      "mae": 0.0811,
+      "pct": 0.071
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "02_galvanized_zinc_spangle",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 5239.68,
+      "total": 5328.77,
+      "validate": 16.43
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/metals/wgsl/02_galvanized_zinc_spangle.wgsl"
+  },
+  {
+    "collection": "metals",
+    "glsl": "/home/pi/GitHub/glsl-studies/metals/lib/03_metallic_flake_clearcoat_car_paint.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/03_metallic_flake_clearcoat_car_paint.wgsl",
+        "mode": "hero",
+        "png": "/tmp/metals_qa/03_metallic_flake_clearcoat_car_paint_hero.png",
+        "render_ms": 1206.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.945685,
+          "mean_luma": 0.411348,
+          "min_luma": 0.101174,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_metallic_flake_clearcoat_car_paint"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/03_metallic_flake_clearcoat_car_paint.wgsl",
+        "mode": "macro",
+        "png": "/tmp/metals_qa/03_metallic_flake_clearcoat_car_paint_macro.png",
+        "render_ms": 1381.06,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.913777,
+          "mean_luma": 0.593253,
+          "min_luma": 0.221167,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_metallic_flake_clearcoat_car_paint"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/03_metallic_flake_clearcoat_car_paint.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/metals_qa/03_metallic_flake_clearcoat_car_paint_grazing.png",
+        "render_ms": 1166.05,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.943431,
+          "mean_luma": 0.361119,
+          "min_luma": 0.090522,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_metallic_flake_clearcoat_car_paint"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/03_metallic_flake_clearcoat_car_paint.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/metals_qa/03_metallic_flake_clearcoat_car_paint_backlit.png",
+        "render_ms": 1159.31,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.946518,
+          "mean_luma": 0.526701,
+          "min_luma": 0.088823,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_metallic_flake_clearcoat_car_paint"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/03_metallic_flake_clearcoat_car_paint.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/metals_qa/03_metallic_flake_clearcoat_car_paint_grayscale.png",
+        "render_ms": 928.44,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.945098,
+          "mean_luma": 0.423156,
+          "min_luma": 0.098039,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_metallic_flake_clearcoat_car_paint"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/03_metallic_flake_clearcoat_car_paint.wgsl",
+        "mode": "anim",
+        "png": "/tmp/metals_qa/03_metallic_flake_clearcoat_car_paint_anim.png",
+        "render_ms": 1165.91,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.945685,
+          "mean_luma": 0.411161,
+          "min_luma": 0.10174,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_metallic_flake_clearcoat_car_paint"
+      }
+    ],
+    "reference": {
+      "mae": 0.816,
+      "pct": 1.209
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "03_metallic_flake_clearcoat_car_paint",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 7553.6,
+      "total": 7639.96,
+      "validate": 14.46
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/metals/wgsl/03_metallic_flake_clearcoat_car_paint.wgsl"
+  },
+  {
+    "collection": "metals",
+    "glsl": "/home/pi/GitHub/glsl-studies/metals/lib/04_anodized_titanium_interference_finish.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/04_anodized_titanium_interference_finish.wgsl",
+        "mode": "hero",
+        "png": "/tmp/metals_qa/04_anodized_titanium_interference_finish_hero.png",
+        "render_ms": 1494.23,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.930502,
+          "mean_luma": 0.644208,
+          "min_luma": 0.060805,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_anodized_titanium_interference_finish"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/04_anodized_titanium_interference_finish.wgsl",
+        "mode": "macro",
+        "png": "/tmp/metals_qa/04_anodized_titanium_interference_finish_macro.png",
+        "render_ms": 2280.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.936122,
+          "mean_luma": 0.696821,
+          "min_luma": 0.073184,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_anodized_titanium_interference_finish"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/04_anodized_titanium_interference_finish.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/metals_qa/04_anodized_titanium_interference_finish_grazing.png",
+        "render_ms": 1575.06,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.945098,
+          "mean_luma": 0.625867,
+          "min_luma": 0.059107,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_anodized_titanium_interference_finish"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/04_anodized_titanium_interference_finish.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/metals_qa/04_anodized_titanium_interference_finish_backlit.png",
+        "render_ms": 1447.42,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.948736,
+          "mean_luma": 0.681061,
+          "min_luma": 0.059956,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_anodized_titanium_interference_finish"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/04_anodized_titanium_interference_finish.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/metals_qa/04_anodized_titanium_interference_finish_grayscale.png",
+        "render_ms": 1342.95,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.937255,
+          "mean_luma": 0.678741,
+          "min_luma": 0.113725,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_anodized_titanium_interference_finish"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/04_anodized_titanium_interference_finish.wgsl",
+        "mode": "anim",
+        "png": "/tmp/metals_qa/04_anodized_titanium_interference_finish_anim.png",
+        "render_ms": 1555.93,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.930502,
+          "mean_luma": 0.644208,
+          "min_luma": 0.060805,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_anodized_titanium_interference_finish"
+      }
+    ],
+    "reference": {
+      "mae": 0.031,
+      "pct": 0.002
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "04_anodized_titanium_interference_finish",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 10257.54,
+      "total": 10353.36,
+      "validate": 16.96
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/metals/wgsl/04_anodized_titanium_interference_finish.wgsl"
+  },
+  {
+    "collection": "metals",
+    "glsl": "/root/work/glsl-studies/metals/lib/05_sand_cast_iron_stipple_and_parting_line.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "metals",
+        "file": "/root/work/glsl-studies/metals/wgsl/05_sand_cast_iron_stipple_and_parting_line.wgsl",
+        "mode": "hero",
+        "png": "/tmp/metals_qa/05_sand_cast_iron_stipple_and_parting_line_hero.png",
+        "render_ms": 125.73,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.28491,
+          "min_luma": 0.058824,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_sand_cast_iron_stipple_and_parting_line"
+      },
+      {
+        "collection": "metals",
+        "file": "/root/work/glsl-studies/metals/wgsl/05_sand_cast_iron_stipple_and_parting_line.wgsl",
+        "mode": "macro",
+        "png": "/tmp/metals_qa/05_sand_cast_iron_stipple_and_parting_line_macro.png",
+        "render_ms": 168.41,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.292055,
+          "min_luma": 0.066667,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_sand_cast_iron_stipple_and_parting_line"
+      },
+      {
+        "collection": "metals",
+        "file": "/root/work/glsl-studies/metals/wgsl/05_sand_cast_iron_stipple_and_parting_line.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/metals_qa/05_sand_cast_iron_stipple_and_parting_line_grazing.png",
+        "render_ms": 114.96,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.245934,
+          "min_luma": 0.058824,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_sand_cast_iron_stipple_and_parting_line"
+      },
+      {
+        "collection": "metals",
+        "file": "/root/work/glsl-studies/metals/wgsl/05_sand_cast_iron_stipple_and_parting_line.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/metals_qa/05_sand_cast_iron_stipple_and_parting_line_backlit.png",
+        "render_ms": 114.4,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.264264,
+          "min_luma": 0.062745,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_sand_cast_iron_stipple_and_parting_line"
+      },
+      {
+        "collection": "metals",
+        "file": "/root/work/glsl-studies/metals/wgsl/05_sand_cast_iron_stipple_and_parting_line.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/metals_qa/05_sand_cast_iron_stipple_and_parting_line_grayscale.png",
+        "render_ms": 93.23,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.285994,
+          "min_luma": 0.058824,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_sand_cast_iron_stipple_and_parting_line"
+      },
+      {
+        "collection": "metals",
+        "file": "/root/work/glsl-studies/metals/wgsl/05_sand_cast_iron_stipple_and_parting_line.wgsl",
+        "mode": "anim",
+        "png": "/tmp/metals_qa/05_sand_cast_iron_stipple_and_parting_line_anim.png",
+        "render_ms": 115.56,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.28491,
+          "min_luma": 0.058824,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_sand_cast_iron_stipple_and_parting_line"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "05_sand_cast_iron_stipple_and_parting_line",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3056.63,
+      "total": 3111.54,
+      "validate": 6.44
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/metals/wgsl/05_sand_cast_iron_stipple_and_parting_line.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.1182,
+      "pct": 0.185
+    }
+  },
+  {
+    "collection": "metals",
+    "glsl": "/home/pi/GitHub/glsl-studies/metals/lib/06_powder_coat_orange_peel_texture.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/06_powder_coat_orange_peel_texture.wgsl",
+        "mode": "hero",
+        "png": "/tmp/metals_qa/06_powder_coat_orange_peel_texture_hero.png",
+        "render_ms": 5384.8,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.447446,
+          "min_luma": 0.061947,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_powder_coat_orange_peel_texture"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/06_powder_coat_orange_peel_texture.wgsl",
+        "mode": "macro",
+        "png": "/tmp/metals_qa/06_powder_coat_orange_peel_texture_macro.png",
+        "render_ms": 5679.47,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.4487,
+          "min_luma": 0.144831,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_powder_coat_orange_peel_texture"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/06_powder_coat_orange_peel_texture.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/metals_qa/06_powder_coat_orange_peel_texture_grazing.png",
+        "render_ms": 5416.21,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.392187,
+          "min_luma": 0.056055,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_powder_coat_orange_peel_texture"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/06_powder_coat_orange_peel_texture.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/metals_qa/06_powder_coat_orange_peel_texture_backlit.png",
+        "render_ms": 5321.2,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.499338,
+          "min_luma": 0.06924,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_powder_coat_orange_peel_texture"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/06_powder_coat_orange_peel_texture.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/metals_qa/06_powder_coat_orange_peel_texture_grayscale.png",
+        "render_ms": 5136.69,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.504756,
+          "min_luma": 0.082353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_powder_coat_orange_peel_texture"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/06_powder_coat_orange_peel_texture.wgsl",
+        "mode": "anim",
+        "png": "/tmp/metals_qa/06_powder_coat_orange_peel_texture_anim.png",
+        "render_ms": 5321.88,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.447236,
+          "min_luma": 0.059143,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_powder_coat_orange_peel_texture"
+      }
+    ],
+    "reference": {
+      "mae": 0.0356,
+      "pct": 0.01
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "06_powder_coat_orange_peel_texture",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 32800.04,
+      "total": 32885.08,
+      "validate": 13.79
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/metals/wgsl/06_powder_coat_orange_peel_texture.wgsl"
+  },
+  {
+    "collection": "metals",
+    "glsl": "/home/pi/GitHub/glsl-studies/metals/lib/07_engine_turned_perlon_guilloche.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/07_engine_turned_perlon_guilloche.wgsl",
+        "mode": "hero",
+        "png": "/tmp/metals_qa/07_engine_turned_perlon_guilloche_hero.png",
+        "render_ms": 1417.65,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941176,
+          "mean_luma": 0.499049,
+          "min_luma": 0.047342,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_engine_turned_perlon_guilloche"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/07_engine_turned_perlon_guilloche.wgsl",
+        "mode": "macro",
+        "png": "/tmp/metals_qa/07_engine_turned_perlon_guilloche_macro.png",
+        "render_ms": 1387.18,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941176,
+          "mean_luma": 0.599886,
+          "min_luma": 0.065927,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_engine_turned_perlon_guilloche"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/07_engine_turned_perlon_guilloche.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/metals_qa/07_engine_turned_perlon_guilloche_grazing.png",
+        "render_ms": 1474.63,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941176,
+          "mean_luma": 0.433006,
+          "min_luma": 0.046508,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_engine_turned_perlon_guilloche"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/07_engine_turned_perlon_guilloche.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/metals_qa/07_engine_turned_perlon_guilloche_backlit.png",
+        "render_ms": 1486.39,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941176,
+          "mean_luma": 0.501998,
+          "min_luma": 0.05939,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_engine_turned_perlon_guilloche"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/07_engine_turned_perlon_guilloche.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/metals_qa/07_engine_turned_perlon_guilloche_grayscale.png",
+        "render_ms": 1263.71,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.941176,
+          "mean_luma": 0.504625,
+          "min_luma": 0.047059,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_engine_turned_perlon_guilloche"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/07_engine_turned_perlon_guilloche.wgsl",
+        "mode": "anim",
+        "png": "/tmp/metals_qa/07_engine_turned_perlon_guilloche_anim.png",
+        "render_ms": 1448.65,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941176,
+          "mean_luma": 0.502941,
+          "min_luma": 0.066399,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_engine_turned_perlon_guilloche"
+      }
+    ],
+    "reference": {
+      "mae": 0.0602,
+      "pct": 0.105
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "07_engine_turned_perlon_guilloche",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 9067.69,
+      "total": 9163.52,
+      "validate": 18.2
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/metals/wgsl/07_engine_turned_perlon_guilloche.wgsl"
+  },
+  {
+    "collection": "metals",
+    "glsl": "/root/work/glsl-studies/metals/lib/08_electroplated_chrome_blistering.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "metals",
+        "file": "/root/work/glsl-studies/metals/wgsl/08_electroplated_chrome_blistering.wgsl",
+        "mode": "hero",
+        "png": "/tmp/metals_qa/08_electroplated_chrome_blistering_hero.png",
+        "render_ms": 122.24,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.94902,
+          "mean_luma": 0.454191,
+          "min_luma": 0.161067,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_electroplated_chrome_blistering"
+      },
+      {
+        "collection": "metals",
+        "file": "/root/work/glsl-studies/metals/wgsl/08_electroplated_chrome_blistering.wgsl",
+        "mode": "macro",
+        "png": "/tmp/metals_qa/08_electroplated_chrome_blistering_macro.png",
+        "render_ms": 117.2,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.94902,
+          "mean_luma": 0.517642,
+          "min_luma": 0.157146,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_electroplated_chrome_blistering"
+      },
+      {
+        "collection": "metals",
+        "file": "/root/work/glsl-studies/metals/wgsl/08_electroplated_chrome_blistering.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/metals_qa/08_electroplated_chrome_blistering_grazing.png",
+        "render_ms": 108.71,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.94902,
+          "mean_luma": 0.403318,
+          "min_luma": 0.161067,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_electroplated_chrome_blistering"
+      },
+      {
+        "collection": "metals",
+        "file": "/root/work/glsl-studies/metals/wgsl/08_electroplated_chrome_blistering.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/metals_qa/08_electroplated_chrome_blistering_backlit.png",
+        "render_ms": 105.79,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.94902,
+          "mean_luma": 0.616804,
+          "min_luma": 0.164989,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_electroplated_chrome_blistering"
+      },
+      {
+        "collection": "metals",
+        "file": "/root/work/glsl-studies/metals/wgsl/08_electroplated_chrome_blistering.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/metals_qa/08_electroplated_chrome_blistering_grayscale.png",
+        "render_ms": 70.94,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.94902,
+          "mean_luma": 0.453882,
+          "min_luma": 0.160784,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_electroplated_chrome_blistering"
+      },
+      {
+        "collection": "metals",
+        "file": "/root/work/glsl-studies/metals/wgsl/08_electroplated_chrome_blistering.wgsl",
+        "mode": "anim",
+        "png": "/tmp/metals_qa/08_electroplated_chrome_blistering_anim.png",
+        "render_ms": 110.77,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.94902,
+          "mean_luma": 0.453996,
+          "min_luma": 0.161067,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_electroplated_chrome_blistering"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_electroplated_chrome_blistering",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3157.12,
+      "total": 3212.22,
+      "validate": 6.21
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/metals/wgsl/08_electroplated_chrome_blistering.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.1943,
+      "pct": 0.366
+    }
+  },
+  {
+    "collection": "metals",
+    "glsl": "/home/pi/GitHub/glsl-studies/metals/lib/09_case_hardened_color_bluing.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/09_case_hardened_color_bluing.wgsl",
+        "mode": "hero",
+        "png": "/tmp/metals_qa/09_case_hardened_color_bluing_hero.png",
+        "render_ms": 1412.17,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.945098,
+          "mean_luma": 0.390314,
+          "min_luma": 0.042865,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_case_hardened_color_bluing"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/09_case_hardened_color_bluing.wgsl",
+        "mode": "macro",
+        "png": "/tmp/metals_qa/09_case_hardened_color_bluing_macro.png",
+        "render_ms": 1500.41,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.945098,
+          "mean_luma": 0.544899,
+          "min_luma": 0.063605,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_case_hardened_color_bluing"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/09_case_hardened_color_bluing.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/metals_qa/09_case_hardened_color_bluing_grazing.png",
+        "render_ms": 1377.05,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.945098,
+          "mean_luma": 0.298777,
+          "min_luma": 0.034739,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_case_hardened_color_bluing"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/09_case_hardened_color_bluing.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/metals_qa/09_case_hardened_color_bluing_backlit.png",
+        "render_ms": 1352.0,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.945098,
+          "mean_luma": 0.363882,
+          "min_luma": 0.038377,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_case_hardened_color_bluing"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/09_case_hardened_color_bluing.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/metals_qa/09_case_hardened_color_bluing_grayscale.png",
+        "render_ms": 1199.39,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.945098,
+          "mean_luma": 0.379328,
+          "min_luma": 0.043137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_case_hardened_color_bluing"
+      },
+      {
+        "collection": "metals",
+        "file": "/home/pi/GitHub/glsl-studies/metals/wgsl/09_case_hardened_color_bluing.wgsl",
+        "mode": "anim",
+        "png": "/tmp/metals_qa/09_case_hardened_color_bluing_anim.png",
+        "render_ms": 1417.39,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.945098,
+          "mean_luma": 0.38896,
+          "min_luma": 0.050425,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_case_hardened_color_bluing"
+      }
+    ],
+    "reference": {
+      "mae": 0.0326,
+      "pct": 0.007
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "09_case_hardened_color_bluing",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 8831.6,
+      "total": 8918.79,
+      "validate": 14.67
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/metals/wgsl/09_case_hardened_color_bluing.wgsl"
+  },
+  {
+    "collection": "metals",
+    "glsl": "/root/work/glsl-studies/metals/lib/10_lead_free_solder_fillet_and_flux.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "metals",
+        "file": "/root/work/glsl-studies/metals/wgsl/10_lead_free_solder_fillet_and_flux.wgsl",
+        "mode": "hero",
+        "png": "/tmp/metals_qa/10_lead_free_solder_fillet_and_flux_hero.png",
+        "render_ms": 168.57,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.945098,
+          "mean_luma": 0.523643,
+          "min_luma": 0.077598,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_lead_free_solder_fillet_and_flux"
+      },
+      {
+        "collection": "metals",
+        "file": "/root/work/glsl-studies/metals/wgsl/10_lead_free_solder_fillet_and_flux.wgsl",
+        "mode": "macro",
+        "png": "/tmp/metals_qa/10_lead_free_solder_fillet_and_flux_macro.png",
+        "render_ms": 159.97,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.945098,
+          "mean_luma": 0.565185,
+          "min_luma": 0.082589,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_lead_free_solder_fillet_and_flux"
+      },
+      {
+        "collection": "metals",
+        "file": "/root/work/glsl-studies/metals/wgsl/10_lead_free_solder_fillet_and_flux.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/metals_qa/10_lead_free_solder_fillet_and_flux_grazing.png",
+        "render_ms": 161.27,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.945098,
+          "mean_luma": 0.406465,
+          "min_luma": 0.073912,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_lead_free_solder_fillet_and_flux"
+      },
+      {
+        "collection": "metals",
+        "file": "/root/work/glsl-studies/metals/wgsl/10_lead_free_solder_fillet_and_flux.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/metals_qa/10_lead_free_solder_fillet_and_flux_backlit.png",
+        "render_ms": 163.11,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.945098,
+          "mean_luma": 0.611593,
+          "min_luma": 0.018774,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_lead_free_solder_fillet_and_flux"
+      },
+      {
+        "collection": "metals",
+        "file": "/root/work/glsl-studies/metals/wgsl/10_lead_free_solder_fillet_and_flux.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/metals_qa/10_lead_free_solder_fillet_and_flux_grayscale.png",
+        "render_ms": 91.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.945098,
+          "mean_luma": 0.518332,
+          "min_luma": 0.070588,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_lead_free_solder_fillet_and_flux"
+      },
+      {
+        "collection": "metals",
+        "file": "/root/work/glsl-studies/metals/wgsl/10_lead_free_solder_fillet_and_flux.wgsl",
+        "mode": "anim",
+        "png": "/tmp/metals_qa/10_lead_free_solder_fillet_and_flux_anim.png",
+        "render_ms": 163.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.945098,
+          "mean_luma": 0.513827,
+          "min_luma": 0.084607,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_lead_free_solder_fillet_and_flux"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "10_lead_free_solder_fillet_and_flux",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3071.36,
+      "total": 3129.55,
+      "validate": 8.33
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/metals/wgsl/10_lead_free_solder_fillet_and_flux.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.1193,
+      "pct": 0.269
+    }
+  }
+]

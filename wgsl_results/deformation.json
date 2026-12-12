@@ -1,0 +1,1354 @@
+[
+  {
+    "collection": "deformation",
+    "glsl": "/home/pi/GitHub/glsl-studies/deformation/lib/01_hose_kink_with_a_collapsing_bore.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/01_hose_kink_with_a_collapsing_bore.wgsl",
+        "mode": "hero",
+        "png": "/tmp/deformation_qa/01_hose_kink_with_a_collapsing_bore_hero.png",
+        "render_ms": 1391.21,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.786606,
+          "mean_luma": 0.518048,
+          "min_luma": 0.118234,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_hose_kink_with_a_collapsing_bore"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/01_hose_kink_with_a_collapsing_bore.wgsl",
+        "mode": "macro",
+        "png": "/tmp/deformation_qa/01_hose_kink_with_a_collapsing_bore_macro.png",
+        "render_ms": 846.79,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.807895,
+          "mean_luma": 0.458507,
+          "min_luma": 0.134203,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_hose_kink_with_a_collapsing_bore"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/01_hose_kink_with_a_collapsing_bore.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/deformation_qa/01_hose_kink_with_a_collapsing_bore_grazing.png",
+        "render_ms": 599.34,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.786606,
+          "mean_luma": 0.518048,
+          "min_luma": 0.118234,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_hose_kink_with_a_collapsing_bore"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/01_hose_kink_with_a_collapsing_bore.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/deformation_qa/01_hose_kink_with_a_collapsing_bore_backlit.png",
+        "render_ms": 597.22,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.786606,
+          "mean_luma": 0.518048,
+          "min_luma": 0.118234,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_hose_kink_with_a_collapsing_bore"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/01_hose_kink_with_a_collapsing_bore.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/deformation_qa/01_hose_kink_with_a_collapsing_bore_grayscale.png",
+        "render_ms": 590.69,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.784314,
+          "mean_luma": 0.519424,
+          "min_luma": 0.117647,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_hose_kink_with_a_collapsing_bore"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/01_hose_kink_with_a_collapsing_bore.wgsl",
+        "mode": "anim",
+        "png": "/tmp/deformation_qa/01_hose_kink_with_a_collapsing_bore_anim.png",
+        "render_ms": 597.75,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.795283,
+          "mean_luma": 0.517864,
+          "min_luma": 0.118234,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_hose_kink_with_a_collapsing_bore"
+      }
+    ],
+    "reference": {
+      "mae": 0.2293,
+      "pct": 0.005
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "01_hose_kink_with_a_collapsing_bore",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 6557.38,
+      "total": 6752.84,
+      "validate": 131.65
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/deformation/wgsl/01_hose_kink_with_a_collapsing_bore.wgsl"
+  },
+  {
+    "collection": "deformation",
+    "glsl": "/home/pi/GitHub/glsl-studies/deformation/lib/02_folding_bellows.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/02_folding_bellows.wgsl",
+        "mode": "hero",
+        "png": "/tmp/deformation_qa/02_folding_bellows_hero.png",
+        "render_ms": 577.12,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.7077,
+          "max_luma": 1.0,
+          "mean_luma": 0.310642,
+          "min_luma": 0.17205,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_folding_bellows"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/02_folding_bellows.wgsl",
+        "mode": "macro",
+        "png": "/tmp/deformation_qa/02_folding_bellows_macro.png",
+        "render_ms": 869.99,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 3.4321,
+          "max_luma": 1.0,
+          "mean_luma": 0.37562,
+          "min_luma": 0.180408,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_folding_bellows"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/02_folding_bellows.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/deformation_qa/02_folding_bellows_grazing.png",
+        "render_ms": 568.88,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.7077,
+          "max_luma": 1.0,
+          "mean_luma": 0.310642,
+          "min_luma": 0.17205,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_folding_bellows"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/02_folding_bellows.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/deformation_qa/02_folding_bellows_backlit.png",
+        "render_ms": 565.5,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.7077,
+          "max_luma": 1.0,
+          "mean_luma": 0.310642,
+          "min_luma": 0.17205,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_folding_bellows"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/02_folding_bellows.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/deformation_qa/02_folding_bellows_grayscale.png",
+        "render_ms": 528.15,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.5419,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.308956,
+          "min_luma": 0.172549,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_folding_bellows"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/02_folding_bellows.wgsl",
+        "mode": "anim",
+        "png": "/tmp/deformation_qa/02_folding_bellows_anim.png",
+        "render_ms": 612.0,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.6923,
+          "max_luma": 1.0,
+          "mean_luma": 0.310575,
+          "min_luma": 0.17205,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_folding_bellows"
+      }
+    ],
+    "reference": {
+      "mae": 0.0542,
+      "pct": 0.02
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "02_folding_bellows",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 4261.36,
+      "total": 4330.1,
+      "validate": 5.2
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/deformation/wgsl/02_folding_bellows.wgsl"
+  },
+  {
+    "collection": "deformation",
+    "glsl": "/home/pi/GitHub/glsl-studies/deformation/lib/03_soft_contact_flattening.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/03_soft_contact_flattening.wgsl",
+        "mode": "hero",
+        "png": "/tmp/deformation_qa/03_soft_contact_flattening_hero.png",
+        "render_ms": 789.14,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0067,
+          "max_luma": 1.0,
+          "mean_luma": 0.373994,
+          "min_luma": 0.091349,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_soft_contact_flattening"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/03_soft_contact_flattening.wgsl",
+        "mode": "macro",
+        "png": "/tmp/deformation_qa/03_soft_contact_flattening_macro.png",
+        "render_ms": 1046.43,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0392,
+          "max_luma": 1.0,
+          "mean_luma": 0.434024,
+          "min_luma": 0.091066,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_soft_contact_flattening"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/03_soft_contact_flattening.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/deformation_qa/03_soft_contact_flattening_grazing.png",
+        "render_ms": 784.62,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0067,
+          "max_luma": 1.0,
+          "mean_luma": 0.373994,
+          "min_luma": 0.091349,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_soft_contact_flattening"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/03_soft_contact_flattening.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/deformation_qa/03_soft_contact_flattening_backlit.png",
+        "render_ms": 787.68,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0067,
+          "max_luma": 1.0,
+          "mean_luma": 0.373994,
+          "min_luma": 0.091349,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_soft_contact_flattening"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/03_soft_contact_flattening.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/deformation_qa/03_soft_contact_flattening_grayscale.png",
+        "render_ms": 736.12,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0052,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.377108,
+          "min_luma": 0.090196,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_soft_contact_flattening"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/03_soft_contact_flattening.wgsl",
+        "mode": "anim",
+        "png": "/tmp/deformation_qa/03_soft_contact_flattening_anim.png",
+        "render_ms": 831.95,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0073,
+          "max_luma": 1.0,
+          "mean_luma": 0.374879,
+          "min_luma": 0.091066,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_soft_contact_flattening"
+      }
+    ],
+    "reference": {
+      "mae": 0.0157,
+      "pct": 0.006
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "03_soft_contact_flattening",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 5508.36,
+      "total": 5579.41,
+      "validate": 7.58
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/deformation/wgsl/03_soft_contact_flattening.wgsl"
+  },
+  {
+    "collection": "deformation",
+    "glsl": "/home/pi/GitHub/glsl-studies/deformation/lib/04_euler_buckling_thin_strip.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/04_euler_buckling_thin_strip.wgsl",
+        "mode": "hero",
+        "png": "/tmp/deformation_qa/04_euler_buckling_thin_strip_hero.png",
+        "render_ms": 4478.8,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0004,
+          "max_luma": 1.0,
+          "mean_luma": 0.556107,
+          "min_luma": 0.027734,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_euler_buckling_thin_strip"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/04_euler_buckling_thin_strip.wgsl",
+        "mode": "macro",
+        "png": "/tmp/deformation_qa/04_euler_buckling_thin_strip_macro.png",
+        "render_ms": 5131.4,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.988235,
+          "mean_luma": 0.579497,
+          "min_luma": 0.144579,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_euler_buckling_thin_strip"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/04_euler_buckling_thin_strip.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/deformation_qa/04_euler_buckling_thin_strip_grazing.png",
+        "render_ms": 4652.29,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.992157,
+          "mean_luma": 0.437767,
+          "min_luma": 0.027734,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_euler_buckling_thin_strip"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/04_euler_buckling_thin_strip.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/deformation_qa/04_euler_buckling_thin_strip_backlit.png",
+        "render_ms": 4474.26,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.996078,
+          "mean_luma": 0.588543,
+          "min_luma": 0.027734,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_euler_buckling_thin_strip"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/04_euler_buckling_thin_strip.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/deformation_qa/04_euler_buckling_thin_strip_grayscale.png",
+        "render_ms": 4327.56,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0004,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.572683,
+          "min_luma": 0.031373,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_euler_buckling_thin_strip"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/04_euler_buckling_thin_strip.wgsl",
+        "mode": "anim",
+        "png": "/tmp/deformation_qa/04_euler_buckling_thin_strip_anim.png",
+        "render_ms": 4564.25,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0004,
+          "max_luma": 1.0,
+          "mean_luma": 0.556107,
+          "min_luma": 0.027734,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_euler_buckling_thin_strip"
+      }
+    ],
+    "reference": {
+      "mae": 0.0355,
+      "pct": 0.01
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "04_euler_buckling_thin_strip",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 28162.41,
+      "total": 28244.0,
+      "validate": 11.86
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/deformation/wgsl/04_euler_buckling_thin_strip.wgsl"
+  },
+  {
+    "collection": "deformation",
+    "glsl": "/root/work/glsl-studies/deformation/lib/05_crumpled_foil_developable_ridges.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "deformation",
+        "file": "/root/work/glsl-studies/deformation/wgsl/05_crumpled_foil_developable_ridges.wgsl",
+        "mode": "hero",
+        "png": "/tmp/deformation_qa/05_crumpled_foil_developable_ridges_hero.png",
+        "render_ms": 153.85,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.991874,
+          "mean_luma": 0.25367,
+          "min_luma": 0.115959,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_crumpled_foil_developable_ridges"
+      },
+      {
+        "collection": "deformation",
+        "file": "/root/work/glsl-studies/deformation/wgsl/05_crumpled_foil_developable_ridges.wgsl",
+        "mode": "macro",
+        "png": "/tmp/deformation_qa/05_crumpled_foil_developable_ridges_macro.png",
+        "render_ms": 112.13,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.792173,
+          "mean_luma": 0.385117,
+          "min_luma": 0.137271,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_crumpled_foil_developable_ridges"
+      },
+      {
+        "collection": "deformation",
+        "file": "/root/work/glsl-studies/deformation/wgsl/05_crumpled_foil_developable_ridges.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/deformation_qa/05_crumpled_foil_developable_ridges_grazing.png",
+        "render_ms": 135.01,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.976471,
+          "mean_luma": 0.166038,
+          "min_luma": 0.070604,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_crumpled_foil_developable_ridges"
+      },
+      {
+        "collection": "deformation",
+        "file": "/root/work/glsl-studies/deformation/wgsl/05_crumpled_foil_developable_ridges.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/deformation_qa/05_crumpled_foil_developable_ridges_backlit.png",
+        "render_ms": 149.64,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.3417,
+          "max_luma": 1.0,
+          "mean_luma": 0.543572,
+          "min_luma": 0.102527,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_crumpled_foil_developable_ridges"
+      },
+      {
+        "collection": "deformation",
+        "file": "/root/work/glsl-studies/deformation/wgsl/05_crumpled_foil_developable_ridges.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/deformation_qa/05_crumpled_foil_developable_ridges_grayscale.png",
+        "render_ms": 98.42,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.992157,
+          "mean_luma": 0.257331,
+          "min_luma": 0.121569,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_crumpled_foil_developable_ridges"
+      },
+      {
+        "collection": "deformation",
+        "file": "/root/work/glsl-studies/deformation/wgsl/05_crumpled_foil_developable_ridges.wgsl",
+        "mode": "anim",
+        "png": "/tmp/deformation_qa/05_crumpled_foil_developable_ridges_anim.png",
+        "render_ms": 155.81,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.992157,
+          "mean_luma": 0.253798,
+          "min_luma": 0.115959,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_crumpled_foil_developable_ridges"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "05_crumpled_foil_developable_ridges",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 4109.03,
+      "total": 4160.31,
+      "validate": 5.44
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/deformation/wgsl/05_crumpled_foil_developable_ridges.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.235,
+      "pct": 0.276
+    }
+  },
+  {
+    "collection": "deformation",
+    "glsl": "/home/pi/GitHub/glsl-studies/deformation/lib/06_tensile_necking_and_luders_bands.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/06_tensile_necking_and_luders_bands.wgsl",
+        "mode": "hero",
+        "png": "/tmp/deformation_qa/06_tensile_necking_and_luders_bands_hero.png",
+        "render_ms": 1681.86,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.25,
+          "max_luma": 1.0,
+          "mean_luma": 0.586752,
+          "min_luma": 0.034744,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_tensile_necking_and_luders_bands"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/06_tensile_necking_and_luders_bands.wgsl",
+        "mode": "macro",
+        "png": "/tmp/deformation_qa/06_tensile_necking_and_luders_bands_macro.png",
+        "render_ms": 2337.17,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.7267,
+          "max_luma": 1.0,
+          "mean_luma": 0.563666,
+          "min_luma": 0.10086,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_tensile_necking_and_luders_bands"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/06_tensile_necking_and_luders_bands.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/deformation_qa/06_tensile_necking_and_luders_bands_grazing.png",
+        "render_ms": 1649.29,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.085,
+          "max_luma": 1.0,
+          "mean_luma": 0.526332,
+          "min_luma": 0.034744,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_tensile_necking_and_luders_bands"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/06_tensile_necking_and_luders_bands.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/deformation_qa/06_tensile_necking_and_luders_bands_backlit.png",
+        "render_ms": 1555.49,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.1904,
+          "max_luma": 1.0,
+          "mean_luma": 0.807913,
+          "min_luma": 0.039499,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_tensile_necking_and_luders_bands"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/06_tensile_necking_and_luders_bands.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/deformation_qa/06_tensile_necking_and_luders_bands_grayscale.png",
+        "render_ms": 1553.41,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.2379,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.580708,
+          "min_luma": 0.031373,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_tensile_necking_and_luders_bands"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/06_tensile_necking_and_luders_bands.wgsl",
+        "mode": "anim",
+        "png": "/tmp/deformation_qa/06_tensile_necking_and_luders_bands_anim.png",
+        "render_ms": 1721.63,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.25,
+          "max_luma": 1.0,
+          "mean_luma": 0.586752,
+          "min_luma": 0.034744,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_tensile_necking_and_luders_bands"
+      }
+    ],
+    "reference": {
+      "mae": 0.027,
+      "pct": 0.001
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "06_tensile_necking_and_luders_bands",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 11034.14,
+      "total": 11118.07,
+      "validate": 12.27
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/deformation/wgsl/06_tensile_necking_and_luders_bands.wgsl"
+  },
+  {
+    "collection": "deformation",
+    "glsl": "/home/pi/GitHub/glsl-studies/deformation/lib/07_tearing_membrane_crack_tip.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/07_tearing_membrane_crack_tip.wgsl",
+        "mode": "hero",
+        "png": "/tmp/deformation_qa/07_tearing_membrane_crack_tip_hero.png",
+        "render_ms": 1860.61,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0037,
+          "max_luma": 1.0,
+          "mean_luma": 0.66068,
+          "min_luma": 0.019891,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_tearing_membrane_crack_tip"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/07_tearing_membrane_crack_tip.wgsl",
+        "mode": "macro",
+        "png": "/tmp/deformation_qa/07_tearing_membrane_crack_tip_macro.png",
+        "render_ms": 2099.84,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0013,
+          "max_luma": 0.999717,
+          "mean_luma": 0.680631,
+          "min_luma": 0.280992,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_tearing_membrane_crack_tip"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/07_tearing_membrane_crack_tip.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/deformation_qa/07_tearing_membrane_crack_tip_grazing.png",
+        "render_ms": 2032.22,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0013,
+          "max_luma": 1.0,
+          "mean_luma": 0.603188,
+          "min_luma": 0.019891,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_tearing_membrane_crack_tip"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/07_tearing_membrane_crack_tip.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/deformation_qa/07_tearing_membrane_crack_tip_backlit.png",
+        "render_ms": 1884.46,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.1377,
+          "max_luma": 1.0,
+          "mean_luma": 0.737625,
+          "min_luma": 0.019891,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_tearing_membrane_crack_tip"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/07_tearing_membrane_crack_tip.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/deformation_qa/07_tearing_membrane_crack_tip_grayscale.png",
+        "render_ms": 1567.82,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0025,
+          "gray_mismatch": 0,
+          "max_luma": 1.0,
+          "mean_luma": 0.706289,
+          "min_luma": 0.019608,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_tearing_membrane_crack_tip"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/07_tearing_membrane_crack_tip.wgsl",
+        "mode": "anim",
+        "png": "/tmp/deformation_qa/07_tearing_membrane_crack_tip_anim.png",
+        "render_ms": 1892.85,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0033,
+          "max_luma": 1.0,
+          "mean_luma": 0.660685,
+          "min_luma": 0.019891,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_tearing_membrane_crack_tip"
+      }
+    ],
+    "reference": {
+      "mae": 0.0254,
+      "pct": 0.0
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "07_tearing_membrane_crack_tip",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 11875.47,
+      "total": 11962.84,
+      "validate": 14.13
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/deformation/wgsl/07_tearing_membrane_crack_tip.wgsl"
+  },
+  {
+    "collection": "deformation",
+    "glsl": "/home/pi/GitHub/glsl-studies/deformation/lib/08_torsion_bar_shear_wrinkles.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/08_torsion_bar_shear_wrinkles.wgsl",
+        "mode": "hero",
+        "png": "/tmp/deformation_qa/08_torsion_bar_shear_wrinkles_hero.png",
+        "render_ms": 3237.29,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.503983,
+          "min_luma": 0.054902,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_torsion_bar_shear_wrinkles"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/08_torsion_bar_shear_wrinkles.wgsl",
+        "mode": "macro",
+        "png": "/tmp/deformation_qa/08_torsion_bar_shear_wrinkles_macro.png",
+        "render_ms": 3299.36,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.458376,
+          "min_luma": 0.105882,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_torsion_bar_shear_wrinkles"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/08_torsion_bar_shear_wrinkles.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/deformation_qa/08_torsion_bar_shear_wrinkles_grazing.png",
+        "render_ms": 3294.15,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960501,
+          "mean_luma": 0.410936,
+          "min_luma": 0.054902,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_torsion_bar_shear_wrinkles"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/08_torsion_bar_shear_wrinkles.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/deformation_qa/08_torsion_bar_shear_wrinkles_backlit.png",
+        "render_ms": 2920.87,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.659784,
+          "min_luma": 0.058824,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_torsion_bar_shear_wrinkles"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/08_torsion_bar_shear_wrinkles.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/deformation_qa/08_torsion_bar_shear_wrinkles_grayscale.png",
+        "render_ms": 2896.93,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.504031,
+          "min_luma": 0.054902,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_torsion_bar_shear_wrinkles"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/08_torsion_bar_shear_wrinkles.wgsl",
+        "mode": "anim",
+        "png": "/tmp/deformation_qa/08_torsion_bar_shear_wrinkles_anim.png",
+        "render_ms": 3119.82,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.503995,
+          "min_luma": 0.054902,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_torsion_bar_shear_wrinkles"
+      }
+    ],
+    "reference": {
+      "mae": 0.0301,
+      "pct": 0.013
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_torsion_bar_shear_wrinkles",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 19328.38,
+      "total": 19416.42,
+      "validate": 11.35
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/deformation/wgsl/08_torsion_bar_shear_wrinkles.wgsl"
+  },
+  {
+    "collection": "deformation",
+    "glsl": "/root/work/glsl-studies/deformation/lib/09_hertzian_indentation_rim_pileup.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "deformation",
+        "file": "/root/work/glsl-studies/deformation/wgsl/09_hertzian_indentation_rim_pileup.wgsl",
+        "mode": "hero",
+        "png": "/tmp/deformation_qa/09_hertzian_indentation_rim_pileup_hero.png",
+        "render_ms": 133.5,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.976187,
+          "mean_luma": 0.437174,
+          "min_luma": 0.098039,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_hertzian_indentation_rim_pileup"
+      },
+      {
+        "collection": "deformation",
+        "file": "/root/work/glsl-studies/deformation/wgsl/09_hertzian_indentation_rim_pileup.wgsl",
+        "mode": "macro",
+        "png": "/tmp/deformation_qa/09_hertzian_indentation_rim_pileup_macro.png",
+        "render_ms": 109.59,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.912907,
+          "mean_luma": 0.527129,
+          "min_luma": 0.098039,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_hertzian_indentation_rim_pileup"
+      },
+      {
+        "collection": "deformation",
+        "file": "/root/work/glsl-studies/deformation/wgsl/09_hertzian_indentation_rim_pileup.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/deformation_qa/09_hertzian_indentation_rim_pileup_grazing.png",
+        "render_ms": 115.38,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.977021,
+          "mean_luma": 0.333569,
+          "min_luma": 0.098039,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_hertzian_indentation_rim_pileup"
+      },
+      {
+        "collection": "deformation",
+        "file": "/root/work/glsl-studies/deformation/wgsl/09_hertzian_indentation_rim_pileup.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/deformation_qa/09_hertzian_indentation_rim_pileup_backlit.png",
+        "render_ms": 113.77,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.980109,
+          "mean_luma": 0.484993,
+          "min_luma": 0.098039,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_hertzian_indentation_rim_pileup"
+      },
+      {
+        "collection": "deformation",
+        "file": "/root/work/glsl-studies/deformation/wgsl/09_hertzian_indentation_rim_pileup.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/deformation_qa/09_hertzian_indentation_rim_pileup_grayscale.png",
+        "render_ms": 69.03,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.972549,
+          "mean_luma": 0.446706,
+          "min_luma": 0.098039,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_hertzian_indentation_rim_pileup"
+      },
+      {
+        "collection": "deformation",
+        "file": "/root/work/glsl-studies/deformation/wgsl/09_hertzian_indentation_rim_pileup.wgsl",
+        "mode": "anim",
+        "png": "/tmp/deformation_qa/09_hertzian_indentation_rim_pileup_anim.png",
+        "render_ms": 119.95,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.976187,
+          "mean_luma": 0.437174,
+          "min_luma": 0.098039,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_hertzian_indentation_rim_pileup"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "09_hertzian_indentation_rim_pileup",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3102.21,
+      "total": 3153.4,
+      "validate": 6.07
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/deformation/wgsl/09_hertzian_indentation_rim_pileup.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.0552,
+      "pct": 0.009
+    }
+  },
+  {
+    "collection": "deformation",
+    "glsl": "/home/pi/GitHub/glsl-studies/deformation/lib/10_miura_ori_origami_tessellation.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/10_miura_ori_origami_tessellation.wgsl",
+        "mode": "hero",
+        "png": "/tmp/deformation_qa/10_miura_ori_origami_tessellation_hero.png",
+        "render_ms": 1629.71,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.933868,
+          "mean_luma": 0.581358,
+          "min_luma": 0.11017,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_miura_ori_origami_tessellation"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/10_miura_ori_origami_tessellation.wgsl",
+        "mode": "macro",
+        "png": "/tmp/deformation_qa/10_miura_ori_origami_tessellation_macro.png",
+        "render_ms": 2470.3,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.93078,
+          "mean_luma": 0.864877,
+          "min_luma": 0.074242,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_miura_ori_origami_tessellation"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/10_miura_ori_origami_tessellation.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/deformation_qa/10_miura_ori_origami_tessellation_grazing.png",
+        "render_ms": 1660.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.957398,
+          "mean_luma": 0.508783,
+          "min_luma": 0.122202,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_miura_ori_origami_tessellation"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/10_miura_ori_origami_tessellation.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/deformation_qa/10_miura_ori_origami_tessellation_backlit.png",
+        "render_ms": 1557.76,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.938057,
+          "mean_luma": 0.550033,
+          "min_luma": 0.21123,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_miura_ori_origami_tessellation"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/10_miura_ori_origami_tessellation.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/deformation_qa/10_miura_ori_origami_tessellation_grayscale.png",
+        "render_ms": 1465.64,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.921569,
+          "mean_luma": 0.594435,
+          "min_luma": 0.098039,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_miura_ori_origami_tessellation"
+      },
+      {
+        "collection": "deformation",
+        "file": "/home/pi/GitHub/glsl-studies/deformation/wgsl/10_miura_ori_origami_tessellation.wgsl",
+        "mode": "anim",
+        "png": "/tmp/deformation_qa/10_miura_ori_origami_tessellation_anim.png",
+        "render_ms": 1585.75,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.933868,
+          "mean_luma": 0.581358,
+          "min_luma": 0.11017,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_miura_ori_origami_tessellation"
+      }
+    ],
+    "reference": {
+      "mae": 0.658,
+      "pct": 1.559
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "10_miura_ori_origami_tessellation",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 10917.41,
+      "total": 10996.55,
+      "validate": 10.15
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/deformation/wgsl/10_miura_ori_origami_tessellation.wgsl"
+  }
+]

@@ -128,7 +128,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/01_ribbed_icicle_growth.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/01_ribbed_icicle_growth.wgsl",
+    "reference": {
+      "mae": 0.0347,
+      "pct": 0.0
+    }
   },
   {
     "collection": "ice",
@@ -259,7 +263,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/02_windward_rime_accretion.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/02_windward_rime_accretion.wgsl",
+    "reference": {
+      "mae": 0.0405,
+      "pct": 0.006
+    }
   },
   {
     "collection": "ice",
@@ -390,7 +398,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/03_clear_glaze_around_a_wire.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/03_clear_glaze_around_a_wire.wgsl",
+    "reference": {
+      "mae": 0.0359,
+      "pct": 0.004
+    }
   },
   {
     "collection": "ice",
@@ -521,7 +533,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/04_needle_ice_lifting_soil.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/04_needle_ice_lifting_soil.wgsl",
+    "reference": {
+      "mae": 0.2485,
+      "pct": 0.385
+    }
   },
   {
     "collection": "ice",
@@ -652,7 +668,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/05_buried_ice_lenses.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/05_buried_ice_lenses.wgsl",
+    "reference": {
+      "mae": 0.1106,
+      "pct": 0.128
+    }
   },
   {
     "collection": "ice",
@@ -783,7 +803,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/06_pancake_ice_with_raised_rims.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/06_pancake_ice_with_raised_rims.wgsl",
+    "reference": {
+      "mae": 1.7772,
+      "pct": 5.336
+    }
   },
   {
     "collection": "ice",
@@ -914,7 +938,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/07_snowmelt_sun_cups.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/07_snowmelt_sun_cups.wgsl",
+    "reference": {
+      "mae": 0.074,
+      "pct": 0.07
+    }
   },
   {
     "collection": "ice",
@@ -1045,7 +1073,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/08_penitente_spikes.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/08_penitente_spikes.wgsl",
+    "reference": {
+      "mae": 0.1234,
+      "pct": 0.127
+    }
   },
   {
     "collection": "ice",
@@ -1177,7 +1209,13 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/09_refrozen_granular_crust.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/09_refrozen_granular_crust.wgsl",
+    "reference": {
+      "mae": 5.5804,
+      "pct": 19.409,
+      "status": "parity_gap",
+      "note": "study uses only the five harness uniforms, so this is a real difference between port and GLSL original"
+    }
   },
   {
     "collection": "ice",
@@ -1308,7 +1346,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/10_compressed_footprint_with_displaced_snow.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/10_compressed_footprint_with_displaced_snow.wgsl",
+    "reference": {
+      "mae": 2.1836,
+      "pct": 4.733
+    }
   },
   {
     "collection": "ice",
@@ -1439,6 +1481,10 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/11_meltwater_channels_incised_into_ice.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/ice/wgsl/11_meltwater_channels_incised_into_ice.wgsl",
+    "reference": {
+      "mae": 0.6521,
+      "pct": 0.218
+    }
   }
 ]

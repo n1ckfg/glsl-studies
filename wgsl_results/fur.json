@@ -1,0 +1,1364 @@
+[
+  {
+    "collection": "fur",
+    "glsl": "/home/pi/GitHub/glsl-studies/fur/lib/01_zebra_flank.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/01_zebra_flank.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fur_qa/01_zebra_flank_hero.png",
+        "render_ms": 6876.74,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.850949,
+          "mean_luma": 0.510819,
+          "min_luma": 0.043137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_zebra_flank"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/01_zebra_flank.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fur_qa/01_zebra_flank_macro.png",
+        "render_ms": 8706.06,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.761854,
+          "mean_luma": 0.40027,
+          "min_luma": 0.046776,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_zebra_flank"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/01_zebra_flank.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fur_qa/01_zebra_flank_grazing.png",
+        "render_ms": 6016.49,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.855437,
+          "mean_luma": 0.429109,
+          "min_luma": 0.028285,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_zebra_flank"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/01_zebra_flank.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fur_qa/01_zebra_flank_backlit.png",
+        "render_ms": 6049.45,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.878699,
+          "mean_luma": 0.447058,
+          "min_luma": 0.035294,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_zebra_flank"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/01_zebra_flank.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fur_qa/01_zebra_flank_grayscale.png",
+        "render_ms": 5951.8,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.843137,
+          "mean_luma": 0.514394,
+          "min_luma": 0.047059,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_zebra_flank"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/01_zebra_flank.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fur_qa/01_zebra_flank_anim.png",
+        "render_ms": 6036.01,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.850949,
+          "mean_luma": 0.510819,
+          "min_luma": 0.043137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_zebra_flank"
+      }
+    ],
+    "reference": {
+      "mae": 0.0825,
+      "pct": 0.058
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "01_zebra_flank",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 41551.55,
+      "total": 41754.53,
+      "validate": 135.82
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/fur/wgsl/01_zebra_flank.wgsl"
+  },
+  {
+    "collection": "fur",
+    "glsl": "/home/pi/GitHub/glsl-studies/fur/lib/02_rex_rabbit_flank.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/02_rex_rabbit_flank.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fur_qa/02_rex_rabbit_flank_hero.png",
+        "render_ms": 11620.72,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.71182,
+          "mean_luma": 0.510566,
+          "min_luma": 0.193936,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_rex_rabbit_flank"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/02_rex_rabbit_flank.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fur_qa/02_rex_rabbit_flank_macro.png",
+        "render_ms": 13387.37,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.4971,
+          "mean_luma": 0.383664,
+          "min_luma": 0.236791,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_rex_rabbit_flank"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/02_rex_rabbit_flank.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fur_qa/02_rex_rabbit_flank_grazing.png",
+        "render_ms": 11531.24,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.703662,
+          "mean_luma": 0.424418,
+          "min_luma": 0.114224,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_rex_rabbit_flank"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/02_rex_rabbit_flank.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fur_qa/02_rex_rabbit_flank_backlit.png",
+        "render_ms": 11606.6,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.762852,
+          "mean_luma": 0.41605,
+          "min_luma": 0.13605,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_rex_rabbit_flank"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/02_rex_rabbit_flank.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fur_qa/02_rex_rabbit_flank_grayscale.png",
+        "render_ms": 11377.34,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.705882,
+          "mean_luma": 0.517491,
+          "min_luma": 0.203922,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_rex_rabbit_flank"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/02_rex_rabbit_flank.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fur_qa/02_rex_rabbit_flank_anim.png",
+        "render_ms": 11555.39,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.71182,
+          "mean_luma": 0.510566,
+          "min_luma": 0.193936,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_rex_rabbit_flank"
+      }
+    ],
+    "reference": {
+      "mae": 0.0667,
+      "pct": 0.006
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "slow": true,
+    "status": "pass",
+    "stem": "02_rex_rabbit_flank",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 71610.41,
+      "total": 71685.59,
+      "validate": 8.39
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/fur/wgsl/02_rex_rabbit_flank.wgsl"
+  },
+  {
+    "collection": "fur",
+    "glsl": "/root/work/glsl-studies/fur/lib/03_merino_sheep_fleece.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fur",
+        "file": "/root/work/glsl-studies/fur/wgsl/03_merino_sheep_fleece.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fur_qa/03_merino_sheep_fleece_hero.png",
+        "render_ms": 139.18,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.874463,
+          "mean_luma": 0.616049,
+          "min_luma": 0.226602,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_merino_sheep_fleece"
+      },
+      {
+        "collection": "fur",
+        "file": "/root/work/glsl-studies/fur/wgsl/03_merino_sheep_fleece.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fur_qa/03_merino_sheep_fleece_macro.png",
+        "render_ms": 135.47,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.874463,
+          "mean_luma": 0.616049,
+          "min_luma": 0.226602,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_merino_sheep_fleece"
+      },
+      {
+        "collection": "fur",
+        "file": "/root/work/glsl-studies/fur/wgsl/03_merino_sheep_fleece.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fur_qa/03_merino_sheep_fleece_grazing.png",
+        "render_ms": 131.83,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.887061,
+          "mean_luma": 0.500859,
+          "min_luma": 0.142561,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_merino_sheep_fleece"
+      },
+      {
+        "collection": "fur",
+        "file": "/root/work/glsl-studies/fur/wgsl/03_merino_sheep_fleece.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fur_qa/03_merino_sheep_fleece_backlit.png",
+        "render_ms": 133.92,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.863815,
+          "mean_luma": 0.503756,
+          "min_luma": 0.181776,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_merino_sheep_fleece"
+      },
+      {
+        "collection": "fur",
+        "file": "/root/work/glsl-studies/fur/wgsl/03_merino_sheep_fleece.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fur_qa/03_merino_sheep_fleece_grayscale.png",
+        "render_ms": 89.74,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.87451,
+          "mean_luma": 0.624038,
+          "min_luma": 0.254902,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_merino_sheep_fleece"
+      },
+      {
+        "collection": "fur",
+        "file": "/root/work/glsl-studies/fur/wgsl/03_merino_sheep_fleece.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fur_qa/03_merino_sheep_fleece_anim.png",
+        "render_ms": 134.09,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.874463,
+          "mean_luma": 0.616049,
+          "min_luma": 0.226602,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_merino_sheep_fleece"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "03_merino_sheep_fleece",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1473.51,
+      "total": 1523.79,
+      "validate": 4.76
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/fur/wgsl/03_merino_sheep_fleece.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.1272,
+      "pct": 0.013,
+      "note": "measured against the 4090 hero; the Pi hero was 96.6% black (V3D miscompile)"
+    }
+  },
+  {
+    "collection": "fur",
+    "glsl": "/home/pi/GitHub/glsl-studies/fur/lib/04_red_fox_brush.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/04_red_fox_brush.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fur_qa/04_red_fox_brush_hero.png",
+        "render_ms": 17143.16,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.81986,
+          "mean_luma": 0.573872,
+          "min_luma": 0.181904,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_red_fox_brush"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/04_red_fox_brush.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fur_qa/04_red_fox_brush_macro.png",
+        "render_ms": 4836.23,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.81986,
+          "mean_luma": 0.571507,
+          "min_luma": 0.181904,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_red_fox_brush"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/04_red_fox_brush.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fur_qa/04_red_fox_brush_grazing.png",
+        "render_ms": 17161.85,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.75431,
+          "mean_luma": 0.541417,
+          "min_luma": 0.13094,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_red_fox_brush"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/04_red_fox_brush.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fur_qa/04_red_fox_brush_backlit.png",
+        "render_ms": 17208.68,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.796562,
+          "mean_luma": 0.581003,
+          "min_luma": 0.214111,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_red_fox_brush"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/04_red_fox_brush.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fur_qa/04_red_fox_brush_grayscale.png",
+        "render_ms": 17081.55,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.815686,
+          "mean_luma": 0.576401,
+          "min_luma": 0.196078,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_red_fox_brush"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/04_red_fox_brush.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fur_qa/04_red_fox_brush_anim.png",
+        "render_ms": 17145.27,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.81986,
+          "mean_luma": 0.573872,
+          "min_luma": 0.181904,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_red_fox_brush"
+      }
+    ],
+    "reference": {
+      "mae": 0.0561,
+      "pct": 0.001
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "slow": true,
+    "status": "pass",
+    "stem": "04_red_fox_brush",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 91103.77,
+      "total": 91187.57,
+      "validate": 9.86
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/fur/wgsl/04_red_fox_brush.wgsl"
+  },
+  {
+    "collection": "fur",
+    "glsl": "/home/pi/GitHub/glsl-studies/fur/lib/05_lion_mane.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/05_lion_mane.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fur_qa/05_lion_mane_hero.png",
+        "render_ms": 46531.36,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.685998,
+          "mean_luma": 0.470773,
+          "min_luma": 0.084519,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_lion_mane"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/05_lion_mane.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fur_qa/05_lion_mane_macro.png",
+        "render_ms": 34665.48,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.506074,
+          "mean_luma": 0.315494,
+          "min_luma": 0.092079,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_lion_mane"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/05_lion_mane.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fur_qa/05_lion_mane_grazing.png",
+        "render_ms": 46464.76,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.750777,
+          "mean_luma": 0.415985,
+          "min_luma": 0.069703,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_lion_mane"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/05_lion_mane.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fur_qa/05_lion_mane_backlit.png",
+        "render_ms": 46502.53,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.639231,
+          "mean_luma": 0.391694,
+          "min_luma": 0.07838,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_lion_mane"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/05_lion_mane.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fur_qa/05_lion_mane_grayscale.png",
+        "render_ms": 46285.41,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.678431,
+          "mean_luma": 0.476216,
+          "min_luma": 0.090196,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_lion_mane"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/05_lion_mane.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fur_qa/05_lion_mane_anim.png",
+        "render_ms": 46495.18,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.685998,
+          "mean_luma": 0.470773,
+          "min_luma": 0.084519,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_lion_mane"
+      }
+    ],
+    "reference": {
+      "mae": null,
+      "pct": null,
+      "status": "parity_pending",
+      "note": "port bakes camera/light/seed values the 32-byte uniform block cannot carry; oracle not yet pinned to them (method proven on fibres/03,04,10 -> MAE 0.067-0.083). Unmeasured, not failing."
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "slow": true,
+    "status": "pass",
+    "stem": "05_lion_mane",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 267471.38,
+      "total": 267549.44,
+      "validate": 9.45
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/fur/wgsl/05_lion_mane.wgsl"
+  },
+  {
+    "collection": "fur",
+    "glsl": "/home/pi/GitHub/glsl-studies/fur/lib/06_musk_ox_skirt.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/06_musk_ox_skirt.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fur_qa/06_musk_ox_skirt_hero.png",
+        "render_ms": 13180.76,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.766656,
+          "mean_luma": 0.471225,
+          "min_luma": 0.119582,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_musk_ox_skirt"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/06_musk_ox_skirt.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fur_qa/06_musk_ox_skirt_macro.png",
+        "render_ms": 10139.45,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.626365,
+          "mean_luma": 0.287058,
+          "min_luma": 0.129093,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_musk_ox_skirt"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/06_musk_ox_skirt.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fur_qa/06_musk_ox_skirt_grazing.png",
+        "render_ms": 13124.98,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.783963,
+          "mean_luma": 0.421248,
+          "min_luma": 0.080366,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_musk_ox_skirt"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/06_musk_ox_skirt.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fur_qa/06_musk_ox_skirt_backlit.png",
+        "render_ms": 13196.83,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.703963,
+          "mean_luma": 0.414556,
+          "min_luma": 0.087376,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_musk_ox_skirt"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/06_musk_ox_skirt.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fur_qa/06_musk_ox_skirt_grayscale.png",
+        "render_ms": 12972.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.721569,
+          "mean_luma": 0.446433,
+          "min_luma": 0.117647,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_musk_ox_skirt"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/06_musk_ox_skirt.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fur_qa/06_musk_ox_skirt_anim.png",
+        "render_ms": 13161.81,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.766656,
+          "mean_luma": 0.471225,
+          "min_luma": 0.119582,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_musk_ox_skirt"
+      }
+    ],
+    "reference": {
+      "mae": 0.071,
+      "pct": 0.0
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "slow": true,
+    "status": "pass",
+    "stem": "06_musk_ox_skirt",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 76368.77,
+      "total": 76451.56,
+      "validate": 10.05
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/fur/wgsl/06_musk_ox_skirt.wgsl"
+  },
+  {
+    "collection": "fur",
+    "glsl": "/home/pi/GitHub/glsl-studies/fur/lib/07_wild_boar_shoulder.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/07_wild_boar_shoulder.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fur_qa/07_wild_boar_shoulder_hero.png",
+        "render_ms": 29343.93,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.805825,
+          "mean_luma": 0.479321,
+          "min_luma": 0.071139,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_wild_boar_shoulder"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/07_wild_boar_shoulder.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fur_qa/07_wild_boar_shoulder_macro.png",
+        "render_ms": 19376.62,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.795398,
+          "mean_luma": 0.470072,
+          "min_luma": 0.075894,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_wild_boar_shoulder"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/07_wild_boar_shoulder.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fur_qa/07_wild_boar_shoulder_grazing.png",
+        "render_ms": 27098.29,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.810832,
+          "mean_luma": 0.339033,
+          "min_luma": 0.047609,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_wild_boar_shoulder"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/07_wild_boar_shoulder.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fur_qa/07_wild_boar_shoulder_backlit.png",
+        "render_ms": 23809.02,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.844475,
+          "mean_luma": 0.339362,
+          "min_luma": 0.043688,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_wild_boar_shoulder"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/07_wild_boar_shoulder.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fur_qa/07_wild_boar_shoulder_grayscale.png",
+        "render_ms": 29050.24,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.796078,
+          "mean_luma": 0.484483,
+          "min_luma": 0.066667,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_wild_boar_shoulder"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/07_wild_boar_shoulder.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fur_qa/07_wild_boar_shoulder_anim.png",
+        "render_ms": 29378.83,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.805825,
+          "mean_luma": 0.479321,
+          "min_luma": 0.071139,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_wild_boar_shoulder"
+      }
+    ],
+    "reference": {
+      "mae": 0.2699,
+      "pct": 0.47
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "slow": true,
+    "status": "pass",
+    "stem": "07_wild_boar_shoulder",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 158588.09,
+      "total": 158672.28,
+      "validate": 11.27
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/fur/wgsl/07_wild_boar_shoulder.wgsl"
+  },
+  {
+    "collection": "fur",
+    "glsl": "/home/pi/GitHub/glsl-studies/fur/lib/08_sea_otter_coat.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/08_sea_otter_coat.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fur_qa/08_sea_otter_coat_hero.png",
+        "render_ms": 6480.78,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.772198,
+          "mean_luma": 0.335894,
+          "min_luma": 0.077829,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_sea_otter_coat"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/08_sea_otter_coat.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fur_qa/08_sea_otter_coat_macro.png",
+        "render_ms": 5094.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.484688,
+          "mean_luma": 0.232629,
+          "min_luma": 0.12654,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_sea_otter_coat"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/08_sea_otter_coat.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fur_qa/08_sea_otter_coat_grazing.png",
+        "render_ms": 6309.89,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.746399,
+          "mean_luma": 0.252138,
+          "min_luma": 0.052915,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_sea_otter_coat"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/08_sea_otter_coat.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fur_qa/08_sea_otter_coat_backlit.png",
+        "render_ms": 6452.02,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.83693,
+          "mean_luma": 0.282201,
+          "min_luma": 0.065231,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_sea_otter_coat"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/08_sea_otter_coat.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fur_qa/08_sea_otter_coat_grayscale.png",
+        "render_ms": 6197.75,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.764706,
+          "mean_luma": 0.339763,
+          "min_luma": 0.086275,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_sea_otter_coat"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/08_sea_otter_coat.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fur_qa/08_sea_otter_coat_anim.png",
+        "render_ms": 6336.64,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.772198,
+          "mean_luma": 0.335894,
+          "min_luma": 0.077829,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_sea_otter_coat"
+      }
+    ],
+    "reference": {
+      "mae": 0.1177,
+      "pct": 0.19
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_sea_otter_coat",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 37541.4,
+      "total": 37627.67,
+      "validate": 10.51
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/fur/wgsl/08_sea_otter_coat.wgsl"
+  },
+  {
+    "collection": "fur",
+    "glsl": "/home/pi/GitHub/glsl-studies/fur/lib/09_polar_bear_coat.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/09_polar_bear_coat.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fur_qa/09_polar_bear_coat_hero.png",
+        "render_ms": 44062.73,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.835562,
+          "mean_luma": 0.568969,
+          "min_luma": 0.245675,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_polar_bear_coat"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/09_polar_bear_coat.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fur_qa/09_polar_bear_coat_macro.png",
+        "render_ms": 34454.4,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.777005,
+          "mean_luma": 0.551164,
+          "min_luma": 0.337239,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_polar_bear_coat"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/09_polar_bear_coat.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fur_qa/09_polar_bear_coat_grazing.png",
+        "render_ms": 44040.93,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.808378,
+          "mean_luma": 0.404045,
+          "min_luma": 0.156878,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_polar_bear_coat"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/09_polar_bear_coat.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fur_qa/09_polar_bear_coat_backlit.png",
+        "render_ms": 44316.49,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.656889,
+          "mean_luma": 0.388005,
+          "min_luma": 0.193593,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_polar_bear_coat"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/09_polar_bear_coat.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fur_qa/09_polar_bear_coat_grayscale.png",
+        "render_ms": 44046.0,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.847059,
+          "mean_luma": 0.590006,
+          "min_luma": 0.278431,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_polar_bear_coat"
+      },
+      {
+        "collection": "fur",
+        "file": "/home/pi/GitHub/glsl-studies/fur/wgsl/09_polar_bear_coat.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fur_qa/09_polar_bear_coat_anim.png",
+        "render_ms": 44199.47,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.835562,
+          "mean_luma": 0.568969,
+          "min_luma": 0.245675,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_polar_bear_coat"
+      }
+    ],
+    "reference": {
+      "mae": 1.9664,
+      "pct": 8.865
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "slow": true,
+    "status": "pass",
+    "stem": "09_polar_bear_coat",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 255729.71,
+      "total": 255827.96,
+      "validate": 8.79
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/fur/wgsl/09_polar_bear_coat.wgsl"
+  },
+  {
+    "collection": "fur",
+    "glsl": "/root/work/glsl-studies/fur/lib/10_porcupine_quills_fur.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "fur",
+        "file": "/root/work/glsl-studies/fur/wgsl/10_porcupine_quills_fur.wgsl",
+        "mode": "hero",
+        "png": "/tmp/fur_qa/10_porcupine_quills_fur_hero.png",
+        "render_ms": 95.62,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.870274,
+          "mean_luma": 0.414403,
+          "min_luma": 0.083737,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_porcupine_quills_fur"
+      },
+      {
+        "collection": "fur",
+        "file": "/root/work/glsl-studies/fur/wgsl/10_porcupine_quills_fur.wgsl",
+        "mode": "macro",
+        "png": "/tmp/fur_qa/10_porcupine_quills_fur_macro.png",
+        "render_ms": 93.87,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.870274,
+          "mean_luma": 0.414403,
+          "min_luma": 0.083737,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_porcupine_quills_fur"
+      },
+      {
+        "collection": "fur",
+        "file": "/root/work/glsl-studies/fur/wgsl/10_porcupine_quills_fur.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/fur_qa/10_porcupine_quills_fur_grazing.png",
+        "render_ms": 96.26,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.839735,
+          "mean_luma": 0.376025,
+          "min_luma": 0.063013,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_porcupine_quills_fur"
+      },
+      {
+        "collection": "fur",
+        "file": "/root/work/glsl-studies/fur/wgsl/10_porcupine_quills_fur.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/fur_qa/10_porcupine_quills_fur_backlit.png",
+        "render_ms": 100.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.855138,
+          "mean_luma": 0.384898,
+          "min_luma": 0.070856,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_porcupine_quills_fur"
+      },
+      {
+        "collection": "fur",
+        "file": "/root/work/glsl-studies/fur/wgsl/10_porcupine_quills_fur.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/fur_qa/10_porcupine_quills_fur_grayscale.png",
+        "render_ms": 79.98,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.866667,
+          "mean_luma": 0.41515,
+          "min_luma": 0.086275,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_porcupine_quills_fur"
+      },
+      {
+        "collection": "fur",
+        "file": "/root/work/glsl-studies/fur/wgsl/10_porcupine_quills_fur.wgsl",
+        "mode": "anim",
+        "png": "/tmp/fur_qa/10_porcupine_quills_fur_anim.png",
+        "render_ms": 94.25,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.870274,
+          "mean_luma": 0.414403,
+          "min_luma": 0.083737,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_porcupine_quills_fur"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "10_porcupine_quills_fur",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 1317.45,
+      "total": 1362.83,
+      "validate": 6.74
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/fur/wgsl/10_porcupine_quills_fur.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.2478,
+      "pct": 0.392,
+      "note": "measured against the 4090 hero; the Pi hero was 85.1% black (V3D miscompile)"
+    }
+  }
+]

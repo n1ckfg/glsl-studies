@@ -1,0 +1,1361 @@
+[
+  {
+    "collection": "ceramics",
+    "glsl": "/root/work/glsl-studies/ceramics/lib/01_crazed_celadon_crackle_glaze.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/01_crazed_celadon_crackle_glaze.wgsl",
+        "mode": "hero",
+        "png": "/tmp/ceramics_qa/01_crazed_celadon_crackle_glaze_hero.png",
+        "render_ms": 634.93,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.858849,
+          "mean_luma": 0.491118,
+          "min_luma": 0.133657,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_crazed_celadon_crackle_glaze"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/01_crazed_celadon_crackle_glaze.wgsl",
+        "mode": "macro",
+        "png": "/tmp/ceramics_qa/01_crazed_celadon_crackle_glaze_macro.png",
+        "render_ms": 149.23,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.904482,
+          "mean_luma": 0.548091,
+          "min_luma": 0.158324,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_crazed_celadon_crackle_glaze"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/01_crazed_celadon_crackle_glaze.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/ceramics_qa/01_crazed_celadon_crackle_glaze_grazing.png",
+        "render_ms": 156.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.899711,
+          "mean_luma": 0.419814,
+          "min_luma": 0.119638,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_crazed_celadon_crackle_glaze"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/01_crazed_celadon_crackle_glaze.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/ceramics_qa/01_crazed_celadon_crackle_glaze_backlit.png",
+        "render_ms": 139.64,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.983747,
+          "mean_luma": 0.424775,
+          "min_luma": 0.086295,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_crazed_celadon_crackle_glaze"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/01_crazed_celadon_crackle_glaze.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/ceramics_qa/01_crazed_celadon_crackle_glaze_grayscale.png",
+        "render_ms": 87.3,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.882353,
+          "mean_luma": 0.554858,
+          "min_luma": 0.215686,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_crazed_celadon_crackle_glaze"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/01_crazed_celadon_crackle_glaze.wgsl",
+        "mode": "anim",
+        "png": "/tmp/ceramics_qa/01_crazed_celadon_crackle_glaze_anim.png",
+        "render_ms": 166.33,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.858849,
+          "mean_luma": 0.491115,
+          "min_luma": 0.133657,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_crazed_celadon_crackle_glaze"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "01_crazed_celadon_crackle_glaze",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 5622.13,
+      "total": 5729.95,
+      "validate": 59.17
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/ceramics/wgsl/01_crazed_celadon_crackle_glaze.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.2094,
+      "pct": 0.192
+    }
+  },
+  {
+    "collection": "ceramics",
+    "glsl": "/root/work/glsl-studies/ceramics/lib/02_tenmoku_oil_spot_glaze.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/02_tenmoku_oil_spot_glaze.wgsl",
+        "mode": "hero",
+        "png": "/tmp/ceramics_qa/02_tenmoku_oil_spot_glaze_hero.png",
+        "render_ms": 132.95,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.992157,
+          "mean_luma": 0.428832,
+          "min_luma": 0.037245,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_tenmoku_oil_spot_glaze"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/02_tenmoku_oil_spot_glaze.wgsl",
+        "mode": "macro",
+        "png": "/tmp/ceramics_qa/02_tenmoku_oil_spot_glaze_macro.png",
+        "render_ms": 144.81,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.992157,
+          "mean_luma": 0.404125,
+          "min_luma": 0.037245,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_tenmoku_oil_spot_glaze"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/02_tenmoku_oil_spot_glaze.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/ceramics_qa/02_tenmoku_oil_spot_glaze_grazing.png",
+        "render_ms": 123.97,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.969178,
+          "mean_luma": 0.394736,
+          "min_luma": 0.029402,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_tenmoku_oil_spot_glaze"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/02_tenmoku_oil_spot_glaze.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/ceramics_qa/02_tenmoku_oil_spot_glaze_backlit.png",
+        "render_ms": 117.83,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0004,
+          "max_luma": 0.995528,
+          "mean_luma": 0.329424,
+          "min_luma": 0.021558,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_tenmoku_oil_spot_glaze"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/02_tenmoku_oil_spot_glaze.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/ceramics_qa/02_tenmoku_oil_spot_glaze_grayscale.png",
+        "render_ms": 67.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.988235,
+          "mean_luma": 0.555754,
+          "min_luma": 0.164706,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_tenmoku_oil_spot_glaze"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/02_tenmoku_oil_spot_glaze.wgsl",
+        "mode": "anim",
+        "png": "/tmp/ceramics_qa/02_tenmoku_oil_spot_glaze_anim.png",
+        "render_ms": 120.56,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.992157,
+          "mean_luma": 0.428848,
+          "min_luma": 0.037245,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_tenmoku_oil_spot_glaze"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "02_tenmoku_oil_spot_glaze",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2881.44,
+      "total": 2927.75,
+      "validate": 6.69
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/ceramics/wgsl/02_tenmoku_oil_spot_glaze.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.2338,
+      "pct": 0.183
+    }
+  },
+  {
+    "collection": "ceramics",
+    "glsl": "/root/work/glsl-studies/ceramics/lib/03_kintsugi_gold_lacquer_seam.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/03_kintsugi_gold_lacquer_seam.wgsl",
+        "mode": "hero",
+        "png": "/tmp/ceramics_qa/03_kintsugi_gold_lacquer_seam_hero.png",
+        "render_ms": 151.97,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0019,
+          "max_luma": 0.995213,
+          "mean_luma": 0.401589,
+          "min_luma": 0.07364,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_kintsugi_gold_lacquer_seam"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/03_kintsugi_gold_lacquer_seam.wgsl",
+        "mode": "macro",
+        "png": "/tmp/ceramics_qa/03_kintsugi_gold_lacquer_seam_macro.png",
+        "render_ms": 119.32,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0292,
+          "max_luma": 0.995496,
+          "mean_luma": 0.370391,
+          "min_luma": 0.152355,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_kintsugi_gold_lacquer_seam"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/03_kintsugi_gold_lacquer_seam.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/ceramics_qa/03_kintsugi_gold_lacquer_seam_grazing.png",
+        "render_ms": 156.33,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.989876,
+          "mean_luma": 0.261373,
+          "min_luma": 0.065514,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_kintsugi_gold_lacquer_seam"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/03_kintsugi_gold_lacquer_seam.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/ceramics_qa/03_kintsugi_gold_lacquer_seam_backlit.png",
+        "render_ms": 167.66,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0077,
+          "max_luma": 0.998867,
+          "mean_luma": 0.335584,
+          "min_luma": 0.065514,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_kintsugi_gold_lacquer_seam"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/03_kintsugi_gold_lacquer_seam.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/ceramics_qa/03_kintsugi_gold_lacquer_seam_grayscale.png",
+        "render_ms": 100.03,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.996078,
+          "mean_luma": 0.486555,
+          "min_luma": 0.145098,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_kintsugi_gold_lacquer_seam"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/03_kintsugi_gold_lacquer_seam.wgsl",
+        "mode": "anim",
+        "png": "/tmp/ceramics_qa/03_kintsugi_gold_lacquer_seam_anim.png",
+        "render_ms": 167.33,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0027,
+          "max_luma": 0.995213,
+          "mean_luma": 0.401495,
+          "min_luma": 0.077562,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_kintsugi_gold_lacquer_seam"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "03_kintsugi_gold_lacquer_seam",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 4607.86,
+      "total": 4661.26,
+      "validate": 6.12
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/ceramics/wgsl/03_kintsugi_gold_lacquer_seam.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.1869,
+      "pct": 0.033
+    }
+  },
+  {
+    "collection": "ceramics",
+    "glsl": "/home/pi/GitHub/glsl-studies/ceramics/lib/04_translucent_bone_china_backlit.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "ceramics",
+        "file": "/home/pi/GitHub/glsl-studies/ceramics/wgsl/04_translucent_bone_china_backlit.wgsl",
+        "mode": "hero",
+        "png": "/tmp/ceramics_qa/04_translucent_bone_china_backlit_hero.png",
+        "render_ms": 2296.01,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.946482,
+          "mean_luma": 0.441986,
+          "min_luma": 0.222727,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_translucent_bone_china_backlit"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/home/pi/GitHub/glsl-studies/ceramics/wgsl/04_translucent_bone_china_backlit.wgsl",
+        "mode": "macro",
+        "png": "/tmp/ceramics_qa/04_translucent_bone_china_backlit_macro.png",
+        "render_ms": 2367.24,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.950955,
+          "mean_luma": 0.667518,
+          "min_luma": 0.39156,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_translucent_bone_china_backlit"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/home/pi/GitHub/glsl-studies/ceramics/wgsl/04_translucent_bone_china_backlit.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/ceramics_qa/04_translucent_bone_china_backlit_grazing.png",
+        "render_ms": 1442.24,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.980943,
+          "mean_luma": 0.424065,
+          "min_luma": 0.191339,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_translucent_bone_china_backlit"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/home/pi/GitHub/glsl-studies/ceramics/wgsl/04_translucent_bone_china_backlit.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/ceramics_qa/04_translucent_bone_china_backlit_backlit.png",
+        "render_ms": 1266.63,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0025,
+          "max_luma": 0.996346,
+          "mean_luma": 0.427966,
+          "min_luma": 0.220992,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_translucent_bone_china_backlit"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/home/pi/GitHub/glsl-studies/ceramics/wgsl/04_translucent_bone_china_backlit.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/ceramics_qa/04_translucent_bone_china_backlit_grayscale.png",
+        "render_ms": 1346.51,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.94902,
+          "mean_luma": 0.457122,
+          "min_luma": 0.211765,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_translucent_bone_china_backlit"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/home/pi/GitHub/glsl-studies/ceramics/wgsl/04_translucent_bone_china_backlit.wgsl",
+        "mode": "anim",
+        "png": "/tmp/ceramics_qa/04_translucent_bone_china_backlit_anim.png",
+        "render_ms": 1503.9,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.947316,
+          "mean_luma": 0.441,
+          "min_luma": 0.222727,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_translucent_bone_china_backlit"
+      }
+    ],
+    "reference": {
+      "mae": 0.0579,
+      "pct": 0.002
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "04_translucent_bone_china_backlit",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 12189.56,
+      "total": 12402.38,
+      "validate": 140.28
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/ceramics/wgsl/04_translucent_bone_china_backlit.wgsl"
+  },
+  {
+    "collection": "ceramics",
+    "glsl": "/root/work/glsl-studies/ceramics/lib/05_unglazed_terracotta_with_grog.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/05_unglazed_terracotta_with_grog.wgsl",
+        "mode": "hero",
+        "png": "/tmp/ceramics_qa/05_unglazed_terracotta_with_grog_hero.png",
+        "render_ms": 155.16,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.883989,
+          "mean_luma": 0.38766,
+          "min_luma": 0.078112,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_unglazed_terracotta_with_grog"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/05_unglazed_terracotta_with_grog.wgsl",
+        "mode": "macro",
+        "png": "/tmp/ceramics_qa/05_unglazed_terracotta_with_grog_macro.png",
+        "render_ms": 173.68,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.891282,
+          "mean_luma": 0.541963,
+          "min_luma": 0.070269,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_unglazed_terracotta_with_grog"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/05_unglazed_terracotta_with_grog.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/ceramics_qa/05_unglazed_terracotta_with_grog_grazing.png",
+        "render_ms": 131.59,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.872209,
+          "mean_luma": 0.316162,
+          "min_luma": 0.085955,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_unglazed_terracotta_with_grog"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/05_unglazed_terracotta_with_grog.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/ceramics_qa/05_unglazed_terracotta_with_grog_backlit.png",
+        "render_ms": 144.83,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.919283,
+          "mean_luma": 0.360823,
+          "min_luma": 0.095944,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_unglazed_terracotta_with_grog"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/05_unglazed_terracotta_with_grog.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/ceramics_qa/05_unglazed_terracotta_with_grog_grayscale.png",
+        "render_ms": 87.23,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.858824,
+          "mean_luma": 0.436967,
+          "min_luma": 0.101961,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_unglazed_terracotta_with_grog"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/05_unglazed_terracotta_with_grog.wgsl",
+        "mode": "anim",
+        "png": "/tmp/ceramics_qa/05_unglazed_terracotta_with_grog_anim.png",
+        "render_ms": 144.53,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.879784,
+          "mean_luma": 0.386971,
+          "min_luma": 0.077829,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_unglazed_terracotta_with_grog"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "05_unglazed_terracotta_with_grog",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2596.74,
+      "total": 2647.49,
+      "validate": 5.68
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/ceramics/wgsl/05_unglazed_terracotta_with_grog.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.0706,
+      "pct": 0.045
+    }
+  },
+  {
+    "collection": "ceramics",
+    "glsl": "/root/work/glsl-studies/ceramics/lib/06_hand_blown_glass_seeds_and_striae.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/06_hand_blown_glass_seeds_and_striae.wgsl",
+        "mode": "hero",
+        "png": "/tmp/ceramics_qa/06_hand_blown_glass_seeds_and_striae_hero.png",
+        "render_ms": 452.58,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.979275,
+          "mean_luma": 0.507346,
+          "min_luma": 0.08434,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_hand_blown_glass_seeds_and_striae"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/06_hand_blown_glass_seeds_and_striae.wgsl",
+        "mode": "macro",
+        "png": "/tmp/ceramics_qa/06_hand_blown_glass_seeds_and_striae_macro.png",
+        "render_ms": 251.93,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.980109,
+          "mean_luma": 0.678735,
+          "min_luma": 0.203124,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_hand_blown_glass_seeds_and_striae"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/06_hand_blown_glass_seeds_and_striae.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/ceramics_qa/06_hand_blown_glass_seeds_and_striae_grazing.png",
+        "render_ms": 184.47,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.983197,
+          "mean_luma": 0.448658,
+          "min_luma": 0.08434,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_hand_blown_glass_seeds_and_striae"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/06_hand_blown_glass_seeds_and_striae.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/ceramics_qa/06_hand_blown_glass_seeds_and_striae_backlit.png",
+        "render_ms": 185.55,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.984314,
+          "mean_luma": 0.54217,
+          "min_luma": 0.081566,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_hand_blown_glass_seeds_and_striae"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/06_hand_blown_glass_seeds_and_striae.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/ceramics_qa/06_hand_blown_glass_seeds_and_striae_grayscale.png",
+        "render_ms": 129.43,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.976471,
+          "mean_luma": 0.530563,
+          "min_luma": 0.082353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_hand_blown_glass_seeds_and_striae"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/06_hand_blown_glass_seeds_and_striae.wgsl",
+        "mode": "anim",
+        "png": "/tmp/ceramics_qa/06_hand_blown_glass_seeds_and_striae_anim.png",
+        "render_ms": 189.4,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.979275,
+          "mean_luma": 0.507044,
+          "min_luma": 0.08434,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_hand_blown_glass_seeds_and_striae"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "06_hand_blown_glass_seeds_and_striae",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 5668.37,
+      "total": 5720.56,
+      "validate": 6.4
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/ceramics/wgsl/06_hand_blown_glass_seeds_and_striae.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.1098,
+      "pct": 0.086
+    }
+  },
+  {
+    "collection": "ceramics",
+    "glsl": "/root/work/glsl-studies/ceramics/lib/07_laminated_safety_glass_spiderweb.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/07_laminated_safety_glass_spiderweb.wgsl",
+        "mode": "hero",
+        "png": "/tmp/ceramics_qa/07_laminated_safety_glass_spiderweb_hero.png",
+        "render_ms": 162.8,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.926659,
+          "mean_luma": 0.349881,
+          "min_luma": 0.08578,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_laminated_safety_glass_spiderweb"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/07_laminated_safety_glass_spiderweb.wgsl",
+        "mode": "macro",
+        "png": "/tmp/ceramics_qa/07_laminated_safety_glass_spiderweb_macro.png",
+        "render_ms": 189.34,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964407,
+          "mean_luma": 0.361079,
+          "min_luma": 0.08578,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_laminated_safety_glass_spiderweb"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/07_laminated_safety_glass_spiderweb.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/ceramics_qa/07_laminated_safety_glass_spiderweb_grazing.png",
+        "render_ms": 146.77,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.958551,
+          "mean_luma": 0.254417,
+          "min_luma": 0.081802,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_laminated_safety_glass_spiderweb"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/07_laminated_safety_glass_spiderweb.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/ceramics_qa/07_laminated_safety_glass_spiderweb_backlit.png",
+        "render_ms": 149.22,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.99244,
+          "mean_luma": 0.278332,
+          "min_luma": 0.046812,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_laminated_safety_glass_spiderweb"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/07_laminated_safety_glass_spiderweb.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/ceramics_qa/07_laminated_safety_glass_spiderweb_grayscale.png",
+        "render_ms": 103.63,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.92549,
+          "mean_luma": 0.396179,
+          "min_luma": 0.086275,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_laminated_safety_glass_spiderweb"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/07_laminated_safety_glass_spiderweb.wgsl",
+        "mode": "anim",
+        "png": "/tmp/ceramics_qa/07_laminated_safety_glass_spiderweb_anim.png",
+        "render_ms": 161.71,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.9311,
+          "mean_luma": 0.350212,
+          "min_luma": 0.08578,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_laminated_safety_glass_spiderweb"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "07_laminated_safety_glass_spiderweb",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 6787.55,
+      "total": 6843.06,
+      "validate": 7.1
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/ceramics/wgsl/07_laminated_safety_glass_spiderweb.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.1018,
+      "pct": 0.178
+    }
+  },
+  {
+    "collection": "ceramics",
+    "glsl": "/root/work/glsl-studies/ceramics/lib/08_dichroic_kiln_fused_glass.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/08_dichroic_kiln_fused_glass.wgsl",
+        "mode": "hero",
+        "png": "/tmp/ceramics_qa/08_dichroic_kiln_fused_glass_hero.png",
+        "render_ms": 168.84,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.951557,
+          "mean_luma": 0.443122,
+          "min_luma": 0.083506,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_dichroic_kiln_fused_glass"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/08_dichroic_kiln_fused_glass.wgsl",
+        "mode": "macro",
+        "png": "/tmp/ceramics_qa/08_dichroic_kiln_fused_glass_macro.png",
+        "render_ms": 83.49,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.956863,
+          "mean_luma": 0.744715,
+          "min_luma": 0.07678,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_dichroic_kiln_fused_glass"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/08_dichroic_kiln_fused_glass.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/ceramics_qa/08_dichroic_kiln_fused_glass_grazing.png",
+        "render_ms": 142.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.951557,
+          "mean_luma": 0.350677,
+          "min_luma": 0.083506,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_dichroic_kiln_fused_glass"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/08_dichroic_kiln_fused_glass.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/ceramics_qa/08_dichroic_kiln_fused_glass_backlit.png",
+        "render_ms": 151.28,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.964706,
+          "mean_luma": 0.416052,
+          "min_luma": 0.04287,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_dichroic_kiln_fused_glass"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/08_dichroic_kiln_fused_glass.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/ceramics_qa/08_dichroic_kiln_fused_glass_grayscale.png",
+        "render_ms": 85.63,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.94902,
+          "mean_luma": 0.496244,
+          "min_luma": 0.078431,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_dichroic_kiln_fused_glass"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/08_dichroic_kiln_fused_glass.wgsl",
+        "mode": "anim",
+        "png": "/tmp/ceramics_qa/08_dichroic_kiln_fused_glass_anim.png",
+        "render_ms": 154.77,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.951274,
+          "mean_luma": 0.442883,
+          "min_luma": 0.080151,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_dichroic_kiln_fused_glass"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_dichroic_kiln_fused_glass",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2853.16,
+      "total": 2906.39,
+      "validate": 6.47
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/ceramics/wgsl/08_dichroic_kiln_fused_glass.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.0427,
+      "pct": 0.007
+    }
+  },
+  {
+    "collection": "ceramics",
+    "glsl": "/root/work/glsl-studies/ceramics/lib/09_acid_etched_frosted_glass_stencil.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/09_acid_etched_frosted_glass_stencil.wgsl",
+        "mode": "hero",
+        "png": "/tmp/ceramics_qa/09_acid_etched_frosted_glass_stencil_hero.png",
+        "render_ms": 116.94,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.902264,
+          "mean_luma": 0.542644,
+          "min_luma": 0.132515,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_acid_etched_frosted_glass_stencil"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/09_acid_etched_frosted_glass_stencil.wgsl",
+        "mode": "macro",
+        "png": "/tmp/ceramics_qa/09_acid_etched_frosted_glass_stencil_macro.png",
+        "render_ms": 101.4,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.909824,
+          "mean_luma": 0.687524,
+          "min_luma": 0.163924,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_acid_etched_frosted_glass_stencil"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/09_acid_etched_frosted_glass_stencil.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/ceramics_qa/09_acid_etched_frosted_glass_stencil_grazing.png",
+        "render_ms": 117.74,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.931666,
+          "mean_luma": 0.540342,
+          "min_luma": 0.116829,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_acid_etched_frosted_glass_stencil"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/09_acid_etched_frosted_glass_stencil.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/ceramics_qa/09_acid_etched_frosted_glass_stencil_backlit.png",
+        "render_ms": 105.27,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.929129,
+          "mean_luma": 0.510663,
+          "min_luma": 0.110406,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_acid_etched_frosted_glass_stencil"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/09_acid_etched_frosted_glass_stencil.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/ceramics_qa/09_acid_etched_frosted_glass_stencil_grayscale.png",
+        "render_ms": 65.15,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.898039,
+          "mean_luma": 0.542059,
+          "min_luma": 0.133333,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_acid_etched_frosted_glass_stencil"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/09_acid_etched_frosted_glass_stencil.wgsl",
+        "mode": "anim",
+        "png": "/tmp/ceramics_qa/09_acid_etched_frosted_glass_stencil_anim.png",
+        "render_ms": 103.27,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.910107,
+          "mean_luma": 0.542315,
+          "min_luma": 0.131398,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_acid_etched_frosted_glass_stencil"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "09_acid_etched_frosted_glass_stencil",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2551.29,
+      "total": 2604.93,
+      "validate": 5.53
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/ceramics/wgsl/09_acid_etched_frosted_glass_stencil.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.1029,
+      "pct": 0.011
+    }
+  },
+  {
+    "collection": "ceramics",
+    "glsl": "/root/work/glsl-studies/ceramics/lib/10_ash_glaze_drip_over_raw_clay.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/10_ash_glaze_drip_over_raw_clay.wgsl",
+        "mode": "hero",
+        "png": "/tmp/ceramics_qa/10_ash_glaze_drip_over_raw_clay_hero.png",
+        "render_ms": 131.91,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.890736,
+          "mean_luma": 0.355777,
+          "min_luma": 0.03304,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_ash_glaze_drip_over_raw_clay"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/10_ash_glaze_drip_over_raw_clay.wgsl",
+        "mode": "macro",
+        "png": "/tmp/ceramics_qa/10_ash_glaze_drip_over_raw_clay_macro.png",
+        "render_ms": 163.13,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.887648,
+          "mean_luma": 0.237831,
+          "min_luma": 0.031923,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_ash_glaze_drip_over_raw_clay"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/10_ash_glaze_drip_over_raw_clay.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/ceramics_qa/10_ash_glaze_drip_over_raw_clay_grazing.png",
+        "render_ms": 120.75,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.980943,
+          "mean_luma": 0.312364,
+          "min_luma": 0.032206,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_ash_glaze_drip_over_raw_clay"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/10_ash_glaze_drip_over_raw_clay.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/ceramics_qa/10_ash_glaze_drip_over_raw_clay_backlit.png",
+        "render_ms": 124.39,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0002,
+          "max_luma": 0.999717,
+          "mean_luma": 0.261163,
+          "min_luma": 0.03304,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_ash_glaze_drip_over_raw_clay"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/10_ash_glaze_drip_over_raw_clay.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/ceramics_qa/10_ash_glaze_drip_over_raw_clay_grayscale.png",
+        "render_ms": 70.63,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.87451,
+          "mean_luma": 0.388372,
+          "min_luma": 0.121569,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_ash_glaze_drip_over_raw_clay"
+      },
+      {
+        "collection": "ceramics",
+        "file": "/root/work/glsl-studies/ceramics/wgsl/10_ash_glaze_drip_over_raw_clay.wgsl",
+        "mode": "anim",
+        "png": "/tmp/ceramics_qa/10_ash_glaze_drip_over_raw_clay_anim.png",
+        "render_ms": 120.87,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.890736,
+          "mean_luma": 0.355735,
+          "min_luma": 0.03304,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_ash_glaze_drip_over_raw_clay"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "10_ash_glaze_drip_over_raw_clay",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2432.18,
+      "total": 2482.47,
+      "validate": 6.03
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/ceramics/wgsl/10_ash_glaze_drip_over_raw_clay.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.1238,
+      "pct": 0.014
+    }
+  }
+]

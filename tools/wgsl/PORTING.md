@@ -133,6 +133,12 @@ pow, reflect, round, sign, sin, smoothstep, sqrt, step, tan, transpose`.
   --json /tmp/ice_results.json --out report.md
 ```
 
+The GLSL oracle binds every scalar/vector uniform a study declares, not just
+`uResolution`. Defaults match the WGSL harness hero mode (`uTime=1.2`,
+`uOpen=0`, `uBgColor=-1`, `uLightMode=0`, `uCamMode=0`, `uColorMode=0`); override
+them with `--time`, `--open`, `--bg`, `--light-mode` and `--color-mode`. The
+effective pins are printed to stderr as `PINS [...]`.
+
 ## Platform notes (Pi 4 V3D)
 
 - **256-byte row stride.** V3D only rasterizes the full width when the render

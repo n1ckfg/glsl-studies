@@ -1,0 +1,1360 @@
+[
+  {
+    "collection": "foams",
+    "glsl": "/home/pi/GitHub/glsl-studies/foams/lib/01_soap_suds_plateau_borders.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/01_soap_suds_plateau_borders.wgsl",
+        "mode": "hero",
+        "png": "/tmp/foams_qa/01_soap_suds_plateau_borders_hero.png",
+        "render_ms": 19768.78,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.380277,
+          "min_luma": 0.086841,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_soap_suds_plateau_borders"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/01_soap_suds_plateau_borders.wgsl",
+        "mode": "macro",
+        "png": "/tmp/foams_qa/01_soap_suds_plateau_borders_macro.png",
+        "render_ms": 31489.12,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.916813,
+          "mean_luma": 0.68597,
+          "min_luma": 0.109536,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_soap_suds_plateau_borders"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/01_soap_suds_plateau_borders.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/foams_qa/01_soap_suds_plateau_borders_grazing.png",
+        "render_ms": 19468.18,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.308466,
+          "min_luma": 0.086841,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_soap_suds_plateau_borders"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/01_soap_suds_plateau_borders.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/foams_qa/01_soap_suds_plateau_borders_backlit.png",
+        "render_ms": 18694.55,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.513584,
+          "min_luma": 0.087675,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_soap_suds_plateau_borders"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/01_soap_suds_plateau_borders.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/foams_qa/01_soap_suds_plateau_borders_grayscale.png",
+        "render_ms": 18815.15,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.386001,
+          "min_luma": 0.086275,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_soap_suds_plateau_borders"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/01_soap_suds_plateau_borders.wgsl",
+        "mode": "anim",
+        "png": "/tmp/foams_qa/01_soap_suds_plateau_borders_anim.png",
+        "render_ms": 18976.03,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.38028,
+          "min_luma": 0.086841,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_soap_suds_plateau_borders"
+      }
+    ],
+    "reference": {
+      "mae": 14.0951,
+      "pct": 27.251,
+      "status": "parity_gap",
+      "note": "study uses only the five harness uniforms, so this is a real difference between port and GLSL original"
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "slow": true,
+    "status": "pass",
+    "stem": "01_soap_suds_plateau_borders",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 129174.72,
+      "total": 129384.53,
+      "validate": 138.34
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/foams/wgsl/01_soap_suds_plateau_borders.wgsl"
+  },
+  {
+    "collection": "foams",
+    "glsl": "/root/work/glsl-studies/foams/lib/02_breaking_sea_foam_lace_web.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "foams",
+        "file": "/root/work/glsl-studies/foams/wgsl/02_breaking_sea_foam_lace_web.wgsl",
+        "mode": "hero",
+        "png": "/tmp/foams_qa/02_breaking_sea_foam_lace_web_hero.png",
+        "render_ms": 127.7,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.980392,
+          "mean_luma": 0.519369,
+          "min_luma": 0.248511,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_breaking_sea_foam_lace_web"
+      },
+      {
+        "collection": "foams",
+        "file": "/root/work/glsl-studies/foams/wgsl/02_breaking_sea_foam_lace_web.wgsl",
+        "mode": "macro",
+        "png": "/tmp/foams_qa/02_breaking_sea_foam_lace_web_macro.png",
+        "render_ms": 133.83,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.979842,
+          "mean_luma": 0.673186,
+          "min_luma": 0.292539,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_breaking_sea_foam_lace_web"
+      },
+      {
+        "collection": "foams",
+        "file": "/root/work/glsl-studies/foams/wgsl/02_breaking_sea_foam_lace_web.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/foams_qa/02_breaking_sea_foam_lace_web_grazing.png",
+        "render_ms": 110.9,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.987952,
+          "mean_luma": 0.471291,
+          "min_luma": 0.186316,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_breaking_sea_foam_lace_web"
+      },
+      {
+        "collection": "foams",
+        "file": "/root/work/glsl-studies/foams/wgsl/02_breaking_sea_foam_lace_web.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/foams_qa/02_breaking_sea_foam_lace_web_backlit.png",
+        "render_ms": 111.67,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0025,
+          "max_luma": 1.0,
+          "mean_luma": 0.542225,
+          "min_luma": 0.224981,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_breaking_sea_foam_lace_web"
+      },
+      {
+        "collection": "foams",
+        "file": "/root/work/glsl-studies/foams/wgsl/02_breaking_sea_foam_lace_web.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/foams_qa/02_breaking_sea_foam_lace_web_grayscale.png",
+        "render_ms": 74.78,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.984314,
+          "mean_luma": 0.524173,
+          "min_luma": 0.243137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_breaking_sea_foam_lace_web"
+      },
+      {
+        "collection": "foams",
+        "file": "/root/work/glsl-studies/foams/wgsl/02_breaking_sea_foam_lace_web.wgsl",
+        "mode": "anim",
+        "png": "/tmp/foams_qa/02_breaking_sea_foam_lace_web_anim.png",
+        "render_ms": 119.16,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.972282,
+          "mean_luma": 0.520037,
+          "min_luma": 0.248511,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_breaking_sea_foam_lace_web"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "02_breaking_sea_foam_lace_web",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3395.27,
+      "total": 3448.22,
+      "validate": 4.72
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/foams/wgsl/02_breaking_sea_foam_lace_web.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.2044,
+      "pct": 0.304
+    }
+  },
+  {
+    "collection": "foams",
+    "glsl": "/home/pi/GitHub/glsl-studies/foams/lib/03_open_cell_polyurethane_sponge.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/03_open_cell_polyurethane_sponge.wgsl",
+        "mode": "hero",
+        "png": "/tmp/foams_qa/03_open_cell_polyurethane_sponge_hero.png",
+        "render_ms": 11355.83,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.941995,
+          "mean_luma": 0.745905,
+          "min_luma": 0.172214,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_open_cell_polyurethane_sponge"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/03_open_cell_polyurethane_sponge.wgsl",
+        "mode": "macro",
+        "png": "/tmp/foams_qa/03_open_cell_polyurethane_sponge_macro.png",
+        "render_ms": 15032.04,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.92938,
+          "mean_luma": 0.780438,
+          "min_luma": 0.154593,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_open_cell_polyurethane_sponge"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/03_open_cell_polyurethane_sponge.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/foams_qa/03_open_cell_polyurethane_sponge_grazing.png",
+        "render_ms": 11853.52,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.937522,
+          "mean_luma": 0.726724,
+          "min_luma": 0.185682,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_open_cell_polyurethane_sponge"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/03_open_cell_polyurethane_sponge.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/foams_qa/03_open_cell_polyurethane_sponge_backlit.png",
+        "render_ms": 12129.37,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.953209,
+          "mean_luma": 0.748747,
+          "min_luma": 0.183046,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_open_cell_polyurethane_sponge"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/03_open_cell_polyurethane_sponge.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/foams_qa/03_open_cell_polyurethane_sponge_grayscale.png",
+        "render_ms": 11165.38,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.937255,
+          "mean_luma": 0.748806,
+          "min_luma": 0.168627,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_open_cell_polyurethane_sponge"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/03_open_cell_polyurethane_sponge.wgsl",
+        "mode": "anim",
+        "png": "/tmp/foams_qa/03_open_cell_polyurethane_sponge_anim.png",
+        "render_ms": 11282.93,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.944799,
+          "mean_luma": 0.745797,
+          "min_luma": 0.180057,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_open_cell_polyurethane_sponge"
+      }
+    ],
+    "reference": {
+      "mae": 0.2844,
+      "pct": 0.482
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "slow": true,
+    "status": "pass",
+    "stem": "03_open_cell_polyurethane_sponge",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 73361.8,
+      "total": 73441.72,
+      "validate": 9.26
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/foams/wgsl/03_open_cell_polyurethane_sponge.wgsl"
+  },
+  {
+    "collection": "foams",
+    "glsl": "/root/work/glsl-studies/foams/lib/04_volcanic_pumice_vesicles.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "foams",
+        "file": "/root/work/glsl-studies/foams/wgsl/04_volcanic_pumice_vesicles.wgsl",
+        "mode": "hero",
+        "png": "/tmp/foams_qa/04_volcanic_pumice_vesicles_hero.png",
+        "render_ms": 141.53,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.952658,
+          "mean_luma": 0.425667,
+          "min_luma": 0.054351,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_volcanic_pumice_vesicles"
+      },
+      {
+        "collection": "foams",
+        "file": "/root/work/glsl-studies/foams/wgsl/04_volcanic_pumice_vesicles.wgsl",
+        "mode": "macro",
+        "png": "/tmp/foams_qa/04_volcanic_pumice_vesicles_macro.png",
+        "render_ms": 161.97,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.952658,
+          "mean_luma": 0.644904,
+          "min_luma": 0.090747,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_volcanic_pumice_vesicles"
+      },
+      {
+        "collection": "foams",
+        "file": "/root/work/glsl-studies/foams/wgsl/04_volcanic_pumice_vesicles.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/foams_qa/04_volcanic_pumice_vesicles_grazing.png",
+        "render_ms": 125.98,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.938639,
+          "mean_luma": 0.34165,
+          "min_luma": 0.047342,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_volcanic_pumice_vesicles"
+      },
+      {
+        "collection": "foams",
+        "file": "/root/work/glsl-studies/foams/wgsl/04_volcanic_pumice_vesicles.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/foams_qa/04_volcanic_pumice_vesicles_backlit.png",
+        "render_ms": 132.31,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.988235,
+          "mean_luma": 0.779357,
+          "min_luma": 0.065833,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_volcanic_pumice_vesicles"
+      },
+      {
+        "collection": "foams",
+        "file": "/root/work/glsl-studies/foams/wgsl/04_volcanic_pumice_vesicles.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/foams_qa/04_volcanic_pumice_vesicles_grayscale.png",
+        "render_ms": 86.21,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.94902,
+          "mean_luma": 0.429156,
+          "min_luma": 0.05098,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_volcanic_pumice_vesicles"
+      },
+      {
+        "collection": "foams",
+        "file": "/root/work/glsl-studies/foams/wgsl/04_volcanic_pumice_vesicles.wgsl",
+        "mode": "anim",
+        "png": "/tmp/foams_qa/04_volcanic_pumice_vesicles_anim.png",
+        "render_ms": 128.43,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.94902,
+          "mean_luma": 0.42035,
+          "min_luma": 0.054351,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_volcanic_pumice_vesicles"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "04_volcanic_pumice_vesicles",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2382.06,
+      "total": 2446.85,
+      "validate": 4.79
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/foams/wgsl/04_volcanic_pumice_vesicles.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.4767,
+      "pct": 0.861
+    }
+  },
+  {
+    "collection": "foams",
+    "glsl": "/home/pi/GitHub/glsl-studies/foams/lib/05_natural_cork_lenticels_and_cells.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/05_natural_cork_lenticels_and_cells.wgsl",
+        "mode": "hero",
+        "png": "/tmp/foams_qa/05_natural_cork_lenticels_and_cells_hero.png",
+        "render_ms": 3525.65,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.927079,
+          "mean_luma": 0.687798,
+          "min_luma": 0.072487,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_natural_cork_lenticels_and_cells"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/05_natural_cork_lenticels_and_cells.wgsl",
+        "mode": "macro",
+        "png": "/tmp/foams_qa/05_natural_cork_lenticels_and_cells_macro.png",
+        "render_ms": 8184.81,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.876351,
+          "mean_luma": 0.510405,
+          "min_luma": 0.08647,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_natural_cork_lenticels_and_cells"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/05_natural_cork_lenticels_and_cells.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/foams_qa/05_natural_cork_lenticels_and_cells_grazing.png",
+        "render_ms": 3097.63,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.938293,
+          "mean_luma": 0.643159,
+          "min_luma": 0.071653,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_natural_cork_lenticels_and_cells"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/05_natural_cork_lenticels_and_cells.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/foams_qa/05_natural_cork_lenticels_and_cells_backlit.png",
+        "render_ms": 3128.85,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.911676,
+          "mean_luma": 0.649692,
+          "min_luma": 0.07137,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_natural_cork_lenticels_and_cells"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/05_natural_cork_lenticels_and_cells.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/foams_qa/05_natural_cork_lenticels_and_cells_grayscale.png",
+        "render_ms": 3046.53,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.92549,
+          "mean_luma": 0.694743,
+          "min_luma": 0.07451,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_natural_cork_lenticels_and_cells"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/05_natural_cork_lenticels_and_cells.wgsl",
+        "mode": "anim",
+        "png": "/tmp/foams_qa/05_natural_cork_lenticels_and_cells_anim.png",
+        "render_ms": 3346.3,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.927079,
+          "mean_luma": 0.687798,
+          "min_luma": 0.072487,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_natural_cork_lenticels_and_cells"
+      }
+    ],
+    "reference": {
+      "mae": 0.0453,
+      "pct": 0.003
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "05_natural_cork_lenticels_and_cells",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 24870.94,
+      "total": 24952.45,
+      "validate": 11.42
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/foams/wgsl/05_natural_cork_lenticels_and_cells.wgsl"
+  },
+  {
+    "collection": "foams",
+    "glsl": "/home/pi/GitHub/glsl-studies/foams/lib/06_silica_aerogel_rayleigh_haze.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/06_silica_aerogel_rayleigh_haze.wgsl",
+        "mode": "hero",
+        "png": "/tmp/foams_qa/06_silica_aerogel_rayleigh_haze_hero.png",
+        "render_ms": 1525.85,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.94535,
+          "mean_luma": 0.508952,
+          "min_luma": 0.082353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_silica_aerogel_rayleigh_haze"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/06_silica_aerogel_rayleigh_haze.wgsl",
+        "mode": "macro",
+        "png": "/tmp/foams_qa/06_silica_aerogel_rayleigh_haze_macro.png",
+        "render_ms": 2199.16,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.948721,
+          "mean_luma": 0.622577,
+          "min_luma": 0.086275,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_silica_aerogel_rayleigh_haze"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/06_silica_aerogel_rayleigh_haze.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/foams_qa/06_silica_aerogel_rayleigh_haze_grazing.png",
+        "render_ms": 1544.54,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.926277,
+          "mean_luma": 0.445787,
+          "min_luma": 0.078715,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_silica_aerogel_rayleigh_haze"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/06_silica_aerogel_rayleigh_haze.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/foams_qa/06_silica_aerogel_rayleigh_haze_backlit.png",
+        "render_ms": 1529.69,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.956013,
+          "mean_luma": 0.523434,
+          "min_luma": 0.08347,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_silica_aerogel_rayleigh_haze"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/06_silica_aerogel_rayleigh_haze.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/foams_qa/06_silica_aerogel_rayleigh_haze_grayscale.png",
+        "render_ms": 1395.23,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.937255,
+          "mean_luma": 0.480154,
+          "min_luma": 0.078431,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_silica_aerogel_rayleigh_haze"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/06_silica_aerogel_rayleigh_haze.wgsl",
+        "mode": "anim",
+        "png": "/tmp/foams_qa/06_silica_aerogel_rayleigh_haze_anim.png",
+        "render_ms": 1519.01,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.94535,
+          "mean_luma": 0.509047,
+          "min_luma": 0.082353,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_silica_aerogel_rayleigh_haze"
+      }
+    ],
+    "reference": {
+      "mae": 0.0271,
+      "pct": 0.0
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "06_silica_aerogel_rayleigh_haze",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 10248.68,
+      "total": 10329.19,
+      "validate": 10.23
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/foams/wgsl/06_silica_aerogel_rayleigh_haze.wgsl"
+  },
+  {
+    "collection": "foams",
+    "glsl": "/root/work/glsl-studies/foams/lib/07_polystyrene_expanded_bead_foam.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "foams",
+        "file": "/root/work/glsl-studies/foams/wgsl/07_polystyrene_expanded_bead_foam.wgsl",
+        "mode": "hero",
+        "png": "/tmp/foams_qa/07_polystyrene_expanded_bead_foam_hero.png",
+        "render_ms": 150.3,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.94902,
+          "mean_luma": 0.522195,
+          "min_luma": 0.106449,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_polystyrene_expanded_bead_foam"
+      },
+      {
+        "collection": "foams",
+        "file": "/root/work/glsl-studies/foams/wgsl/07_polystyrene_expanded_bead_foam.wgsl",
+        "mode": "macro",
+        "png": "/tmp/foams_qa/07_polystyrene_expanded_bead_foam_macro.png",
+        "render_ms": 170.47,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.944547,
+          "mean_luma": 0.723861,
+          "min_luma": 0.116829,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_polystyrene_expanded_bead_foam"
+      },
+      {
+        "collection": "foams",
+        "file": "/root/work/glsl-studies/foams/wgsl/07_polystyrene_expanded_bead_foam.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/foams_qa/07_polystyrene_expanded_bead_foam_grazing.png",
+        "render_ms": 141.71,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.937255,
+          "mean_luma": 0.493019,
+          "min_luma": 0.108986,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_polystyrene_expanded_bead_foam"
+      },
+      {
+        "collection": "foams",
+        "file": "/root/work/glsl-studies/foams/wgsl/07_polystyrene_expanded_bead_foam.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/foams_qa/07_polystyrene_expanded_bead_foam_backlit.png",
+        "render_ms": 151.98,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.981226,
+          "mean_luma": 0.53419,
+          "min_luma": 0.06695,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_polystyrene_expanded_bead_foam"
+      },
+      {
+        "collection": "foams",
+        "file": "/root/work/glsl-studies/foams/wgsl/07_polystyrene_expanded_bead_foam.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/foams_qa/07_polystyrene_expanded_bead_foam_grayscale.png",
+        "render_ms": 99.71,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.94902,
+          "mean_luma": 0.520947,
+          "min_luma": 0.101961,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_polystyrene_expanded_bead_foam"
+      },
+      {
+        "collection": "foams",
+        "file": "/root/work/glsl-studies/foams/wgsl/07_polystyrene_expanded_bead_foam.wgsl",
+        "mode": "anim",
+        "png": "/tmp/foams_qa/07_polystyrene_expanded_bead_foam_anim.png",
+        "render_ms": 139.15,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.94902,
+          "mean_luma": 0.522195,
+          "min_luma": 0.106449,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_polystyrene_expanded_bead_foam"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "07_polystyrene_expanded_bead_foam",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2505.07,
+      "total": 2559.93,
+      "validate": 6.63
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/foams/wgsl/07_polystyrene_expanded_bead_foam.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.2558,
+      "pct": 0.425
+    }
+  },
+  {
+    "collection": "foams",
+    "glsl": "/home/pi/GitHub/glsl-studies/foams/lib/08_oil_in_water_emulsion_droplets.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/08_oil_in_water_emulsion_droplets.wgsl",
+        "mode": "hero",
+        "png": "/tmp/foams_qa/08_oil_in_water_emulsion_droplets_hero.png",
+        "render_ms": 722.98,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.949004,
+          "mean_luma": 0.486041,
+          "min_luma": 0.150285,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_oil_in_water_emulsion_droplets"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/08_oil_in_water_emulsion_droplets.wgsl",
+        "mode": "macro",
+        "png": "/tmp/foams_qa/08_oil_in_water_emulsion_droplets_macro.png",
+        "render_ms": 1405.37,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.950121,
+          "mean_luma": 0.439801,
+          "min_luma": 0.159039,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_oil_in_water_emulsion_droplets"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/08_oil_in_water_emulsion_droplets.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/foams_qa/08_oil_in_water_emulsion_droplets_grazing.png",
+        "render_ms": 710.72,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.956863,
+          "mean_luma": 0.376116,
+          "min_luma": 0.102527,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_oil_in_water_emulsion_droplets"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/08_oil_in_water_emulsion_droplets.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/foams_qa/08_oil_in_water_emulsion_droplets_backlit.png",
+        "render_ms": 634.04,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.956863,
+          "mean_luma": 0.797844,
+          "min_luma": 0.184015,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_oil_in_water_emulsion_droplets"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/08_oil_in_water_emulsion_droplets.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/foams_qa/08_oil_in_water_emulsion_droplets_grayscale.png",
+        "render_ms": 600.55,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.956863,
+          "mean_luma": 0.509396,
+          "min_luma": 0.14902,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_oil_in_water_emulsion_droplets"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/08_oil_in_water_emulsion_droplets.wgsl",
+        "mode": "anim",
+        "png": "/tmp/foams_qa/08_oil_in_water_emulsion_droplets_anim.png",
+        "render_ms": 774.59,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.949004,
+          "mean_luma": 0.486266,
+          "min_luma": 0.15258,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_oil_in_water_emulsion_droplets"
+      }
+    ],
+    "reference": {
+      "mae": 0.1845,
+      "pct": 0.415
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_oil_in_water_emulsion_droplets",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 5384.34,
+      "total": 5471.24,
+      "validate": 13.56
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/foams/wgsl/08_oil_in_water_emulsion_droplets.wgsl"
+  },
+  {
+    "collection": "foams",
+    "glsl": "/home/pi/GitHub/glsl-studies/foams/lib/09_acoustic_wedge_micro_foam.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/09_acoustic_wedge_micro_foam.wgsl",
+        "mode": "hero",
+        "png": "/tmp/foams_qa/09_acoustic_wedge_micro_foam_hero.png",
+        "render_ms": 759.25,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.787952,
+          "mean_luma": 0.599628,
+          "min_luma": 0.089362,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_acoustic_wedge_micro_foam"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/09_acoustic_wedge_micro_foam.wgsl",
+        "mode": "macro",
+        "png": "/tmp/foams_qa/09_acoustic_wedge_micro_foam_macro.png",
+        "render_ms": 1815.55,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.737255,
+          "mean_luma": 0.253788,
+          "min_luma": 0.090196,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_acoustic_wedge_micro_foam"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/09_acoustic_wedge_micro_foam.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/foams_qa/09_acoustic_wedge_micro_foam_grazing.png",
+        "render_ms": 665.43,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.694118,
+          "mean_luma": 0.52155,
+          "min_luma": 0.089362,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_acoustic_wedge_micro_foam"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/09_acoustic_wedge_micro_foam.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/foams_qa/09_acoustic_wedge_micro_foam_backlit.png",
+        "render_ms": 705.03,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.760784,
+          "mean_luma": 0.581913,
+          "min_luma": 0.086275,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_acoustic_wedge_micro_foam"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/09_acoustic_wedge_micro_foam.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/foams_qa/09_acoustic_wedge_micro_foam_grayscale.png",
+        "render_ms": 635.69,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.780392,
+          "mean_luma": 0.59618,
+          "min_luma": 0.090196,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_acoustic_wedge_micro_foam"
+      },
+      {
+        "collection": "foams",
+        "file": "/home/pi/GitHub/glsl-studies/foams/wgsl/09_acoustic_wedge_micro_foam.wgsl",
+        "mode": "anim",
+        "png": "/tmp/foams_qa/09_acoustic_wedge_micro_foam_anim.png",
+        "render_ms": 660.49,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.787952,
+          "mean_luma": 0.599535,
+          "min_luma": 0.090196,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_acoustic_wedge_micro_foam"
+      }
+    ],
+    "reference": {
+      "mae": 0.0334,
+      "pct": 0.002
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "09_acoustic_wedge_micro_foam",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 5797.67,
+      "total": 5874.75,
+      "validate": 9.6
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/foams/wgsl/09_acoustic_wedge_micro_foam.wgsl"
+  },
+  {
+    "collection": "foams",
+    "glsl": "/root/work/glsl-studies/foams/lib/10_cappuccino_microfoam_drainage.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "foams",
+        "file": "/root/work/glsl-studies/foams/wgsl/10_cappuccino_microfoam_drainage.wgsl",
+        "mode": "hero",
+        "png": "/tmp/foams_qa/10_cappuccino_microfoam_drainage_hero.png",
+        "render_ms": 121.71,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.878683,
+          "mean_luma": 0.533281,
+          "min_luma": 0.09772,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_cappuccino_microfoam_drainage"
+      },
+      {
+        "collection": "foams",
+        "file": "/root/work/glsl-studies/foams/wgsl/10_cappuccino_microfoam_drainage.wgsl",
+        "mode": "macro",
+        "png": "/tmp/foams_qa/10_cappuccino_microfoam_drainage_macro.png",
+        "render_ms": 123.5,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.880067,
+          "mean_luma": 0.739894,
+          "min_luma": 0.216787,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_cappuccino_microfoam_drainage"
+      },
+      {
+        "collection": "foams",
+        "file": "/root/work/glsl-studies/foams/wgsl/10_cappuccino_microfoam_drainage.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/foams_qa/10_cappuccino_microfoam_drainage_grazing.png",
+        "render_ms": 102.97,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.898857,
+          "mean_luma": 0.41691,
+          "min_luma": 0.090196,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_cappuccino_microfoam_drainage"
+      },
+      {
+        "collection": "foams",
+        "file": "/root/work/glsl-studies/foams/wgsl/10_cappuccino_microfoam_drainage.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/foams_qa/10_cappuccino_microfoam_drainage_backlit.png",
+        "render_ms": 101.98,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.914544,
+          "mean_luma": 0.644575,
+          "min_luma": 0.150121,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_cappuccino_microfoam_drainage"
+      },
+      {
+        "collection": "foams",
+        "file": "/root/work/glsl-studies/foams/wgsl/10_cappuccino_microfoam_drainage.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/foams_qa/10_cappuccino_microfoam_drainage_grayscale.png",
+        "render_ms": 72.55,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.878431,
+          "mean_luma": 0.528828,
+          "min_luma": 0.098039,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_cappuccino_microfoam_drainage"
+      },
+      {
+        "collection": "foams",
+        "file": "/root/work/glsl-studies/foams/wgsl/10_cappuccino_microfoam_drainage.wgsl",
+        "mode": "anim",
+        "png": "/tmp/foams_qa/10_cappuccino_microfoam_drainage_anim.png",
+        "render_ms": 110.52,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.878683,
+          "mean_luma": 0.533317,
+          "min_luma": 0.09772,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_cappuccino_microfoam_drainage"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "10_cappuccino_microfoam_drainage",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2705.19,
+      "total": 2759.19,
+      "validate": 6.3
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/foams/wgsl/10_cappuccino_microfoam_drainage.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.0448,
+      "pct": 0.015
+    }
+  }
+]

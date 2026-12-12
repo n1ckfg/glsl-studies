@@ -128,7 +128,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/01_agate_slice_with_bands_growing_inward_from_a_cavity.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/01_agate_slice_with_bands_growing_inward_from_a_cavity.wgsl",
+    "reference": {
+      "mae": 0.0179,
+      "pct": 0.001
+    }
   },
   {
     "collection": "minerals",
@@ -259,7 +263,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/02_quartz_points_lining_a_geode.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/02_quartz_points_lining_a_geode.wgsl",
+    "reference": {
+      "mae": 0.0159,
+      "pct": 0.009
+    }
   },
   {
     "collection": "minerals",
@@ -390,7 +398,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/03_splitting_mica_sheets.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/03_splitting_mica_sheets.wgsl",
+    "reference": {
+      "mae": 0.013,
+      "pct": 0.0
+    }
   },
   {
     "collection": "minerals",
@@ -521,7 +533,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/04_intergrown_pyrite_cubes.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/04_intergrown_pyrite_cubes.wgsl",
+    "reference": {
+      "mae": 0.0324,
+      "pct": 0.026
+    }
   },
   {
     "collection": "minerals",
@@ -652,7 +668,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/05_porous_travertine.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/05_porous_travertine.wgsl",
+    "reference": {
+      "mae": 0.0176,
+      "pct": 0.001
+    }
   },
   {
     "collection": "minerals",
@@ -783,23 +803,147 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/06_interlocking_granite_grains.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/06_interlocking_granite_grains.wgsl",
+    "reference": {
+      "mae": 0.0196,
+      "pct": 0.014
+    }
   },
   {
     "collection": "minerals",
-    "glsl": "/home/pi/GitHub/glsl-studies/minerals/lib/07_garnet_crystals_embedded_in_schist.glsl",
+    "glsl": "/root/work/glsl-studies/minerals/lib/07_garnet_crystals_embedded_in_schist.glsl",
     "glsl_message": "",
     "glsl_ok": true,
-    "green": false,
-    "modes": [],
-    "status": "missing",
+    "green": true,
+    "modes": [
+      {
+        "collection": "minerals",
+        "file": "/root/work/glsl-studies/minerals/wgsl/07_garnet_crystals_embedded_in_schist.wgsl",
+        "mode": "hero",
+        "png": "/tmp/minerals_qa/07_garnet_crystals_embedded_in_schist_hero.png",
+        "render_ms": 162.19,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.80832,
+          "mean_luma": 0.251334,
+          "min_luma": 0.045078,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_garnet_crystals_embedded_in_schist"
+      },
+      {
+        "collection": "minerals",
+        "file": "/root/work/glsl-studies/minerals/wgsl/07_garnet_crystals_embedded_in_schist.wgsl",
+        "mode": "macro",
+        "png": "/tmp/minerals_qa/07_garnet_crystals_embedded_in_schist_macro.png",
+        "render_ms": 148.01,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.80832,
+          "mean_luma": 0.251334,
+          "min_luma": 0.045078,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_garnet_crystals_embedded_in_schist"
+      },
+      {
+        "collection": "minerals",
+        "file": "/root/work/glsl-studies/minerals/wgsl/07_garnet_crystals_embedded_in_schist.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/minerals_qa/07_garnet_crystals_embedded_in_schist_grazing.png",
+        "render_ms": 152.59,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.80832,
+          "mean_luma": 0.251334,
+          "min_luma": 0.045078,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_garnet_crystals_embedded_in_schist"
+      },
+      {
+        "collection": "minerals",
+        "file": "/root/work/glsl-studies/minerals/wgsl/07_garnet_crystals_embedded_in_schist.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/minerals_qa/07_garnet_crystals_embedded_in_schist_backlit.png",
+        "render_ms": 152.31,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.80832,
+          "mean_luma": 0.251334,
+          "min_luma": 0.045078,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_garnet_crystals_embedded_in_schist"
+      },
+      {
+        "collection": "minerals",
+        "file": "/root/work/glsl-studies/minerals/wgsl/07_garnet_crystals_embedded_in_schist.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/minerals_qa/07_garnet_crystals_embedded_in_schist_grayscale.png",
+        "render_ms": 110.25,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.807843,
+          "mean_luma": 0.251254,
+          "min_luma": 0.047059,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_garnet_crystals_embedded_in_schist"
+      },
+      {
+        "collection": "minerals",
+        "file": "/root/work/glsl-studies/minerals/wgsl/07_garnet_crystals_embedded_in_schist.wgsl",
+        "mode": "anim",
+        "png": "/tmp/minerals_qa/07_garnet_crystals_embedded_in_schist_anim.png",
+        "render_ms": 153.58,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.80832,
+          "mean_luma": 0.251244,
+          "min_luma": 0.045078,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_garnet_crystals_embedded_in_schist"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
     "stem": "07_garnet_crystals_embedded_in_schist",
+    "subset_green": true,
     "timings_ms": {
-      "total": 59.98
+      "render": 3549.43,
+      "total": 3586.98,
+      "validate": 2.8
     },
     "validate_error": "",
-    "validate_ok": false,
-    "wgsl": null
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/minerals/wgsl/07_garnet_crystals_embedded_in_schist.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.0355,
+      "pct": 0.0
+    }
   },
   {
     "collection": "minerals",
@@ -930,7 +1074,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/08_fossil_fragments_in_a_limestone_cut.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/08_fossil_fragments_in_a_limestone_cut.wgsl",
+    "reference": {
+      "mae": 0.0125,
+      "pct": 0.0
+    }
   },
   {
     "collection": "minerals",
@@ -1061,7 +1209,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/09_crossed_metal_bands_in_an_etched_meteorite.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/09_crossed_metal_bands_in_an_etched_meteorite.wgsl",
+    "reference": {
+      "mae": 0.0343,
+      "pct": 0.001
+    }
   },
   {
     "collection": "minerals",
@@ -1192,7 +1344,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/10_branching_manganese_stains.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/10_branching_manganese_stains.wgsl",
+    "reference": {
+      "mae": 0.8094,
+      "pct": 3.267
+    }
   },
   {
     "collection": "minerals",
@@ -1323,7 +1479,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/11_oriented_inclusions_producing_a_star_sapphire.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/11_oriented_inclusions_producing_a_star_sapphire.wgsl",
+    "reference": {
+      "mae": 0.0502,
+      "pct": 0.0
+    }
   },
   {
     "collection": "minerals",
@@ -1455,7 +1615,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/12_quartz_cluster.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/12_quartz_cluster.wgsl",
+    "reference": {
+      "mae": 0.0585,
+      "pct": 0.099
+    }
   },
   {
     "collection": "minerals",
@@ -1586,7 +1750,11 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/13_bismuth_hopper_crystal.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/13_bismuth_hopper_crystal.wgsl",
+    "reference": {
+      "mae": 0.1088,
+      "pct": 0.001
+    }
   },
   {
     "collection": "minerals",
@@ -1717,6 +1885,10 @@
     },
     "validate_error": "",
     "validate_ok": true,
-    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/14_labradorite.wgsl"
+    "wgsl": "/home/pi/GitHub/glsl-studies/minerals/wgsl/14_labradorite.wgsl",
+    "reference": {
+      "mae": 0.0302,
+      "pct": 0.015
+    }
   }
 ]

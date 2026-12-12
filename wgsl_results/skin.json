@@ -1,0 +1,1358 @@
+[
+  {
+    "collection": "skin",
+    "glsl": "/root/work/glsl-studies/skin/lib/01_skin_microrelief_and_pores.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/01_skin_microrelief_and_pores.wgsl",
+        "mode": "hero",
+        "png": "/tmp/skin_qa/01_skin_microrelief_and_pores_hero.png",
+        "render_ms": 653.18,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.856219,
+          "mean_luma": 0.577999,
+          "min_luma": 0.200921,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_skin_microrelief_and_pores"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/01_skin_microrelief_and_pores.wgsl",
+        "mode": "macro",
+        "png": "/tmp/skin_qa/01_skin_microrelief_and_pores_macro.png",
+        "render_ms": 197.18,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.864078,
+          "mean_luma": 0.726824,
+          "min_luma": 0.205676,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_skin_microrelief_and_pores"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/01_skin_microrelief_and_pores.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/skin_qa/01_skin_microrelief_and_pores_grazing.png",
+        "render_ms": 165.93,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.902134,
+          "mean_luma": 0.539514,
+          "min_luma": 0.182198,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_skin_microrelief_and_pores"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/01_skin_microrelief_and_pores.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/skin_qa/01_skin_microrelief_and_pores_backlit.png",
+        "render_ms": 152.06,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.962719,
+          "mean_luma": 0.460991,
+          "min_luma": 0.138778,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_skin_microrelief_and_pores"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/01_skin_microrelief_and_pores.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/skin_qa/01_skin_microrelief_and_pores_grayscale.png",
+        "render_ms": 100.68,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.866667,
+          "mean_luma": 0.598998,
+          "min_luma": 0.203922,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_skin_microrelief_and_pores"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/01_skin_microrelief_and_pores.wgsl",
+        "mode": "anim",
+        "png": "/tmp/skin_qa/01_skin_microrelief_and_pores_anim.png",
+        "render_ms": 175.19,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.860424,
+          "mean_luma": 0.578003,
+          "min_luma": 0.200921,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "01_skin_microrelief_and_pores"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "01_skin_microrelief_and_pores",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 5891.4,
+      "total": 5999.97,
+      "validate": 59.64
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/skin/wgsl/01_skin_microrelief_and_pores.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.15,
+      "pct": 0.022
+    }
+  },
+  {
+    "collection": "skin",
+    "glsl": "/home/pi/GitHub/glsl-studies/skin/lib/02_knuckle_flexion_creases.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "skin",
+        "file": "/home/pi/GitHub/glsl-studies/skin/wgsl/02_knuckle_flexion_creases.wgsl",
+        "mode": "hero",
+        "png": "/tmp/skin_qa/02_knuckle_flexion_creases_hero.png",
+        "render_ms": 2298.49,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.807704,
+          "mean_luma": 0.513357,
+          "min_luma": 0.235999,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_knuckle_flexion_creases"
+      },
+      {
+        "collection": "skin",
+        "file": "/home/pi/GitHub/glsl-studies/skin/wgsl/02_knuckle_flexion_creases.wgsl",
+        "mode": "macro",
+        "png": "/tmp/skin_qa/02_knuckle_flexion_creases_macro.png",
+        "render_ms": 1940.29,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.802917,
+          "mean_luma": 0.609586,
+          "min_luma": 0.376219,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_knuckle_flexion_creases"
+      },
+      {
+        "collection": "skin",
+        "file": "/home/pi/GitHub/glsl-studies/skin/wgsl/02_knuckle_flexion_creases.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/skin_qa/02_knuckle_flexion_creases_grazing.png",
+        "render_ms": 1548.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.848025,
+          "mean_luma": 0.525126,
+          "min_luma": 0.195862,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_knuckle_flexion_creases"
+      },
+      {
+        "collection": "skin",
+        "file": "/home/pi/GitHub/glsl-studies/skin/wgsl/02_knuckle_flexion_creases.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/skin_qa/02_knuckle_flexion_creases_backlit.png",
+        "render_ms": 1404.42,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.924034,
+          "mean_luma": 0.420781,
+          "min_luma": 0.122258,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_knuckle_flexion_creases"
+      },
+      {
+        "collection": "skin",
+        "file": "/home/pi/GitHub/glsl-studies/skin/wgsl/02_knuckle_flexion_creases.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/skin_qa/02_knuckle_flexion_creases_grayscale.png",
+        "render_ms": 1338.06,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.788235,
+          "mean_luma": 0.538573,
+          "min_luma": 0.2,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_knuckle_flexion_creases"
+      },
+      {
+        "collection": "skin",
+        "file": "/home/pi/GitHub/glsl-studies/skin/wgsl/02_knuckle_flexion_creases.wgsl",
+        "mode": "anim",
+        "png": "/tmp/skin_qa/02_knuckle_flexion_creases_anim.png",
+        "render_ms": 1522.89,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.807704,
+          "mean_luma": 0.513352,
+          "min_luma": 0.235165,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "02_knuckle_flexion_creases"
+      }
+    ],
+    "reference": {
+      "mae": 0.0486,
+      "pct": 0.008
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "02_knuckle_flexion_creases",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 11987.16,
+      "total": 12203.44,
+      "validate": 144.45
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/skin/wgsl/02_knuckle_flexion_creases.wgsl"
+  },
+  {
+    "collection": "skin",
+    "glsl": "/root/work/glsl-studies/skin/lib/03_fingernail_plate_and_cuticle.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/03_fingernail_plate_and_cuticle.wgsl",
+        "mode": "hero",
+        "png": "/tmp/skin_qa/03_fingernail_plate_and_cuticle_hero.png",
+        "render_ms": 165.83,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.906417,
+          "mean_luma": 0.541896,
+          "min_luma": 0.12318,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_fingernail_plate_and_cuticle"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/03_fingernail_plate_and_cuticle.wgsl",
+        "mode": "macro",
+        "png": "/tmp/skin_qa/03_fingernail_plate_and_cuticle_macro.png",
+        "render_ms": 114.6,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.866898,
+          "mean_luma": 0.723862,
+          "min_luma": 0.109747,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_fingernail_plate_and_cuticle"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/03_fingernail_plate_and_cuticle.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/skin_qa/03_fingernail_plate_and_cuticle_grazing.png",
+        "render_ms": 142.88,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.953476,
+          "mean_luma": 0.416453,
+          "min_luma": 0.110602,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_fingernail_plate_and_cuticle"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/03_fingernail_plate_and_cuticle.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/skin_qa/03_fingernail_plate_and_cuticle_backlit.png",
+        "render_ms": 153.64,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.935504,
+          "mean_luma": 0.447673,
+          "min_luma": 0.091297,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_fingernail_plate_and_cuticle"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/03_fingernail_plate_and_cuticle.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/skin_qa/03_fingernail_plate_and_cuticle_grayscale.png",
+        "render_ms": 55.89,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.901961,
+          "mean_luma": 0.563446,
+          "min_luma": 0.133333,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_fingernail_plate_and_cuticle"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/03_fingernail_plate_and_cuticle.wgsl",
+        "mode": "anim",
+        "png": "/tmp/skin_qa/03_fingernail_plate_and_cuticle_anim.png",
+        "render_ms": 154.31,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.906417,
+          "mean_luma": 0.541896,
+          "min_luma": 0.12318,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "03_fingernail_plate_and_cuticle"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "03_fingernail_plate_and_cuticle",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 2073.73,
+      "total": 2121.34,
+      "validate": 7.7
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/skin/wgsl/03_fingernail_plate_and_cuticle.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.207,
+      "pct": 0.001
+    }
+  },
+  {
+    "collection": "skin",
+    "glsl": "/home/pi/GitHub/glsl-studies/skin/lib/04_goosebumps_piloerection.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "skin",
+        "file": "/home/pi/GitHub/glsl-studies/skin/wgsl/04_goosebumps_piloerection.wgsl",
+        "mode": "hero",
+        "png": "/tmp/skin_qa/04_goosebumps_piloerection_hero.png",
+        "render_ms": 7005.95,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.918135,
+          "mean_luma": 0.518341,
+          "min_luma": 0.121218,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_goosebumps_piloerection"
+      },
+      {
+        "collection": "skin",
+        "file": "/home/pi/GitHub/glsl-studies/skin/wgsl/04_goosebumps_piloerection.wgsl",
+        "mode": "macro",
+        "png": "/tmp/skin_qa/04_goosebumps_piloerection_macro.png",
+        "render_ms": 16910.92,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.94168,
+          "mean_luma": 0.612873,
+          "min_luma": 0.145565,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_goosebumps_piloerection"
+      },
+      {
+        "collection": "skin",
+        "file": "/home/pi/GitHub/glsl-studies/skin/wgsl/04_goosebumps_piloerection.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/skin_qa/04_goosebumps_piloerection_grazing.png",
+        "render_ms": 7324.23,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.910842,
+          "mean_luma": 0.44545,
+          "min_luma": 0.170438,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_goosebumps_piloerection"
+      },
+      {
+        "collection": "skin",
+        "file": "/home/pi/GitHub/glsl-studies/skin/wgsl/04_goosebumps_piloerection.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/skin_qa/04_goosebumps_piloerection_backlit.png",
+        "render_ms": 7989.03,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.983999,
+          "mean_luma": 0.456445,
+          "min_luma": 0.152391,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_goosebumps_piloerection"
+      },
+      {
+        "collection": "skin",
+        "file": "/home/pi/GitHub/glsl-studies/skin/wgsl/04_goosebumps_piloerection.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/skin_qa/04_goosebumps_piloerection_grayscale.png",
+        "render_ms": 6662.46,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.909804,
+          "mean_luma": 0.538072,
+          "min_luma": 0.098039,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_goosebumps_piloerection"
+      },
+      {
+        "collection": "skin",
+        "file": "/home/pi/GitHub/glsl-studies/skin/wgsl/04_goosebumps_piloerection.wgsl",
+        "mode": "anim",
+        "png": "/tmp/skin_qa/04_goosebumps_piloerection_anim.png",
+        "render_ms": 6996.46,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.92234,
+          "mean_luma": 0.518317,
+          "min_luma": 0.121218,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "04_goosebumps_piloerection"
+      }
+    ],
+    "reference": {
+      "mae": 0.0736,
+      "pct": 0.007
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "04_goosebumps_piloerection",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 53425.28,
+      "total": 53511.27,
+      "validate": 11.97
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/skin/wgsl/04_goosebumps_piloerection.wgsl"
+  },
+  {
+    "collection": "skin",
+    "glsl": "/root/work/glsl-studies/skin/lib/05_subdermal_veins_under_thin_skin.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/05_subdermal_veins_under_thin_skin.wgsl",
+        "mode": "hero",
+        "png": "/tmp/skin_qa/05_subdermal_veins_under_thin_skin_hero.png",
+        "render_ms": 157.43,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.898271,
+          "mean_luma": 0.536804,
+          "min_luma": 0.190078,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_subdermal_veins_under_thin_skin"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/05_subdermal_veins_under_thin_skin.wgsl",
+        "mode": "macro",
+        "png": "/tmp/skin_qa/05_subdermal_veins_under_thin_skin_macro.png",
+        "render_ms": 141.62,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.93218,
+          "mean_luma": 0.63362,
+          "min_luma": 0.187309,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_subdermal_veins_under_thin_skin"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/05_subdermal_veins_under_thin_skin.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/skin_qa/05_subdermal_veins_under_thin_skin_grazing.png",
+        "render_ms": 152.0,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.924322,
+          "mean_luma": 0.414262,
+          "min_luma": 0.210766,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_subdermal_veins_under_thin_skin"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/05_subdermal_veins_under_thin_skin.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/skin_qa/05_subdermal_veins_under_thin_skin_backlit.png",
+        "render_ms": 156.53,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.952056,
+          "mean_luma": 0.499816,
+          "min_luma": 0.343584,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_subdermal_veins_under_thin_skin"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/05_subdermal_veins_under_thin_skin.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/skin_qa/05_subdermal_veins_under_thin_skin_grayscale.png",
+        "render_ms": 100.68,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.882353,
+          "mean_luma": 0.5597,
+          "min_luma": 0.172549,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_subdermal_veins_under_thin_skin"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/05_subdermal_veins_under_thin_skin.wgsl",
+        "mode": "anim",
+        "png": "/tmp/skin_qa/05_subdermal_veins_under_thin_skin_anim.png",
+        "render_ms": 154.06,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.898271,
+          "mean_luma": 0.53676,
+          "min_luma": 0.190361,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "05_subdermal_veins_under_thin_skin"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "05_subdermal_veins_under_thin_skin",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 3834.16,
+      "total": 3888.75,
+      "validate": 5.82
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/skin/wgsl/05_subdermal_veins_under_thin_skin.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.2362,
+      "pct": 0.086
+    }
+  },
+  {
+    "collection": "skin",
+    "glsl": "/home/pi/GitHub/glsl-studies/skin/lib/06_tooth_enamel_perikymata_and_dentin.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "skin",
+        "file": "/home/pi/GitHub/glsl-studies/skin/wgsl/06_tooth_enamel_perikymata_and_dentin.wgsl",
+        "mode": "hero",
+        "png": "/tmp/skin_qa/06_tooth_enamel_perikymata_and_dentin_hero.png",
+        "render_ms": 1417.86,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.961335,
+          "mean_luma": 0.42339,
+          "min_luma": 0.111806,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_tooth_enamel_perikymata_and_dentin"
+      },
+      {
+        "collection": "skin",
+        "file": "/home/pi/GitHub/glsl-studies/skin/wgsl/06_tooth_enamel_perikymata_and_dentin.wgsl",
+        "mode": "macro",
+        "png": "/tmp/skin_qa/06_tooth_enamel_perikymata_and_dentin_macro.png",
+        "render_ms": 2236.47,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.960501,
+          "mean_luma": 0.747672,
+          "min_luma": 0.268685,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_tooth_enamel_perikymata_and_dentin"
+      },
+      {
+        "collection": "skin",
+        "file": "/home/pi/GitHub/glsl-studies/skin/wgsl/06_tooth_enamel_perikymata_and_dentin.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/skin_qa/06_tooth_enamel_perikymata_and_dentin_grazing.png",
+        "render_ms": 1358.93,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.980943,
+          "mean_luma": 0.40539,
+          "min_luma": 0.112373,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_tooth_enamel_perikymata_and_dentin"
+      },
+      {
+        "collection": "skin",
+        "file": "/home/pi/GitHub/glsl-studies/skin/wgsl/06_tooth_enamel_perikymata_and_dentin.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/skin_qa/06_tooth_enamel_perikymata_and_dentin_backlit.png",
+        "render_ms": 1218.93,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0015,
+          "max_luma": 1.0,
+          "mean_luma": 0.431187,
+          "min_luma": 0.119933,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_tooth_enamel_perikymata_and_dentin"
+      },
+      {
+        "collection": "skin",
+        "file": "/home/pi/GitHub/glsl-studies/skin/wgsl/06_tooth_enamel_perikymata_and_dentin.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/skin_qa/06_tooth_enamel_perikymata_and_dentin_grayscale.png",
+        "render_ms": 1248.91,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.952941,
+          "mean_luma": 0.447611,
+          "min_luma": 0.141176,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_tooth_enamel_perikymata_and_dentin"
+      },
+      {
+        "collection": "skin",
+        "file": "/home/pi/GitHub/glsl-studies/skin/wgsl/06_tooth_enamel_perikymata_and_dentin.wgsl",
+        "mode": "anim",
+        "png": "/tmp/skin_qa/06_tooth_enamel_perikymata_and_dentin_anim.png",
+        "render_ms": 1443.68,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.961052,
+          "mean_luma": 0.422743,
+          "min_luma": 0.108718,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "06_tooth_enamel_perikymata_and_dentin"
+      }
+    ],
+    "reference": {
+      "mae": 0.0396,
+      "pct": 0.0
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "06_tooth_enamel_perikymata_and_dentin",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 9457.49,
+      "total": 9545.28,
+      "validate": 14.41
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/skin/wgsl/06_tooth_enamel_perikymata_and_dentin.wgsl"
+  },
+  {
+    "collection": "skin",
+    "glsl": "/home/pi/GitHub/glsl-studies/skin/lib/07_trabecular_spongy_bone_cutaway.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "skin",
+        "file": "/home/pi/GitHub/glsl-studies/skin/wgsl/07_trabecular_spongy_bone_cutaway.wgsl",
+        "mode": "hero",
+        "png": "/tmp/skin_qa/07_trabecular_spongy_bone_cutaway_hero.png",
+        "render_ms": 1932.09,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.953759,
+          "mean_luma": 0.528135,
+          "min_luma": 0.020442,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_trabecular_spongy_bone_cutaway"
+      },
+      {
+        "collection": "skin",
+        "file": "/home/pi/GitHub/glsl-studies/skin/wgsl/07_trabecular_spongy_bone_cutaway.wgsl",
+        "mode": "macro",
+        "png": "/tmp/skin_qa/07_trabecular_spongy_bone_cutaway_macro.png",
+        "render_ms": 3603.62,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.956847,
+          "mean_luma": 0.626318,
+          "min_luma": 0.016237,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_trabecular_spongy_bone_cutaway"
+      },
+      {
+        "collection": "skin",
+        "file": "/home/pi/GitHub/glsl-studies/skin/wgsl/07_trabecular_spongy_bone_cutaway.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/skin_qa/07_trabecular_spongy_bone_cutaway_grazing.png",
+        "render_ms": 1791.89,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.949271,
+          "mean_luma": 0.40225,
+          "min_luma": 0.028835,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_trabecular_spongy_bone_cutaway"
+      },
+      {
+        "collection": "skin",
+        "file": "/home/pi/GitHub/glsl-studies/skin/wgsl/07_trabecular_spongy_bone_cutaway.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/skin_qa/07_trabecular_spongy_bone_cutaway_backlit.png",
+        "render_ms": 1742.44,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.969162,
+          "mean_luma": 0.415374,
+          "min_luma": 0.024631,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_trabecular_spongy_bone_cutaway"
+      },
+      {
+        "collection": "skin",
+        "file": "/home/pi/GitHub/glsl-studies/skin/wgsl/07_trabecular_spongy_bone_cutaway.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/skin_qa/07_trabecular_spongy_bone_cutaway_grayscale.png",
+        "render_ms": 1761.58,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.941176,
+          "mean_luma": 0.587951,
+          "min_luma": 0.027451,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_trabecular_spongy_bone_cutaway"
+      },
+      {
+        "collection": "skin",
+        "file": "/home/pi/GitHub/glsl-studies/skin/wgsl/07_trabecular_spongy_bone_cutaway.wgsl",
+        "mode": "anim",
+        "png": "/tmp/skin_qa/07_trabecular_spongy_bone_cutaway_anim.png",
+        "render_ms": 1934.3,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.953759,
+          "mean_luma": 0.52805,
+          "min_luma": 0.020992,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "07_trabecular_spongy_bone_cutaway"
+      }
+    ],
+    "reference": {
+      "mae": 0.0253,
+      "pct": 0.008
+    },
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "07_trabecular_spongy_bone_cutaway",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 13301.94,
+      "total": 13384.87,
+      "validate": 11.39
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/home/pi/GitHub/glsl-studies/skin/wgsl/07_trabecular_spongy_bone_cutaway.wgsl"
+  },
+  {
+    "collection": "skin",
+    "glsl": "/root/work/glsl-studies/skin/lib/08_wet_sweat_beads_on_skin.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/08_wet_sweat_beads_on_skin.wgsl",
+        "mode": "hero",
+        "png": "/tmp/skin_qa/08_wet_sweat_beads_on_skin_hero.png",
+        "render_ms": 214.6,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.988786,
+          "mean_luma": 0.484888,
+          "min_luma": 0.105615,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_wet_sweat_beads_on_skin"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/08_wet_sweat_beads_on_skin.wgsl",
+        "mode": "macro",
+        "png": "/tmp/skin_qa/08_wet_sweat_beads_on_skin_macro.png",
+        "render_ms": 251.46,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.988786,
+          "mean_luma": 0.716709,
+          "min_luma": 0.242566,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_wet_sweat_beads_on_skin"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/08_wet_sweat_beads_on_skin.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/skin_qa/08_wet_sweat_beads_on_skin_grazing.png",
+        "render_ms": 179.01,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.992991,
+          "mean_luma": 0.357901,
+          "min_luma": 0.093567,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_wet_sweat_beads_on_skin"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/08_wet_sweat_beads_on_skin.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/skin_qa/08_wet_sweat_beads_on_skin_backlit.png",
+        "render_ms": 178.6,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.01,
+          "max_luma": 0.999717,
+          "mean_luma": 0.386608,
+          "min_luma": 0.098605,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_wet_sweat_beads_on_skin"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/08_wet_sweat_beads_on_skin.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/skin_qa/08_wet_sweat_beads_on_skin_grayscale.png",
+        "render_ms": 132.17,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.988235,
+          "mean_luma": 0.524137,
+          "min_luma": 0.12549,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_wet_sweat_beads_on_skin"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/08_wet_sweat_beads_on_skin.wgsl",
+        "mode": "anim",
+        "png": "/tmp/skin_qa/08_wet_sweat_beads_on_skin_anim.png",
+        "render_ms": 198.08,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.988786,
+          "mean_luma": 0.484754,
+          "min_luma": 0.105615,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "08_wet_sweat_beads_on_skin"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "08_wet_sweat_beads_on_skin",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 8222.17,
+      "total": 8276.04,
+      "validate": 6.04
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/skin/wgsl/08_wet_sweat_beads_on_skin.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.0636,
+      "pct": 0.063
+    }
+  },
+  {
+    "collection": "skin",
+    "glsl": "/root/work/glsl-studies/skin/lib/09_healed_scar_and_callus_transition.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/09_healed_scar_and_callus_transition.wgsl",
+        "mode": "hero",
+        "png": "/tmp/skin_qa/09_healed_scar_and_callus_transition_hero.png",
+        "render_ms": 187.87,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.870793,
+          "mean_luma": 0.476309,
+          "min_luma": 0.226082,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_healed_scar_and_callus_transition"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/09_healed_scar_and_callus_transition.wgsl",
+        "mode": "macro",
+        "png": "/tmp/skin_qa/09_healed_scar_and_callus_transition_macro.png",
+        "render_ms": 229.86,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.874715,
+          "mean_luma": 0.625714,
+          "min_luma": 0.319649,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_healed_scar_and_callus_transition"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/09_healed_scar_and_callus_transition.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/skin_qa/09_healed_scar_and_callus_transition_grazing.png",
+        "render_ms": 170.87,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.882542,
+          "mean_luma": 0.404492,
+          "min_luma": 0.171731,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_healed_scar_and_callus_transition"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/09_healed_scar_and_callus_transition.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/skin_qa/09_healed_scar_and_callus_transition_backlit.png",
+        "render_ms": 179.87,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.940538,
+          "mean_luma": 0.375874,
+          "min_luma": 0.179574,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_healed_scar_and_callus_transition"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/09_healed_scar_and_callus_transition.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/skin_qa/09_healed_scar_and_callus_transition_grayscale.png",
+        "render_ms": 121.21,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.8,
+          "mean_luma": 0.476273,
+          "min_luma": 0.231373,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_healed_scar_and_callus_transition"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/09_healed_scar_and_callus_transition.wgsl",
+        "mode": "anim",
+        "png": "/tmp/skin_qa/09_healed_scar_and_callus_transition_anim.png",
+        "render_ms": 183.83,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.870793,
+          "mean_luma": 0.476471,
+          "min_luma": 0.226082,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "09_healed_scar_and_callus_transition"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "09_healed_scar_and_callus_transition",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 7305.29,
+      "total": 7356.88,
+      "validate": 5.93
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/skin/wgsl/09_healed_scar_and_callus_transition.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.1899,
+      "pct": 0.009
+    }
+  },
+  {
+    "collection": "skin",
+    "glsl": "/root/work/glsl-studies/skin/lib/10_lip_vermilion_border_and_fissures.glsl",
+    "glsl_message": "",
+    "glsl_ok": true,
+    "green": true,
+    "modes": [
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/10_lip_vermilion_border_and_fissures.wgsl",
+        "mode": "hero",
+        "png": "/tmp/skin_qa/10_lip_vermilion_border_and_fissures_hero.png",
+        "render_ms": 160.88,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.963002,
+          "mean_luma": 0.458115,
+          "min_luma": 0.215151,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_lip_vermilion_border_and_fissures"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/10_lip_vermilion_border_and_fissures.wgsl",
+        "mode": "macro",
+        "png": "/tmp/skin_qa/10_lip_vermilion_border_and_fissures_macro.png",
+        "render_ms": 135.37,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.96609,
+          "mean_luma": 0.556982,
+          "min_luma": 0.307885,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_lip_vermilion_border_and_fissures"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/10_lip_vermilion_border_and_fissures.wgsl",
+        "mode": "grazing",
+        "png": "/tmp/skin_qa/10_lip_vermilion_border_and_fissures_grazing.png",
+        "render_ms": 138.69,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.985698,
+          "mean_luma": 0.377943,
+          "min_luma": 0.127523,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_lip_vermilion_border_and_fissures"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/10_lip_vermilion_border_and_fissures.wgsl",
+        "mode": "backlit",
+        "png": "/tmp/skin_qa/10_lip_vermilion_border_and_fissures_backlit.png",
+        "render_ms": 140.29,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.98261,
+          "mean_luma": 0.357202,
+          "min_luma": 0.171731,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_lip_vermilion_border_and_fissures"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/10_lip_vermilion_border_and_fissures.wgsl",
+        "mode": "grayscale",
+        "png": "/tmp/skin_qa/10_lip_vermilion_border_and_fissures_grayscale.png",
+        "render_ms": 84.78,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "gray_mismatch": 0,
+          "max_luma": 0.831373,
+          "mean_luma": 0.472683,
+          "min_luma": 0.219608,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_lip_vermilion_border_and_fissures"
+      },
+      {
+        "collection": "skin",
+        "file": "/root/work/glsl-studies/skin/wgsl/10_lip_vermilion_border_and_fissures.wgsl",
+        "mode": "anim",
+        "png": "/tmp/skin_qa/10_lip_vermilion_border_and_fissures_anim.png",
+        "render_ms": 154.05,
+        "stats": {
+          "black_pct": 0.0,
+          "clip_pct": 0.0,
+          "max_luma": 0.963002,
+          "mean_luma": 0.458198,
+          "min_luma": 0.215151,
+          "nan": "n/a"
+        },
+        "status": "pass",
+        "stem": "10_lip_vermilion_border_and_fissures"
+      }
+    ],
+    "requested_modes": [
+      "hero",
+      "macro",
+      "grazing",
+      "backlit",
+      "grayscale",
+      "anim"
+    ],
+    "status": "pass",
+    "stem": "10_lip_vermilion_border_and_fissures",
+    "subset_green": true,
+    "timings_ms": {
+      "render": 4016.27,
+      "total": 4067.24,
+      "validate": 5.61
+    },
+    "validate_error": "",
+    "validate_ok": true,
+    "wgsl": "/root/work/glsl-studies/skin/wgsl/10_lip_vermilion_border_and_fissures.wgsl",
+    "render_host": "nvidia-rtx4090/vulkan-via-runpod (V3D cannot compile this study)",
+    "reference": {
+      "mae": 0.166,
+      "pct": 0.001
+    }
+  }
+]
